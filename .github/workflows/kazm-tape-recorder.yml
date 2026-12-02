@@ -207,6 +207,9 @@ jobs:
 
           REC_START_SECS=$(( ($(date -u +%s) - 7*3600) % 86400 ))
           echo "rec_start=$REC_START_SECS" >> "$GITHUB_OUTPUT"
+          # Published before ffmpeg starts, so the measure step can still read it
+          # when this step is cancelled part-way through the recording.
+          echo "duration=$DURATION" >> "$GITHUB_OUTPUT"
           echo "[tape] recording /tmp/${FILENAME}.mp3 for ${DURATION}s (AZ offset: ${REC_START_SECS}s from midnight)"
 
           # -reconnect survives a transient drop on the stream. Without it a
@@ -217,7 +220,39 @@ jobs:
             -i "https://streaming.mellowmountainradio.com/listen/mellowmountainradio/radio.mp3" \
             -t "$DURATION" -c copy -y "/tmp/${FILENAME}.mp3" || true
 
+      # Everything that turns the file on disk into an archived tape lives in
+      # this step, which runs even when the job is cancelled.
+      #
+      # Run 499 (2026-12-01) was 2h45m into a 5h30m recording when the runner
+      # service on mmr-ci-03 stopped. ffmpeg was killed as an orphan, and the
+      # measure/upload/manifest work — sitting on its default success()
+      # condition — was skipped. 2h45m of broadcast that existed, complete and
+      # playable, on that box's disk was thrown away because the only code that
+      # could measure and publish it was gated behind the recording running to
+      # completion. The audio was never the thing that failed.
+      #
+      # always() is not a guarantee, and should not be read as one. A cancelled
+      # job gets a grace period, not unlimited time, and run 499's own log shows
+      # the runner going down 12 seconds after the shutdown signal without
+      # running even its own post-checkout step — so in that exact scenario this
+      # may still lose the race, and a SIGKILL or a power cut certainly does.
+      # What it does buy is every cancellation that honours the grace period:
+      # the 380-minute job timeout, a manual cancel, and a graceful stop of the
+      # runner service. Those used to lose the whole tape and now do not.
+      - name: Measure the tape
+        id: measure
+        if: always() && steps.recording.outputs.skipped != 'true'
+        run: |
+          FILENAME="${{ steps.block.outputs.filename }}"
+          FULL_BLOCK=19800
+
+          # What the recording asked for. Empty if this step is running because
+          # the recording was cancelled before it published the output.
+          DURATION="${{ steps.recording.outputs.duration }}"
+          case "$DURATION" in ''|*[!0-9]*) DURATION=$FULL_BLOCK ;; esac
+
           if [ ! -s "/tmp/${FILENAME}.mp3" ]; then
+            echo "usable=false" >> "$GITHUB_OUTPUT"
             echo "[tape] recording came out empty" >&2
             exit 1
           fi
@@ -259,13 +294,16 @@ jobs:
           # Below a minute there is nothing worth publishing and something is
           # genuinely wrong with the stream or the runner. Fail loudly.
           if [ "$ACTUAL" -lt 60 ]; then
+            echo "usable=false" >> "$GITHUB_OUTPUT"
             echo "[tape] recording unusably short (${ACTUAL}s) — failing" >&2
             exit 1
           fi
 
+          echo "usable=true" >> "$GITHUB_OUTPUT"
+
       - name: Upload to GitHub Release
         id: upload
-        if: steps.recording.outputs.skipped != 'true'
+        if: always() && steps.measure.outputs.usable == 'true'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
@@ -289,7 +327,7 @@ jobs:
           rm -f "/tmp/${FILENAME}.mp3"
 
       - name: Commit and push manifest
-        if: steps.recording.outputs.skipped != 'true'
+        if: always() && steps.upload.outputs.download_url != ''
         run: |
           git config user.name "mmr-tape-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -298,8 +336,8 @@ jobs:
           START_H="${{ steps.block.outputs.start }}"
           REC_START="${{ steps.recording.outputs.rec_start }}"
           FILENAME="${{ steps.block.outputs.filename }}"
-          ACTUAL="${{ steps.recording.outputs.actual }}"
-          COMPLETE="${{ steps.recording.outputs.complete }}"
+          ACTUAL="${{ steps.measure.outputs.actual }}"
+          COMPLETE="${{ steps.measure.outputs.complete }}"
           for attempt in 1 2 3 4 5; do
             git fetch origin main
             # -f is load-bearing. Every failure this workflow has had (runs 34,
