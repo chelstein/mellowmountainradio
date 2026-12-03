@@ -27,8 +27,8 @@ captured airtime:
 | 2026-12-02 | 5.50 h | 1 |
 
 **44 h captured out of a possible 132 h.** Nothing was wrong with the recorder:
-every run that actually started banked a full 19800 s, across all four `mmr-ci`
-boxes. The jobs were never started.
+every run that actually started banked a full 19800 s, under all four `mmr-ci`
+runner registrations. The jobs were never started.
 
 ## What it does, and what it deliberately does not
 
@@ -52,9 +52,27 @@ running both is harmless.
 
 ## Where to install it
 
-Any box that is always on and can reach `api.github.com`. It does **not** have
-to be an Actions runner — the recording still happens on whichever `mmr-ci`
-runner picks the job up. One box only: two timers would just double-dispatch.
+Any host that is always on and can reach `api.github.com`. It does **not** have
+to be an Actions runner — the recording still happens wherever the `mmr-ci`
+registration that picks the job up is running. One host only: two timers would
+just double-dispatch.
+
+**Prefer a host that is not the one serving the `mmr-ci` runners.** Worth
+knowing when choosing: `mmr-ci-01` through `mmr-ci-04` are four separate runner
+*registrations*, and as of 2026-12-03 all four were answering from a single
+machine — 26 of 26 sampled jobs across all four workflows reported the same
+hostname. So those names say nothing about hardware redundancy, and a timer
+installed on that same machine shares fate with the thing it dispatches: if the
+host goes down, the timer stops firing and the recording would not have happened
+anyway. That is still strictly better than the GitHub scheduler, which is what
+has actually been dropping airtime — but it is not isolation, and this file
+should not pretend otherwise.
+
+The same single-host fact is why `$RUNNER_TEMP` matters in the recorder's
+archive guard: the four registrations run as four different users on one
+machine, so a fixed path like `/tmp/manifest-check.json` created by one of them
+is unwritable for the other three. That was diagnosed as a per-machine
+difference at the time; it was not.
 
 ## Install
 
