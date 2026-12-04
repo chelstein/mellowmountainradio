@@ -1,0 +1,31 @@
+[Unit]
+Description=Dispatch the KAZM tape recorder workflow
+Documentation=https://github.com/chelstein/mellowmountainradio/blob/main/ops/kazm-timer/README.md
+# The dispatch is a single HTTPS call, so it needs the network actually up --
+# not merely configured. Without this a firing right after boot can fail on DNS.
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/kazm-tape-dispatch.sh
+
+# The token is read from /etc/kazm-timer/token by the script, never passed in
+# the environment: `systemctl show kazm-tape.service` prints Environment=
+# values, and that command needs no privilege.
+
+# This unit reads one file and makes one HTTPS request. Nothing else.
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+RestrictAddressFamilies=AF_INET AF_INET6
+RestrictSUIDSGID=yes
+MemoryDenyWriteExecute=yes
+LockPersonality=yes
+
+# A dispatch that hangs must not sit there until the next firing.
+TimeoutStartSec=300

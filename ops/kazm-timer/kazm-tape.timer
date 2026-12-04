@@ -1,0 +1,31 @@
+[Unit]
+Description=Fire the KAZM tape recorder on the 6-hour block boundaries
+Documentation=https://github.com/chelstein/mellowmountainradio/blob/main/ops/kazm-timer/README.md
+
+[Timer]
+# 01:01, 07:01, 13:01, 19:01 UTC = 18:01, 00:01, 06:01, 12:01 Arizona, which is
+# the same grid kazm-tape-recorder.yml's own cron uses. Written in UTC on
+# purpose: Arizona keeps no DST, so fixed UTC times track the blocks all year,
+# and stating the zone means the box's own timezone cannot silently shift the
+# schedule if it is ever changed.
+OnCalendar=*-*-* 01,07,13,19:01:00 UTC
+
+# systemd's default accuracy is one minute, and it will happily fire late within
+# that window. The recorder's schedule comment is explicit that every minute
+# later is airtime lost off the front of the block, so pin this to the second.
+AccuracySec=1s
+
+# systemd also adds a random delay to timers by default on some distributions.
+# Zero it for the same reason.
+RandomizedDelaySec=0
+
+# A firing missed because the box was down or asleep runs once when it comes
+# back, instead of being skipped. Safe: the recorder computes its block from the
+# time it actually starts, and its archive guard stands the run down when that
+# block already holds at least as much tape.
+Persistent=true
+
+Unit=kazm-tape.service
+
+[Install]
+WantedBy=timers.target

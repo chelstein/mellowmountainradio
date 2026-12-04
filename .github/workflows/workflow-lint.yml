@@ -18,9 +18,9 @@ name: Workflow lint
 on:
   push:
     branches: ["**"]
-    paths: [".github/workflows/**"]
+    paths: [".github/workflows/**", "ops/**"]
   pull_request:
-    paths: [".github/workflows/**"]
+    paths: [".github/workflows/**", "ops/**"]
   workflow_dispatch:
 
 permissions:
@@ -91,3 +91,53 @@ jobs:
               sys.exit(1)
           print("PASS — every workflow parses, every bash step parses.")
           PY
+
+  ops:
+    name: Ops scripts and units parse
+    runs-on: ubuntu-latest
+    # The timer under ops/ is automation too, and it fails the same silent way:
+    # a syntax error there stops the dispatches, the recorder falls back to
+    # GitHub's own schedule, and the only symptom is the archive quietly
+    # dropping back to one tape a day. Check it for the same reason the job
+    # above exists.
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Shell syntax
+        run: |
+          shopt -s nullglob globstar
+          fail=0
+          files=(ops/**/*.sh)
+          if [ ${#files[@]} -eq 0 ]; then
+            echo "no ops shell scripts found"
+          fi
+          for f in "${files[@]}"; do
+            if bash -n "$f"; then
+              echo "  ok   $f — bash parses"
+            else
+              echo "::error file=$f::bash syntax error"
+              fail=1
+            fi
+            if [ ! -x "$f" ]; then
+              echo "::error file=$f::not executable in git; chmod +x and commit the mode"
+              fail=1
+            fi
+          done
+          exit $fail
+
+      - name: systemd units
+        run: |
+          shopt -s nullglob globstar
+          units=(ops/**/*.service ops/**/*.timer)
+          if [ ${#units[@]} -eq 0 ]; then
+            echo "no systemd units found"
+            exit 0
+          fi
+          # ExecStart= must resolve, or verify fails — so put the scripts where
+          # the units expect them first, exactly as install.sh does. This also
+          # catches a unit pointing at a path the installer never creates.
+          for f in ops/**/*.sh; do
+            sudo install -m 0755 "$f" "/usr/local/bin/$(basename "$f")"
+          done
+          systemd-analyze verify "${units[@]}"
+          echo "PASS — ${#units[@]} unit(s) verify."
