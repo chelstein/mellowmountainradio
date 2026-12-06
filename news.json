@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T20:37:14.904Z",
+ "updated": "2026-12-06T07:42:44.433Z",
  "feeds": {
   "news-local": {
    "items": [
@@ -36,12 +36,42 @@
    ],
    "fetched_at": "2026-11-30T08:35:27.856Z",
    "source": "https://www.redrocknews.com/feed/",
-   "last_fetch_attempt": "2026-12-05T20:37:14.904Z",
+   "last_fetch_attempt": "2026-12-06T07:42:44.433Z",
    "last_fetch_error": "HTTP 404",
    "stale": true
   },
   "news-regional": {
    "items": [
+    {
+     "title": "Hanukkah is a festival of freedom and light",
+     "link": "https://azdailysun.com/news/hanukkah-is-a-festival-of-freedom-and-light/article_a54f342e-590e-4b9c-8c29-fac9a8adb7b3.html",
+     "date": "Fri, 04 Dec 2026 15:00:00 -0700",
+     "summary": "Congregation invites community to celebrate with music, tradition and holiday gatherings"
+    },
+    {
+     "title": "Police Reports",
+     "link": "https://azdailysun.com/news/police-reports/article_05aeb7ee-4c32-4952-b7a5-04ec504c57b6.html",
+     "date": "Wed, 02 Dec 2026 22:50:00 -0700",
+     "summary": "WordsCharactersReading time"
+    },
+    {
+     "title": "Uplift! Sedona faises $50K for flood relief",
+     "link": "https://azdailysun.com/news/uplift-sedona-faises-50k-for-flood-relief/article_e4286cdc-27e7-42cd-9c7a-f87a9290ce68.html",
+     "date": "Wed, 02 Dec 2026 11:00:00 -0700",
+     "summary": "Community Library Sedona turned into a one-day only music festival with all proceeds going towards helping those affected by the Halloween weekend flooding in Sedona and the Verde Valley."
+    },
+    {
+     "title": "Breakfast with Santa returning to the Hub Dec. 5",
+     "link": "https://azdailysun.com/news/breakfast-with-santa-returning-to-the-hub-dec-5/article_c5305f16-0a9b-4c2e-b572-95d8616f9063.html",
+     "date": "Wed, 02 Dec 2026 10:56:00 -0700",
+     "summary": "You better not pout, you better not cry, 'cause Santa’s coming to town for the 17th annual Breakfast with Santa."
+    },
+    {
+     "title": "AAA Arizona Shares Safe Driving Tips Ahead of Winter Season",
+     "link": "https://azdailysun.com/news/aaa-arizona-shares-safe-driving-tips-ahead-of-winter-season/article_fd42d6d4-052e-4cda-b26d-e13a9bd6d582.html",
+     "date": "Tue, 01 Dec 2026 14:17:00 -0700",
+     "summary": "AAA Arizona is sharing safety tips for driving during the winter months to reduce the risk of crashes."
+    },
     {
      "title": "Inside the Issues: Water Security in Arizona",
      "link": "https://azdailysun.com/news/inside-the-issues-water-security-in-arizona/article_55927396-cdb7-4db6-8526-de50dc7e8fc7.html",
@@ -161,46 +191,31 @@
      "link": "https://azdailysun.com/news/local/coconino-community-college-celebrates-kaibab-campus-grand-opening/article_57d1dae9-5e5f-4da8-8341-b8d675414472.html",
      "date": "Sun, 24 Aug 2025 06:00:00 -0700",
      "summary": "CCC officially opened its new Kaibab Campus, which will house the school’s automotive program."
-    },
-    {
-     "title": "FALA introduced a new superintendent for the 2025-26 school year",
-     "link": "https://azdailysun.com/news/local/fala-introduced-a-new-superintendent-for-the-2025-26-school-year/article_9d38b3f0-0ab9-40fd-ada3-df54ad5c7c34.html",
-     "date": "Mon, 18 Aug 2025 06:45:00 -0700",
-     "summary": "Flagstaff Arts & Leadership Academy welcomed a new superintendent for the 2025-26 school year"
-    },
-    {
-     "title": "Northern Arizona University achieves its largest fundraising year",
-     "link": "https://azdailysun.com/news/local/northern-arizona-university-achieves-its-largest-fundraising-year/article_0af49d98-aa12-4aab-bd7e-3fd6ffe77f39.html",
-     "date": "Mon, 18 Aug 2025 05:30:00 -0700",
-     "summary": "NAU President José Luis Cruz Rivera has announced the largest fundraising year in the university’s history."
-    },
-    {
-     "title": "Gov. Katie Hobbs passes critical legislation for children and families in Arizona",
-     "link": "https://azdailysun.com/news/local/gov-katie-hobbs-passes-critical-legislation-for-children-and-families-in-arizona/article_66efcda9-b658-4d17-ae3b-725e020cef19.html",
-     "date": "Sun, 17 Aug 2025 05:00:00 -0700",
-     "summary": "Gov. Katie Hobbs’ Arizona Promise Budget has allocated millions in state and federal funds to provide child care for 900 more children in AZ."
-    },
-    {
-     "title": "Uplifting Indigenous students and future Native teachers at Camp Indi-Genius",
-     "link": "https://azdailysun.com/news/local/education/uplifting-indigenous-students-and-future-native-teachers-at-camp-indi-genius/article_fb85de49-872e-4e15-9b04-84981ca9831f.html",
-     "date": "Sun, 03 Aug 2025 06:00:00 -0700",
-     "summary": "Camp Indi-Genius supports Native American aspiring educators and youth by bringing together culture and educational aspiration."
-    },
-    {
-     "title": "New automotive program in the works at CCC offers students first-hand trade experience",
-     "link": "https://azdailysun.com/news/local/new-automotive-program-in-the-works-at-ccc-offers-students-first-hand-trade-experience/article_1df292bb-249a-4eb7-a1f8-f3aabdfea269.html",
-     "date": "Fri, 01 Aug 2025 06:00:00 -0700",
-     "summary": "CCC’s new automotive program aims to provide local training for trade school students and build the workforce in the community."
     }
    ],
-   "fetched_at": "2026-11-30T08:35:27.856Z",
-   "source": "https://azdailysun.com/search/?f=rss&t=article&c=news&l=25",
-   "last_fetch_attempt": "2026-12-05T20:37:14.904Z",
-   "last_fetch_error": "HTTP 429",
-   "stale": true
+   "fetched_at": "2026-12-06T07:42:44.433Z",
+   "source": "https://azdailysun.com/search/?f=rss&t=article&c=news&l=25"
   },
   "news-national": {
    "items": [
+    {
+     "title": "Trump renames 2 California landmarks in honor of John Wayne after airport name change",
+     "link": "https://www.npr.org/2026/12/05/nx-s1-6066541/trump-renames-2-california-landmarks-in-honor-of-john-wayne-after-airport-name-change",
+     "date": "Sat, 05 Dec 2026 19:28:49 -0500",
+     "summary": "President Trump called the decision to remove the movie's star name from the Orange County airport \"terrible.\""
+    },
+    {
+     "title": "Young Nigerians going off campus and getting online as social media industry booms",
+     "link": "https://www.npr.org/2026/12/05/nx-s1-6035811/young-nigerians-going-off-campus-and-getting-online-as-social-media-industry-booms",
+     "date": "Sat, 05 Dec 2026 17:48:43 -0500",
+     "summary": "As Nigeria's creator economy booms, more young people are ditching college for social media fame and fortune, sparking a fierce debate over the future of education."
+    },
+    {
+     "title": "What you need to know about new White House press secretary Mike Waltz",
+     "link": "https://www.npr.org/2026/12/05/nx-s1-6066553/white-house-press-secretary-mike-waltz",
+     "date": "Sat, 05 Dec 2026 17:01:00 -0500",
+     "summary": "President Trump tapped the U.N. ambassador to fill a role that's been largely vacant since the summer. Waltz left his national security adviser post last year after the \"Signalgate\" scandal."
+    },
     {
      "title": "'I am certainly not a hero.' Luigi Mangione pens apology letter ahead of sentencing",
      "link": "https://www.npr.org/2026/12/05/nx-s1-6066529/luigi-mangione-apology-letter",
@@ -242,41 +257,35 @@
      "link": "https://www.npr.org/2026/12/05/nx-s1-6060574/what-an-expert-in-good-neighboring-wishes-youd-do-for-the-folks-next-door",
      "date": "Sat, 05 Dec 2026 05:02:00 -0500",
      "summary": "David Burton started a program to help people become better neighbors. His hot take? We don't need more \"good\" neighbors. We need engaged ones."
-    },
-    {
-     "title": "The U.S. said it deported a Nicaraguan to Mexico. He actually ended up in Africa",
-     "link": "https://www.npr.org/2026/12/05/g-s1-156981/trump-administration-loses-immigrant-mexico-africa",
-     "date": "Sat, 05 Dec 2026 05:00:00 -0500",
-     "summary": "Advocates say the case of Ruddy Centeno Morales highlights some of the pitfalls of the Trump administration's rapid deportation of migrants to countries where they have no ties."
-    },
-    {
-     "title": "They tried psychedelic treatment for mental illness. They had lingering side effects",
-     "link": "https://www.npr.org/2026/12/05/nx-s1-6065496/psychedelic-side-effects",
-     "date": "Sat, 05 Dec 2026 05:00:00 -0500",
-     "summary": "Psychedelics could transform mental health care, but some advocates and researchers say there needs to be more focus on people with persistent troubles after using these drugs."
-    },
-    {
-     "title": "'This is an emergency.' Cities brace for Medicaid cuts with disaster plans",
-     "link": "https://www.npr.org/2026/12/05/nx-s1-6062429/medicaid-work-boston-portland-disaster-incident-command",
-     "date": "Sat, 05 Dec 2026 05:00:00 -0500",
-     "summary": "\"Incident command\" protocols were first developed to deal with wildfires in the 1970s. Now, several cities are using them to help navigate the rollout of steep Medicaid cuts. Health coverage for 40,000 Bostonians is at stake, city officials say."
     }
    ],
-   "fetched_at": "2026-12-05T20:37:14.904Z",
+   "fetched_at": "2026-12-06T07:42:44.433Z",
    "source": "https://feeds.npr.org/1001/rss.xml"
   },
   "news-world": {
    "items": [
     {
+     "title": "Israel says it targeted Hamas military chief in overnight Gaza strike",
+     "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+     "date": "Sun, 06 Dec 2026 07:26:23 GMT",
+     "summary": "It is not clear if Nafiz Sabih, the fifth head of Hamas's military wing since the start of the Gaza war, was killed in the strike."
+    },
+    {
      "title": "US military executes Fort Hood attacker by firing squad",
      "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-     "date": "Sat, 05 Dec 2026 20:08:19 GMT",
+     "date": "Sat, 05 Dec 2026 21:48:29 GMT",
      "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle."
+    },
+    {
+     "title": "Surfer dies in shark attack in eastern Australia",
+     "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+     "date": "Sun, 06 Dec 2026 03:04:45 GMT",
+     "summary": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales."
     },
     {
      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
      "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-     "date": "Sat, 05 Dec 2026 20:30:55 GMT",
+     "date": "Sun, 06 Dec 2026 03:21:21 GMT",
      "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan."
     },
     {
@@ -286,22 +295,28 @@
      "summary": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October."
     },
     {
+     "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
+     "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
+     "date": "Sat, 05 Dec 2026 20:46:13 GMT",
+     "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson."
+    },
+    {
      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
      "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
      "date": "Sat, 05 Dec 2026 19:04:15 GMT",
      "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\"."
     },
     {
+     "title": "Hezbollah says it is launching political campaign to defend its existence",
+     "link": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+     "date": "Sat, 05 Dec 2026 18:55:01 GMT",
+     "summary": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon."
+    },
+    {
      "title": "Trump renames California forest after film star John Wayne",
      "link": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
      "date": "Sat, 05 Dec 2026 16:59:38 GMT",
      "summary": "Trump's renaming of the San Bernardino National Forest comes after the actor's name was stripped from a nearby airport."
-    },
-    {
-     "title": "Hezbollah says it is launching political movement to defend its existence",
-     "link": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
-     "date": "Sat, 05 Dec 2026 18:55:01 GMT",
-     "summary": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon."
     },
     {
      "title": "Greece tax site temporarily taken offline over cyber-attack",
@@ -328,16 +343,16 @@
      "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family."
     },
     {
-     "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
-     "link": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
-     "date": "Sat, 05 Dec 2026 03:44:06 GMT",
-     "summary": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony."
+     "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
+     "link": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
+     "date": "Sun, 06 Dec 2026 02:39:16 GMT",
+     "summary": "Nidal Hasan has been executed by a US military firing squad, 17 years after he killed 13 unarmed personnel at the Ford Hood army base in Texas."
     },
     {
-     "title": "'It's unfair': South Africans voted for change and some are not happy the ANC is back",
-     "link": "https://www.bbc.co.uk/news/articles/c893rn6153qdo?at_medium=RSS&at_campaign=rss",
-     "date": "Sat, 05 Dec 2026 01:42:21 GMT",
-     "summary": "Despite getting the most votes in the economic heartland of Gauteng, the DA has been locked out of power by the ANC."
+     "title": "Watch: What we know about attack on Pakistan mine",
+     "link": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
+     "date": "Sat, 05 Dec 2026 22:59:01 GMT",
+     "summary": "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say."
     },
     {
      "title": "Meet the face behind a viral AI chatbot",
@@ -358,18 +373,6 @@
      "summary": "The BBC's Will Grant explains what washed up and why - and how locals in the country's northwestern coast are responding."
     },
     {
-     "title": "How deadly riots in Indonesia's Papua region unfolded",
-     "link": "https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 04 Dec 2026 16:00:32 GMT",
-     "summary": "Police say at least 62 people were killed and more than 50 of them were civilians."
-    },
-    {
-     "title": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
-     "link": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 03 Dec 2026 17:17:29 GMT",
-     "summary": "The Nvidia CEO was pressed over reports of the company's chips being diverted to China and what he know about Alice Huang, the suspected Chinese spy."
-    },
-    {
      "title": "The air in our city is now so toxic, we limit our three-year-old's time outside",
      "link": "https://www.bbc.co.uk/news/articles/crgqxlq810glo?at_medium=RSS&at_campaign=rss",
      "date": "Sat, 05 Dec 2026 00:11:33 GMT",
@@ -379,7 +382,7 @@
      "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
      "link": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
      "date": "Sat, 05 Dec 2026 08:54:40 GMT",
-     "summary": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945."
+     "summary": "The Fort Hood attacker's death by firing squad was the first military firing squad execution since 1945."
     },
     {
      "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
@@ -404,30 +407,24 @@
      "link": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
      "date": "Sat, 05 Dec 2026 01:32:28 GMT",
      "summary": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor."
+    },
+    {
+     "title": "'It's unfair': South Africans voted for change and some are not happy the ANC is back",
+     "link": "https://www.bbc.co.uk/news/articles/c893rn6153qdo?at_medium=RSS&at_campaign=rss",
+     "date": "Sat, 05 Dec 2026 01:42:21 GMT",
+     "summary": "Despite getting the most votes in the economic heartland of Gauteng, the DA has been locked out of power by the ANC."
     }
    ],
-   "fetched_at": "2026-12-05T20:37:14.904Z",
+   "fetched_at": "2026-12-06T07:42:44.433Z",
    "source": "https://feeds.bbci.co.uk/news/world/rss.xml"
   },
   "sports-az": {
    "items": [
     {
-     "title": "What channel is Arizona State vs Arizona on? TV schedule Saturday - azcentral.com and The Arizona Republic",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTWRnS2FvMkgyb1I4a0luRlI5b3piejlLVGpNUWNvbHdnUXNOR2tsRUNnMTZ1YjhjWmpXQi1OLWRJWHNYN1BZWlZtNXpFV2p5Zm9jY2pfUUhWSkdRNU9xU0wxSTBnd0xLTEFFOUJsQmxsZGdZLWNoZEJDUjVvVDN5aG82M2UxZFZDZHZ4QTFjbzVfamZISjRsTVVSSkg4QVp5YVpLM0xldlE0RllleHhubFhfZDJZb24wUy0tQ2lEWkJ0SlEwQ1dyZmVMOC1UMVhBcW80?oc=5",
-     "date": "Sat, 28 Nov 2026 23:29:00 GMT",
-     "summary": "What channel is Arizona State vs Arizona on? TV schedule Saturday azcentral.com and The Arizona Republic"
-    },
-    {
-     "title": "What has ASU done in the transfer portal? - Arizona Sports",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPem90M29VQUFnM1NrVENZY3V1cFVrLVlWT0s0SUlsaHBSaFBLNDZCZkxObmlLVjBkeFBXY05KX0NxZy0tZnhGNHdEeHViRjQ1TWNHY3c3MmgwRXFwc1BfQUdkMzFpVzdsRUw2Rnd1RTY5aEVKRDkxcU9iaVdKMjgxS3FFQlVHejU5?oc=5",
-     "date": "Sat, 05 Dec 2026 19:05:00 GMT",
-     "summary": "What has ASU done in the transfer portal? Arizona Sports"
-    },
-    {
-     "title": "Montana Grizzlies vs. Arizona State Sun Devils: Game Highlights - ESPN",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Tc0Q3djRWeWdtVzBKcE9iX0JYcmFzdFhlWUF1Q1dEOUJKejl4cUNBQTYwNnZNNUZTQ3piMkROU3lkOVlrRFhVZVRVX3lqYUZ5dWhHTmE4dzZtMExtbEFRUFpWTEMxeDM2SzNRVElB?oc=5",
-     "date": "Tue, 01 Dec 2026 04:01:51 GMT",
-     "summary": "Montana Grizzlies vs. Arizona State Sun Devils: Game Highlights ESPN"
+     "title": "ASU’s Reed Harris, Arizona’s Isaiah Mizell among All-Big 12 First Team selections - Arizona Sports",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQUowZlRkRGJkNnJjaHlzRnlEcjVaeDJLaGppQ3dVNElHSEZFLWQtVVdVdkdiNnJVVEd1M09Rc3lFR3c4LWpQbElXRU1ZMHhOS3Bjb2Y3QzdfaEJrZFBJbFA4YmNINVNlcTE0c2hzdHJoX1BCUUVHNGRuNmlSYV9PRjZpWHltb21RMTVHY0VRTjZqTEQ4NnpNQUZWRy1nNjNZNXVxVVFzamg4N3JVRGJkREtwR01KSDM0R0xnTVJhR0lLemdxV0xnZk4zVUVSUndUdGc?oc=5",
+     "date": "Thu, 03 Dec 2026 19:29:06 GMT",
+     "summary": "ASU’s Reed Harris, Arizona’s Isaiah Mizell among All-Big 12 First Team selections Arizona Sports"
     },
     {
      "title": "Coming Back: Arizona State Football Reportedly Gets Big Time Return from Top Defender for 2027 Season - Yahoo Sports",
@@ -442,10 +439,16 @@
      "summary": "ASU to hire Oklahoma State’s Sean Brophy as new offensive coordinator AZ Family"
     },
     {
-     "title": "ASU’s Reed Harris, Arizona’s Isaiah Mizell among All-Big 12 First Team selections - Arizona Sports",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQUowZlRkRGJkNnJjaHlzRnlEcjVaeDJLaGppQ3dVNElHSEZFLWQtVVdVdkdiNnJVVEd1M09Rc3lFR3c4LWpQbElXRU1ZMHhOS3Bjb2Y3QzdfaEJrZFBJbFA4YmNINVNlcTE0c2hzdHJoX1BCUUVHNGRuNmlSYV9PRjZpWHltb21RMTVHY0VRTjZqTEQ4NnpNQUZWRy1nNjNZNXVxVVFzamg4N3JVRGJkREtwR01KSDM0R0xnTVJhR0lLemdxV0xnZk4zVUVSUndUdGc?oc=5",
-     "date": "Thu, 03 Dec 2026 19:29:06 GMT",
-     "summary": "ASU’s Reed Harris, Arizona’s Isaiah Mizell among All-Big 12 First Team selections Arizona Sports"
+     "title": "Sparse representation for ASU, Arizona on All-Big 12 football team - Sacramento Bee",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ncndQdnEzMFBYUEI3WTk2X19mYkVNUEZ2bWpZakNzbWY2NlFBcmIybWRyNmVOVW05ZVM1MWtsTExxN1Y4MF92NXk0dFRmS3U2czRQV1lmdWRmcTRNdTBrNg?oc=5",
+     "date": "Wed, 02 Dec 2026 18:23:00 GMT",
+     "summary": "Sparse representation for ASU, Arizona on All-Big 12 football team Sacramento Bee"
+    },
+    {
+     "title": "What has ASU done in the transfer portal? - Arizona Sports",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPem90M29VQUFnM1NrVENZY3V1cFVrLVlWT0s0SUlsaHBSaFBLNDZCZkxObmlLVjBkeFBXY05KX0NxZy0tZnhGNHdEeHViRjQ1TWNHY3c3MmgwRXFwc1BfQUdkMzFpVzdsRUw2Rnd1RTY5aEVKRDkxcU9iaVdKMjgxS3FFQlVHejU5?oc=5",
+     "date": "Sat, 05 Dec 2026 19:05:00 GMT",
+     "summary": "What has ASU done in the transfer portal? Arizona Sports"
     },
     {
      "title": "Arizona football moves up in AP Top 25 after Territorial Cup win - Yahoo Sports",
@@ -454,40 +457,16 @@
      "summary": "Arizona football moves up in AP Top 25 after Territorial Cup win Yahoo Sports"
     },
     {
-     "title": "Arizona embarrasses ASU in 100th Territorial Cup game - azcentral.com and The Arizona Republic",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQU0ZucmhOTl91MVI3ZUFRcUgwSWJzOW1WYk5UdDNkNkM2Z3h1c2ZJZV9vY0hrelE5ZE5IQjhNak9BUnA5R1pMSGpocDl6WUxMSDhhdDl2LV93elY1V0p3TkthNm5wamt3dXMzMEdzWG9NRFFWSEdRZXhWY05VNzdKT2tFRzBacS1ubzNmVlJicjJsV0dRSW9DU09rVU9tYml4UHEwUGdMMlhGSFc1c3RsSXIyUy1hUQ?oc=5",
-     "date": "Sun, 29 Nov 2026 05:55:42 GMT",
-     "summary": "Arizona embarrasses ASU in 100th Territorial Cup game azcentral.com and The Arizona Republic"
-    },
-    {
-     "title": "Cal State Bakersfield Roadrunners vs. Arizona State Sun Devils: Game Highlights - ESPN",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE10eHJpbGsxX3VVdEU0bFc1VjZ3NXZNV2l1dlNkNHhoNFdBQmN2Qy01eTVXd2N2c0xTTHE5bTdaZFpfaHh5YVI1QmhTWXVHOXRac19SdU93dFdwYzlXNUFYcDFmVERJUFRqYWdjcFJ3?oc=5",
-     "date": "Sat, 28 Nov 2026 23:30:23 GMT",
-     "summary": "Cal State Bakersfield Roadrunners vs. Arizona State Sun Devils: Game Highlights ESPN"
-    },
-    {
-     "title": "ASU’s fake punt attempt goes disastrously, ends in pick-6 for Arizona - Arizona Sports",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTi00ZFJqci1haEl0VnhKb0JLM0NDblRnTkJmbzJWRDdQbU5ZcEhDTlRtczhKSGRkS0UxemNySnBEcDdBMDVxUGg2OWdTR2hiRWxaZUJIMkI5ZVIwUGlNTkxTOXh3bG84TDMyTjMwU2ZiWW5OVGIwc1A3RkRjRVIxNFpzMDBuU1Zsejgw?oc=5",
-     "date": "Sun, 29 Nov 2026 03:36:22 GMT",
-     "summary": "ASU’s fake punt attempt goes disastrously, ends in pick-6 for Arizona Arizona Sports"
+     "title": "Arizona State hiring OC Sean Brophy from Oklahoma State - Arizona Sports",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaWE5MTMyaWpGUFdKY2RXajhvOTM1djRieVhPYkU4RG9DeHFyUzNtNnJxd1drcEpUNFh5R19lQXpNY2hWVVpDSGQxVGE1amNOU2tXN0RmZTlvSVphWGdJMlYyYzU2cGFWVGFrLUw3WUR5VmFLUV9VcGNycVhkSkNRZzBqN1l2Sk9KOEUxUWt5dk1rZEhaTWVTOHdjOEdBYzFUc1pFOXFkX0I0bW5leGg3Vnk3Zw?oc=5",
+     "date": "Mon, 30 Nov 2026 17:21:05 GMT",
+     "summary": "Arizona State hiring OC Sean Brophy from Oklahoma State Arizona Sports"
     },
     {
      "title": "Arizona State Creates Head Turning Move After Sean Brophy News - Yahoo Sports",
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRS03MmdsTW8zVTlodENJRVRidmhINHZNMkF1dGhYWXI2bUJGX2h2c0t3a3pJUTM0NHFTVXdGLUoyS3pLMFRxc3J2SE5tZTZRN1RDVXgxTDF6Z2hXNXN6dnllMXdhZHQyd0xDOXVPQ3dqRHFFMnpCRWZJLVZ2eGhFWkZ4czlEcE10NndzNjZvMWc1eDFlYjNfRGhab3pRRVVBVmc?oc=5",
      "date": "Wed, 02 Dec 2026 06:47:00 GMT",
      "summary": "Arizona State Creates Head Turning Move After Sean Brophy News Yahoo Sports"
-    },
-    {
-     "title": "Reed Harris starts for ASU in Territorial Cup with Omarion Miller already ruled out - Arizona Sports",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPU0xEdXhBTGk2bG5VeVAxdHAtVHJ5MGo2NU5aTzJaMXJuM01vcUEwYkJsMnE5WTlLZlk3ejNpTHlRTTFISmI4U2hfemEwUG9Rc3BucGM2dy1kbm45bk14eW5xWFUtSmlpQm5EQnlVVWJuNE85cFJyY3k0WVVpeXE3eUsyT3l0OGZjYUVoSkVqMDQ5UDFBOVZtTmdFSHB5OXktQTc4Z2EyMA?oc=5",
-     "date": "Sun, 29 Nov 2026 00:53:00 GMT",
-     "summary": "Reed Harris starts for ASU in Territorial Cup with Omarion Miller already ruled out Arizona Sports"
-    },
-    {
-     "title": "ASU QB Jake Fette Sends Honest Message After Crushing Loss to Arizona - Yahoo Sports",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYXNHZ1F4M3dKSWRqYUdScGRTZlR4MG5qbUZ1QnhUaUw4THlxNFR0bkZ1ZWpvdDZFNW1XTXY5bWhoZEM4eWtlZkVneTJ6aTFOdzAtRmNDdGpOcFFCSmRKakxpMnptcWhXZ2RyeUJfTnRkSlNBNXJ4eThXZVRNejdwcGQ5U3BEZTRocnpDMmVWUjVRTkU?oc=5",
-     "date": "Mon, 30 Nov 2026 11:19:45 GMT",
-     "summary": "ASU QB Jake Fette Sends Honest Message After Crushing Loss to Arizona Yahoo Sports"
     },
     {
      "title": "Arizona moves up to No. 14 in AP top 25 poll, Big 12 gets 4 teams in top 15 - Arizona Sports",
@@ -502,46 +481,10 @@
      "summary": "Kenny Dillingham reportedly turns to his former high school quarterback to fix Arizona State’s offense Yahoo Sports"
     },
     {
-     "title": "Arizona State hiring OC Sean Brophy from Oklahoma State - Arizona Sports",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaWE5MTMyaWpGUFdKY2RXajhvOTM1djRieVhPYkU4RG9DeHFyUzNtNnJxd1drcEpUNFh5R19lQXpNY2hWVVpDSGQxVGE1amNOU2tXN0RmZTlvSVphWGdJMlYyYzU2cGFWVGFrLUw3WUR5VmFLUV9VcGNycVhkSkNRZzBqN1l2Sk9KOEUxUWt5dk1rZEhaTWVTOHdjOEdBYzFUc1pFOXFkX0I0bW5leGg3Vnk3Zw?oc=5",
-     "date": "Mon, 30 Nov 2026 17:21:05 GMT",
-     "summary": "Arizona State hiring OC Sean Brophy from Oklahoma State Arizona Sports"
-    },
-    {
-     "title": "Arizona State football’s Kenny Dillingham hoping Drew Mestemaker whisperer will fix Sun Devils’ offense - Yahoo Sports",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSld4WUZ2QjIwblpiVkdZdHZHTXAtNmh0emhxdlFIUk1xc0d4Tzh1NGwwQ293bk9LM2dvOXNRWms0QnpCcEJvdWRMLXFpR0JLVU5MNm92VkZKd055cEh0R3RlUHNCRzY5X29IVkFBNkg1azlmTFlHdzJBQ2xfZ3BnaV8yOXBycU91R1FVQ1hUZzRRbkY0Qk5QVGRIelZVaEZKZXhBOTk1dnA?oc=5",
-     "date": "Mon, 30 Nov 2026 18:38:53 GMT",
-     "summary": "Arizona State football’s Kenny Dillingham hoping Drew Mestemaker whisperer will fix Sun Devils’ offense Yahoo Sports"
-    },
-    {
-     "title": "Arizona's Noah Fifita matches mark by UCLA's Dorian Thompson-Robinson - Yahoo Sports",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSnlyNjlUdVpxVDJpSWdJcnVhSUlhRzI3SHh1Rzc4QmhFWVpQQkZmY25nY3NBczRwQ09GTm9GalhPb3ROdjdweGJGUkU2Z1R4R05kR3JLRGJSWThuM2hzVDBiZFlCanZvdG0tWnppWTF4WUQyQ2Y4b1Y2TzRmc2V4dmhZdjFZMW9iUHQ5eHhidndhaGxVdjNnZDBCelA4UHo3?oc=5",
-     "date": "Tue, 01 Dec 2026 02:18:00 GMT",
-     "summary": "Arizona's Noah Fifita matches mark by UCLA's Dorian Thompson-Robinson Yahoo Sports"
-    },
-    {
-     "title": "Arizona State football signing day tracker: ASU inks 4-stars on both sides of the ball - Arizona Sports",
-     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNa3BYMkJrMlhYa2dscnNaV0lubkt5aW54TFpyTDl0d3VqXzV5ZURIYTNGUFBKZHIyWWlKallJWW5ONm9KTkxDV1pXd1piUnFLc191LWJmMWpnRmNjRFJ2RUh0YWJ6NjRhYlBCbThMX2lJWVdBRW5aYkZVb3oybGljR2d6enVnaGZkd2w1QmVVU1FGd2JsT0ZKbnFDcWNKdGJmbTRWODV0ajE0d1pFa0llRjdLMllQS3JXOFFtampxTWw2Q2NjdmxweVRpRE9GLUZSN24wejl6NnBfTms?oc=5",
-     "date": "Wed, 02 Dec 2026 17:01:55 GMT",
-     "summary": "Arizona State football signing day tracker: ASU inks 4-stars on both sides of the ball Arizona Sports"
-    },
-    {
-     "title": "Tracking snap counts and PFF grades from Arizona’s win vs. Arizona State - Yahoo Sports",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNWZvZ1pGTG5SVDk5VE9jVUZRbzF3MzdnbENya29qaUotQ0p0WW1GS3FnZkR4WlpuZXA1RC1LcDBIbHp3MmEyQlZ4em1wdmM2VnF0YWk3aEdzaDZnREtHMm5mZ05BLTUzMm1wRjR6WWFyUXhpTFgwQnA1eTJEeDQwTkdkUThWM3ZpVlZBa1pJQ2ZVdGp0MWZySGNVd2xVZw?oc=5",
-     "date": "Sun, 29 Nov 2026 21:00:00 GMT",
-     "summary": "Tracking snap counts and PFF grades from Arizona’s win vs. Arizona State Yahoo Sports"
-    },
-    {
-     "title": "ASU will not bring back offensive coordinator Marcus Arroyo after 3 seasons, per reports - Arizona Sports",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUjZzeTJsQ0hIbGRRVThQMUduRG4zdjlTWG9TUzVfNlhMTDg1bUVXanZsRGtuRlBNckw0TmF5ajE3MzFMeXZ5M1ZsRkRhM2hDM3N3b3N4ZTk2Y0pEMmk0V0doQjc2MDdYTmZEb09WT3NUbnQ3MUhkUzZhQTNLU0JPT0J3bmhUdm5k?oc=5",
-     "date": "Mon, 30 Nov 2026 00:14:01 GMT",
-     "summary": "ASU will not bring back offensive coordinator Marcus Arroyo after 3 seasons, per reports Arizona Sports"
-    },
-    {
-     "title": "Utah defeats Texas Tech in thrilling fashion to win Big 12 title, finish regular season undefeated - Arizona Sports",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBFRHZWbmV1dnNFSXFMSjRtS1hqQmlKZjNFYWxoNEpseEEyVl9FeHFuT20tQjVUN2hjUHEyeVpTR2NncDlDYVVoNzNKV2xXWGczSHdJM2NmelRtLXk1a3RWNUF0TG44cm9mZTFhT1RzOFBFSkZTSTd2UFh3?oc=5",
-     "date": "Sat, 05 Dec 2026 14:27:41 GMT",
-     "summary": "Utah defeats Texas Tech in thrilling fashion to win Big 12 title, finish regular season undefeated Arizona Sports"
+     "title": "ASU QB Jake Fette Sends Honest Message After Crushing Loss to Arizona - Yahoo Sports",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYXNHZ1F4M3dKSWRqYUdScGRTZlR4MG5qbUZ1QnhUaUw4THlxNFR0bkZ1ZWpvdDZFNW1XTXY5bWhoZEM4eWtlZkVneTJ6aTFOdzAtRmNDdGpOcFFCSmRKakxpMnptcWhXZ2RyeUJfTnRkSlNBNXJ4eThXZVRNejdwcGQ5U3BEZTRocnpDMmVWUjVRTkU?oc=5",
+     "date": "Mon, 30 Nov 2026 11:19:45 GMT",
+     "summary": "ASU QB Jake Fette Sends Honest Message After Crushing Loss to Arizona Yahoo Sports"
     },
     {
      "title": "ASU beats Montana with rebounding dominance - Arizona Sports",
@@ -550,19 +493,85 @@
      "summary": "ASU beats Montana with rebounding dominance Arizona Sports"
     },
     {
+     "title": "Arizona State football’s Kenny Dillingham hoping Drew Mestemaker whisperer will fix Sun Devils’ offense - Yahoo Sports",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSld4WUZ2QjIwblpiVkdZdHZHTXAtNmh0emhxdlFIUk1xc0d4Tzh1NGwwQ293bk9LM2dvOXNRWms0QnpCcEJvdWRMLXFpR0JLVU5MNm92VkZKd055cEh0R3RlUHNCRzY5X29IVkFBNkg1azlmTFlHdzJBQ2xfZ3BnaV8yOXBycU91R1FVQ1hUZzRRbkY0Qk5QVGRIelZVaEZKZXhBOTk1dnA?oc=5",
+     "date": "Mon, 30 Nov 2026 18:38:53 GMT",
+     "summary": "Arizona State football’s Kenny Dillingham hoping Drew Mestemaker whisperer will fix Sun Devils’ offense Yahoo Sports"
+    },
+    {
+     "title": "Arizona State football signing day tracker: ASU inks 4-stars on both sides of the ball - Arizona Sports",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNa3BYMkJrMlhYa2dscnNaV0lubkt5aW54TFpyTDl0d3VqXzV5ZURIYTNGUFBKZHIyWWlKallJWW5ONm9KTkxDV1pXd1piUnFLc191LWJmMWpnRmNjRFJ2RUh0YWJ6NjRhYlBCbThMX2lJWVdBRW5aYkZVb3oybGljR2d6enVnaGZkd2w1QmVVU1FGd2JsT0ZKbnFDcWNKdGJmbTRWODV0ajE0d1pFa0llRjdLMllQS3JXOFFtampxTWw2Q2NjdmxweVRpRE9GLUZSN24wejl6NnBfTms?oc=5",
+     "date": "Wed, 02 Dec 2026 17:01:55 GMT",
+     "summary": "Arizona State football signing day tracker: ASU inks 4-stars on both sides of the ball Arizona Sports"
+    },
+    {
+     "title": "Arizona's Noah Fifita matches mark by UCLA's Dorian Thompson-Robinson - Yahoo Sports",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSnlyNjlUdVpxVDJpSWdJcnVhSUlhRzI3SHh1Rzc4QmhFWVpQQkZmY25nY3NBczRwQ09GTm9GalhPb3ROdjdweGJGUkU2Z1R4R05kR3JLRGJSWThuM2hzVDBiZFlCanZvdG0tWnppWTF4WUQyQ2Y4b1Y2TzRmc2V4dmhZdjFZMW9iUHQ5eHhidndhaGxVdjNnZDBCelA4UHo3?oc=5",
+     "date": "Tue, 01 Dec 2026 02:18:00 GMT",
+     "summary": "Arizona's Noah Fifita matches mark by UCLA's Dorian Thompson-Robinson Yahoo Sports"
+    },
+    {
+     "title": "ASU will not bring back offensive coordinator Marcus Arroyo after 3 seasons, per reports - Arizona Sports",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUjZzeTJsQ0hIbGRRVThQMUduRG4zdjlTWG9TUzVfNlhMTDg1bUVXanZsRGtuRlBNckw0TmF5ajE3MzFMeXZ5M1ZsRkRhM2hDM3N3b3N4ZTk2Y0pEMmk0V0doQjc2MDdYTmZEb09WT3NUbnQ3MUhkUzZhQTNLU0JPT0J3bmhUdm5k?oc=5",
+     "date": "Mon, 30 Nov 2026 00:14:01 GMT",
+     "summary": "ASU will not bring back offensive coordinator Marcus Arroyo after 3 seasons, per reports Arizona Sports"
+    },
+    {
+     "title": "Tracking snap counts and PFF grades from Arizona’s win vs. Arizona State - Yahoo Sports",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNWZvZ1pGTG5SVDk5VE9jVUZRbzF3MzdnbENya29qaUotQ0p0WW1GS3FnZkR4WlpuZXA1RC1LcDBIbHp3MmEyQlZ4em1wdmM2VnF0YWk3aEdzaDZnREtHMm5mZ05BLTUzMm1wRjR6WWFyUXhpTFgwQnA1eTJEeDQwTkdkUThWM3ZpVlZBa1pJQ2ZVdGp0MWZySGNVd2xVZw?oc=5",
+     "date": "Sun, 29 Nov 2026 21:00:00 GMT",
+     "summary": "Tracking snap counts and PFF grades from Arizona’s win vs. Arizona State Yahoo Sports"
+    },
+    {
      "title": "Sun Devil Extra: Graham Rossini talks Football loss to Arizona, JJ Van Niel previews NCAA tournament - Arizona Sports",
      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNMG9hY2VYZ25Cd3ZsSG1PYkI1QWpMS2lGSXppbzJNRXFIV25sQm9nTVMzaDhrZTRESG5oUVhXUHdZVlNXcm4yOS1ubWs5VUMwVEx1dDdHZEI1ckNOSy1UblA2SnhfUG9tX1VfbndJSmxadG1hb1B0UkV6V1QtamplU2Z0aDRlZU5ySkpwRkExV2N3Tzg1UmdxNHozNkN4cHdULXNueE5NVFdrc0FGVHdtSk5Ia3VPeGVaVlRoLVVwQXVkVlBWX2E5RlpIaTd1czVZbTM0QXhpWlh5UHM0WXlxNGpnMFFtX1g2dVNuMWxNZkVVT2xnRXEzeDFEYw?oc=5",
      "date": "Wed, 02 Dec 2026 20:43:58 GMT",
      "summary": "Sun Devil Extra: Graham Rossini talks Football loss to Arizona, JJ Van Niel previews NCAA tournament Arizona Sports"
     },
     {
+     "title": "Oklahoma State dominates Grand Canyon hoops, delivers first loss - Yahoo Sports",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQlJvOS1OM0JnY3pJNW96VEMxTmZ2UDRKN0ZuaU4xTmM5XzRmZldmem5lWV84YmFJNDFqd3UyNkdJaHkyMjNja2VSbkYwQmRTU0VGcl9xT0d3aVdPeW9QVXFzeFhqRlk2c1pJamVGNzdSa3lFRVVvOXRKck84d1VSSFJKSG9Vd1VNQzd3Qk84OTJFVUtUZEV6OGo2OHgzT3FlbXlvem9R?oc=5",
+     "date": "Wed, 02 Dec 2026 18:23:47 GMT",
+     "summary": "Oklahoma State dominates Grand Canyon hoops, delivers first loss Yahoo Sports"
+    },
+    {
      "title": "Broncos mourn death of assistant coach Jamar Cain, who previously coached at ASU - Arizona Sports",
      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWDF0SFQyVVdJalRZLUdrUWlaMEpJOEFuNDFpdTFCMkhrVWdJX0czYkozQXlBZVpHVnh3NVlGUHBVUmlmcG5xMlNUQUp6Qzlzc056RWpVdXhsdDlDMW5ETDVQY3d4ejZYYlgxX0daSWR4TVVUNm56YWRrbzktc042eXJGeEhPNU5Lamc?oc=5",
      "date": "Tue, 01 Dec 2026 00:23:33 GMT",
      "summary": "Broncos mourn death of assistant coach Jamar Cain, who previously coached at ASU Arizona Sports"
+    },
+    {
+     "title": "Arizona Faces QB Transfer Decision After Noah Fifita - Yahoo Sports",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNVN2ZENYMVNnRTc4ZGRzUmQ0eHY3SWVvVmdxR3ctQ3dsNEozSjUzYVdwMkwzMVJmb3JMcUxOOS1wWVNLbkkyR0VMYllTaFpQTVpSbElaT2g2TnJoUDRxdUgxd2pTdkhpa2lhRlYzTUhaNTk5Um5PMjBvUmFYSnQxaDRfelZFeUJxUW4wbmZRWjhRWjMxbDBQejFIY3o1b0lndmc?oc=5",
+     "date": "Mon, 30 Nov 2026 15:23:31 GMT",
+     "summary": "Arizona Faces QB Transfer Decision After Noah Fifita Yahoo Sports"
+    },
+    {
+     "title": "From ‘misery’ to mauling ASU, Arizona has set a standard under Brent Brennan - Yahoo Sports",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPLVkzR3Y2QnNxdnd6V2pJUW5nMHYyQzFMUU8xcjJkMDRIeklEU2N0ZUdHTmFGWXlhbUs5TXZua1F0OVhkaGJlSk9kaW1hZzhVMFJCbnlvOUNvOTZaOGU1S2gzdlptZ1N3UVhYVDlYYnkteFhDZ2Q0VUNkN09nUFpXMktQWDRnM1AxM0xYTEs1WFdTRUdSb0NMbVpKY3A?oc=5",
+     "date": "Tue, 01 Dec 2026 13:00:00 GMT",
+     "summary": "From ‘misery’ to mauling ASU, Arizona has set a standard under Brent Brennan Yahoo Sports"
+    },
+    {
+     "title": "Cardinals Clearly Have Bigger Priority Than Aaron Rodgers - Sports Illustrated",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNekRuMXdscTlTUkdKVTRxOXRiZmcyQXp6R3Y3aVlBT1loSEZyQlJqdzBuc19YczJoUU9McG1jVkVRUGozR0pVZkhmMFdlWnRCMlVNdzdvVHlDbXA2RXhrM2xJb2g1ZGc4ejh0TkhkOHJxRnctOFdWV2JZTWZsc0Iza19rakFSWnZQamR5cTdQckc3NHByWVZucE9RMU9xNExsOUktT053?oc=5",
+     "date": "Sun, 29 Nov 2026 20:55:00 GMT",
+     "summary": "Cardinals Clearly Have Bigger Priority Than Aaron Rodgers Sports Illustrated"
+    },
+    {
+     "title": "Cardinals should trade up for Drew Mestemaker instead of settling at QB - Raising Zona",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdzNNeWF3eC1hamk1WjN0WUZzSXE5TmlFRWtyUTdvMVc4LS1SVzltYkhTZUx6cl9xOWFubEJSVFA3QVJlOThiczVUXzhUZ05YTVZHUFFlYkxoUmluMURTY3R4UjRHN0h6Um1Gek9ZZm9fQS1OajlXQUtJU2o5LWFNbnBGdlo?oc=5",
+     "date": "Sat, 05 Dec 2026 17:39:23 GMT",
+     "summary": "Cardinals should trade up for Drew Mestemaker instead of settling at QB Raising Zona"
+    },
+    {
+     "title": "Oklahoma State Offensive Coordinator Sean Brophy Set To Become Next Arizona State Football OC - Sports Illustrated",
+     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQTWNUZlNiVzhRVF85NnBvN3c5S2RMN2NSU0JDUkNGMHRCZktCQjFYTldUNy16MFktWmx6ZW5seUJtUmpTRktmOGtyNFk0M1JDbC1pZlFOeEwxT1BveVpySnJzMW1pZnAxSU8zaWlxNTRvSjZiSDYxWUJ3ekJGTk1Nbk5aX0xyVjF0Zm51Z1RDRklISXN0cXV3eU1NZ2RpRG9ZWjVVVlc2ZWc4OTRFRHI0LVh1WDdzLVdhR3J6SHpIXzV3ZUR3c0xJcUxoenR4Tm5rRGFOTkt1aGwzRE9OenZNWEtVZkhqNl9HYXdGdld0c09icUVqRS1v?oc=5",
+     "date": "Mon, 30 Nov 2026 17:37:18 GMT",
+     "summary": "Oklahoma State Offensive Coordinator Sean Brophy Set To Become Next Arizona State Football OC Sports Illustrated"
     }
    ],
-   "fetched_at": "2026-12-05T20:37:14.904Z",
+   "fetched_at": "2026-12-06T07:42:44.433Z",
    "source": "https://news.google.com/rss/search?q=%28Arizona%20Diamondbacks%29%20OR%20%28Arizona%20Cardinals%29%20OR%20%28Phoenix%20Suns%29%20OR%20%28Arizona%20Wildcats%29%20OR%20%28Arizona%20State%20Sun%20Devils%29%20when%3A7d&hl=en-US&gl=US&ceid=US:en"
   },
   "sports-national": {
@@ -719,10 +728,19 @@
     }
    ],
    "fetched_at": "2026-12-05T20:37:14.904Z",
-   "source": "https://news.google.com/rss/headlines/section/topic/SPORTS?hl=en-US&gl=US&ceid=US:en"
+   "source": "https://news.google.com/rss/headlines/section/topic/SPORTS?hl=en-US&gl=US&ceid=US:en",
+   "last_fetch_attempt": "2026-12-06T07:42:44.433Z",
+   "last_fetch_error": "HTTP 429",
+   "stale": true
   },
   "native-ict": {
    "items": [
+    {
+     "title": "Gov. Mills gives farewell address to legislators as they get to work",
+     "link": "https://ictnews.org/news/gov-mills-gives-farewell-address-to-legislators-as-they-get-to-work/",
+     "date": "Sun, 06 Dec 2026 00:00:00 +0000",
+     "summary": "Gov. Janet Mills gives her farewell address in the Maine Senate before swearing in members of the 133rd Legislature on Dec. 2, 2026. (Photo by Emma Davis/ Maine Morning Star) \" data-large-file=\"https://ictnews.org/wp-content/uploads/2026/12/Janet-Mills-1024x683.jpg\" /> Lawmakers also recognized the expanded Wabanaki representation in the 133rd Legislature. The post Gov. Mills gives farewell addres…"
+    },
     {
      "title": "Federal judge upholds EPA’s extraordinary ban of Pebble Mine in Alaska",
      "link": "https://ictnews.org/news/federal-judge-upholds-epas-extraordinary-ban-of-pebble-mine-in-alaska/",
@@ -776,15 +794,9 @@
      "link": "https://ictnews.org/news/tribal-nations-file-suit-to-vacate-army-corps-of-engineers-line-5-tunnel-project-permit/",
      "date": "Thu, 03 Dec 2026 13:00:00 +0000",
      "summary": "Nichole Keway Biber, the Mid-Michigan campaign organizer for Clean Water Action and a Tribal citizen of the Little Traverse Bay Bands of Odawa Indians, calls out concerns in Enbridge’s Line 5 tunnel project plan. Aug. 26, 2025. (Photo by Kyle Davidson, Michigan Advance) \" data-large-file=\"https://ictnews.org/wp-content/uploads/2025/08/IMG_5317-2048x1365-1-1024x683.jpg\" /> Tribal nations from throu…"
-    },
-    {
-     "title": "When good governance fails … pick up the other tools",
-     "link": "https://ictnews.org/politics/when-good-governance-fails-pick-up-the-other-tools/",
-     "date": "Thu, 03 Dec 2026 00:00:00 +0000",
-     "summary": "(Photo courtesy of Mark Trahant) \" data-large-file=\"https://ictnews.org/wp-content/uploads/2026/12/image.jpg\" /> ANALYSIS: The coming unintended consequences for major development projects The post When good governance fails … pick up the other tools appeared first on ICT ."
     }
    ],
-   "fetched_at": "2026-12-05T20:37:14.904Z",
+   "fetched_at": "2026-12-06T07:42:44.433Z",
    "source": "https://ictnews.org/feed"
   },
   "native-nations": {
@@ -802,16 +814,16 @@
      "summary": "Navajo Nation presidential election recount indicates larger win margin for Crystalyne Curley Santa Fe New Mexican"
     },
     {
-     "title": "How Community Relationships Support Infection Prevention on the Navajo Nation - Infection Control Today",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQmkyUHQ5VUhXWjNTdHJVTEJ6bXZ4dFNuYzgzT1NhTEdTZWhCV2FtTUIwZHNtcDliWEk5SDBXdUtCRTgzREw5ckJpdXVyT082dnlWQWZrT2xvUGxGbGZqQ3Q1Q0NQd1FpWFRaNzctb2pJUXNERmdFTmVpSzBiUGNNNGkzcHF6UnpHODIzVGZsRE0wX0lmeng2OXAtNy1MWG5OdzFUSG1WLUlPMEl1YXIwQTlZRQ?oc=5",
-     "date": "Thu, 03 Dec 2026 14:39:06 GMT",
-     "summary": "How Community Relationships Support Infection Prevention on the Navajo Nation Infection Control Today"
-    },
-    {
      "title": "Sharing meals, stories and moments of gratitude across the Navajo Nation - Navajo-Hopi Observer",
      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPcmlETEpJWTdJa1lRZTgwR0RmeDZ1eVgzSjVTT3Ffelk2RkhFNkhKRnhLdDc5cUlIU1JsUzBUTi1POWZQVS1aRGRhN29LbmZiME5CaU4xV2NaVi15eWxfanp0MFQ4cW9KV05uc3VHVE5ScGs0YkdRbGJCcTlqMXo1SVNsRy1FYU5nSDZhQVZ6dUlTQ2Fsd0FQcXBtSU5LUl9jd19ld0puek5ycnJjZ3VWTEZDY2ptUFBfemhNbDhKZGd5YnZ6cGxUNHFGTTRxRkhnb0JKM0FhZ3haSEFtLWRiVjdMcnU1S0w3?oc=5",
      "date": "Tue, 01 Dec 2026 15:35:00 GMT",
      "summary": "Sharing meals, stories and moments of gratitude across the Navajo Nation Navajo-Hopi Observer"
+    },
+    {
+     "title": "How Community Relationships Support Infection Prevention on the Navajo Nation - Infection Control Today",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQmkyUHQ5VUhXWjNTdHJVTEJ6bXZ4dFNuYzgzT1NhTEdTZWhCV2FtTUIwZHNtcDliWEk5SDBXdUtCRTgzREw5ckJpdXVyT082dnlWQWZrT2xvUGxGbGZqQ3Q1Q0NQd1FpWFRaNzctb2pJUXNERmdFTmVpSzBiUGNNNGkzcHF6UnpHODIzVGZsRE0wX0lmeng2OXAtNy1MWG5OdzFUSG1WLUlPMEl1YXIwQTlZRQ?oc=5",
+     "date": "Thu, 03 Dec 2026 14:39:06 GMT",
+     "summary": "How Community Relationships Support Infection Prevention on the Navajo Nation Infection Control Today"
     },
     {
      "title": "Federal agencies move to transfer 45,000 acres of Arizona land to Hopi Tribe - KTAR News 92.3 FM",
@@ -826,12 +838,6 @@
      "summary": "A new weather station is a welcome installation for the flooded Navajo Nation KUNC"
     },
     {
-     "title": "Navajo Nation welcomes holiday season by gifting state Capitol tree to Gov. Hobbs - KJZZ",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSEVvZkFGRWJPSVkwQWdCQV9BMU5SdF8zakRmRHBqTWxDZ0R1Zk5iZDlYSGk4S3F1anh3RmJBbWg3czN4Q05uRVVvMWg5MGY2XzBoVUg2WklEM2dVSmp3S3dpeUJFR2w5TUJkbWI3akY0eEtKVmtpQUl4Q29wUjdiNUtCbGdTUnBIWC1LUnk0SWZlQ2I0RGU2ME93NGhraHZ3dTZ0a21nQ2o2aXZ4eU5tNTNWYlhfc2JOWThKNEloX1k2cGxnbzRrQUg3N2FSMGtJczZB?oc=5",
-     "date": "Wed, 02 Dec 2026 15:37:00 GMT",
-     "summary": "Navajo Nation welcomes holiday season by gifting state Capitol tree to Gov. Hobbs KJZZ"
-    },
-    {
      "title": "Navajo Nation to conduct recount in presidential election - Buffalo’s Fire",
      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcDAwR2VRRmpHaDY1ZEJaSy1Vd1loanJRMURLbXNpbk5acHlLc2RIRkdDTlo5UjYwWVpBdVJHbmVPNlFackFOcXFBcU1KTTlyaXVnSHZBR2J1QkgtVENlajlUQTZOdWY1Tzd0WWRfdDBQR2l4Qnh0N25GRW00RlJLby04ZWVKVGthWXJTa2MxYkxYS3JtdjV4NGZfTDBXdWpxV3FhTQ?oc=5",
      "date": "Thu, 26 Nov 2026 07:02:25 GMT",
@@ -844,22 +850,22 @@
      "summary": "Navajo Nation gifts Arizona’s Capitol Christmas tree KNAU"
     },
     {
+     "title": "Navajo Nation president and vice president-elect reaffirmed - azcentral.com and The Arizona Republic",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMl9MblQ1dE9waFRlRXhzdDJjTVdpM213RThJT2tERDNsRFNPUWV1Y09UY18xcXFRNXN4VWJIQzhGX29iV3RpLW02LWF4enlSM01tOHpTYVVGdktUS1o0N2pwNXhYR084YmFsMkJWcGdRM3I5TGZiSUl6Rk9NZnhubERZeVM0R0ZGMExHYkE5UUR2d3dKVzVQMUh4dzlPX2VuQnYwS3BCdXMxNmw2MVRPM3hjV2k3ejFSU2xBWWVvU3RoV2ZwMFRJ?oc=5",
+     "date": "Sat, 05 Dec 2026 12:03:49 GMT",
+     "summary": "Navajo Nation president and vice president-elect reaffirmed azcentral.com and The Arizona Republic"
+    },
+    {
      "title": "Man accused in Navajo Nation killing rearrested after alleged halfway house violations. - Salt Lake City Weekly",
      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWWN0cGV2a3ktSjd2bW9VQjJPRWt1djlQaWk5TjdCSkNCX3dvWFZZbl85Nkl6bEx2OEQ4RlhJckhkOG1NMG1Jd1Y0bHpMT2tPUlZpT0YxZjFLZ2xvT2JwX0VPRko0b3dELUxRSEhjLVhORHNxTUdINTlZV19JY2RGcW03Z1piMl9ONktKV0Z2bDNQRDlqSXcza2piWFdiUnEwTzcyREZpVDJRQlJsSnUzQVM4SjRYNmlJWGtkeHdQbjBiekRBaXc?oc=5",
      "date": "Wed, 02 Dec 2026 17:07:35 GMT",
      "summary": "Man accused in Navajo Nation killing rearrested after alleged halfway house violations. Salt Lake City Weekly"
     },
     {
-     "title": "Navajo Nation president and vice president-elect reaffirmed - azcentral.com and The Arizona Republic",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMl9MblQ1dE9waFRlRXhzdDJjTVdpM213RThJT2tERDNsRFNPUWV1Y09UY18xcXFRNXN4VWJIQzhGX29iV3RpLW02LWF4enlSM01tOHpTYVVGdktUS1o0N2pwNXhYR084YmFsMkJWcGdRM3I5TGZiSUl6Rk9NZnhubERZeVM0R0ZGMExHYkE5UUR2d3dKVzVQMUh4dzlPX2VuQnYwS3BCdXMxNmw2MVRPM3hjV2k3ejFSU2xBWWVvU3RoV2ZwMFRJ?oc=5",
-     "date": "Sat, 05 Dec 2026 12:13:18 GMT",
-     "summary": "Navajo Nation president and vice president-elect reaffirmed azcentral.com and The Arizona Republic"
-    },
-    {
-     "title": "🎄✨Celebrate the Holiday Season with the 25th Navajo Nation Council! ✨🎄 Join the 25th Navajo Nation Council for its Annual Christmas Tree Lighting! Bring your family and friends for a festive evening of holiday cheer, activities, and community spirit. Enjoy fre - Facebook",
+     "title": "🎄✨Celebrate the Holiday Season with the 25th Navajo Nation Council! ✨🎄 Join the 25th Navajo Nation Council for its Annual Christmas Tree Lighting! Bring your family and friends for a festive evening of holiday cheer, activities, and community spirit. Enjoy free holiday festivities, including: Meet and greet with Santa Claus Toys for Tots Christmas caroling Festive holiday activities Refreshments 📅 Date: December 14 ⏰ Time: 5:00 p.m. – 7:00 p.m. 📍 Location: Navajo Nation Council Chamber Bundle up, bring your holiday spirit, and join us as we light up the season together! Come create special holiday memories with your loved ones and celebrate the joy of Christmas and holidays with our community. - Facebook",
      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQlVOX2J1YXFPOHAxaEtiYmM1b2tJQ3ItZmdkeVZCaWtuTWFlUklQMzFoYjVmempEQ2I3OUxtbWhGRmFuR2cxNVJVOHlBYkRJQTV0OGltczZjSThvaXJfc2R1MDgtelNTYm1JZkk1aTlFZlg3cGRNMFhxbDV4azQ5QmlnWi1peUNJaG45bVRaV3I0U3pRQXVjbnRUc2xPdk5BZFNqalpoaElNSGJGalNSaDVIZjUwdU5LZnhma203emduVUFnQWpYR2FiRFRkZ0xSZDlIbnp0b3RXS2tCWFk3M2pkUmY?oc=5",
      "date": "Fri, 04 Dec 2026 17:54:50 GMT",
-     "summary": "🎄✨Celebrate the Holiday Season with the 25th Navajo Nation Council! ✨🎄 Join the 25th Navajo Nation Council for its Annual Christmas Tree Lighting! Bring your family and friends for a festive evening of holiday cheer, activities, and community spirit. Enjoy fre Facebook"
+     "summary": "🎄✨Celebrate the Holiday Season with the 25th Navajo Nation Council! ✨🎄 Join the 25th Navajo Nation Council for its Annual Christmas Tree Lighting! Bring your family and friends for a festive evening of holiday cheer, activities, and community spirit. Enjoy free holiday festivities, including: Meet and greet with Santa Claus Toys for Tots Christmas caroling Festive holiday activities Refreshments…"
     },
     {
      "title": "Navajo Nation gifts blue spruce for Arizona Capitol Christmas tree - Navajo-Hopi Observer",
@@ -874,16 +880,22 @@
      "summary": "The Navajo Nation general election to have a recount ICT News"
     },
     {
+     "title": "Navajo presidential recount moves ahead - azcentral.com and The Arizona Republic",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYmJDdUV0VXZ5aXFiZlFYMDIyU0lPNHFDVkE3alRWU1pQY1JabDdEaUhkdEhsMTU5dWhOUDNWQU5yNl85MTc3Z3ZJMXEtRV9yYUROSU9qOTMwUGNWS0k2X2htaHUwRWY5OEhmdXd2NXVSa29aZXVzR1FhamdXSlR6TlVhLWdpYjhhY0xTUVRBNE5YNmVxeEdsSW8zLVRkQkktc2M2WjhPLTRDdFd3R3diWTR3?oc=5",
+     "date": "Wed, 02 Dec 2026 17:20:00 GMT",
+     "summary": "Navajo presidential recount moves ahead azcentral.com and The Arizona Republic"
+    },
+    {
      "title": "Navajo Gaming pays off Navajo Nation loan early - Navajo-Hopi Observer",
      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWk1ETncwNEVTZE5UVW54bmpDVjdPNHdvLVJKQ1F4REUyYXlpMDBGbGJLSW1LSXNFRjBwS1hudDc2Tmo4RW1xY3BtSEhQVGVONHBsdEw1aWZ4d3hSZ2UtRE1OTEdxYTI2d1N5bEtGb204bFlvamRaMlJkdFNRQXFXQ1o2VzNSYmVqcjJjcm1mTU5KRmRERFdLTDVveU9qeU9EZUx4Y0lZcmhja0p5UEU5bnk0VDZud3Q5cnV4R2gxMEp0eHdw?oc=5",
      "date": "Tue, 24 Nov 2026 16:00:00 GMT",
      "summary": "Navajo Gaming pays off Navajo Nation loan early Navajo-Hopi Observer"
     },
     {
-     "title": "25th Navajo Nation Council mourns loss of former Kaibeto Chapter President Franklin Fowler WINDOW ROCK, Ariz. — The 25th Navajo Nation Council extends its deepest condolences to the family of former Kaibeto Chapter President Franklin Fowler, 67, wh - Facebook",
+     "title": "25th Navajo Nation Council mourns loss of former Kaibeto Chapter President Franklin Fowler WINDOW ROCK, Ariz. — The 25th Navajo Nation Council extends its deepest condolences to the family of former Kaibeto Chapter President Franklin Fowler, 67, who passed away peacefully on Dec. 1, 2026, according to his family. “Franklin Fowler’s dedication to the Navajo people was deeply rooted in his home community of Kaibeto, but his impact extended far beyond its boundaries. His contributions will continue to benefit future generations, and we are grateful for his commitment and service to the Navajo Nation. We extend our heartfelt condolences to his wife, children, grandchildren and entire family during this difficult time,” said Speaker Crystalyne Curley. Fowler was from Kaibeto and was born on May 16, 1959. He was born to the Kin Lichíí’nii clan and born for the Naasht’ezhí Tábaahí clan. His maternal grandfather’s clan was Kin Yaa’áanii, and his paternal grandfather’s clan was Táchii’nii. - Facebook",
      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZjFuZnl6MW8xWWVzLUNuc2FsWl9qTTFmVkZEaEVyOE9pbVdDbHFjZjBycW5La2R2d2pqM0RLa1RkWWgwTlZ1Rkp1Nlg2RjVnVjVfU2hBZDhpbktHUzlSVGNtOEhBcnlvRnd3a05xejBCLUl5MkRxYlR1REx4dXF5SndKQ3RJQ25zdmlyWi1YcUV0aTJLT0VCVGpwT3dVVmZnVVVNZ1F5TmYwNVVWNE8ySHQxbHR1SnlLUzAyaVdLOFZLTm1UbTVwb0R4Y2FYdFd3MENoRDh2Y0o3OWVKMUF5SW8wNk4?oc=5",
      "date": "Fri, 04 Dec 2026 17:01:36 GMT",
-     "summary": "25th Navajo Nation Council mourns loss of former Kaibeto Chapter President Franklin Fowler WINDOW ROCK, Ariz. — The 25th Navajo Nation Council extends its deepest condolences to the family of former Kaibeto Chapter President Franklin Fowler, 67, wh Facebook"
+     "summary": "25th Navajo Nation Council mourns loss of former Kaibeto Chapter President Franklin Fowler WINDOW ROCK, Ariz. — The 25th Navajo Nation Council extends its deepest condolences to the family of former Kaibeto Chapter President Franklin Fowler, 67, who passed away peacefully on Dec. 1, 2026, according to his family. “Franklin Fowler’s dedication to the Navajo people was deeply rooted in his home comm…"
     },
     {
      "title": "Crane backs Navajo Nation request for federal disaster aid after deadly floods - Navajo-Hopi Observer",
@@ -892,28 +904,16 @@
      "summary": "Crane backs Navajo Nation request for federal disaster aid after deadly floods Navajo-Hopi Observer"
     },
     {
-     "title": "Resources and Development Committee introduces legislation to protect Navajo water, land and communities from data center development WINDOW ROCK, Ariz. — On Monday, the Resources and Development Committee (RDC) approved Legislation No. 0 - Facebook",
+     "title": "Resources and Development Committee introduces legislation to protect Navajo water, land and communities from data center development WINDOW ROCK, Ariz. — On Monday, the Resources and Development Committee (RDC) approved Legislation No. 0279-26, which proposes an indefinite moratorium on advancing generative artificial intelligence (AI) technology and developing data centers of any size within the Navajo Nation's territorial jurisdiction. The legislation aims to safeguard the health and well-being of the Navajo people, protect natural and cultural resources, preserve water supplies and uphold the sovereignty of the Navajo Nation. “The Resources and Development Committee recognizes the importance of protecting our natural and cultural resources while ensuring that the voices of our Navajo communities continue to guide decisions about emerging technologies. This legislation strengthens government transparency and provides a pathway for informed decision-making that respects our sov - Facebook",
      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOa2hyQnJmb3JBdk1hQzN0SUlHWmw2YnhIQkxQVVkza2Rza2pGMWRqWWdla2Q3a3p1R1ppQlJPME0yOHp4WG5HemNBV2FfTmpsWmFNTE1MSVdkZlVtWjhXV1BNR1VQdXBSTWFiVGpUS3pvOWJJUlExWDJ0X3hEMDBya1czSVUyYUFKZDJzZzRzUTI5blZidHJlRUJfTHp3QVJZYzdmc2NDd2ZyZTkyd3hkcFJ6dFdoR2puRENadWZ6bDZJVmtZZXExUUpOaC1jQkN0SG53cDhsRVQtZmU4QW9XTUktd2I?oc=5",
      "date": "Thu, 03 Dec 2026 23:50:13 GMT",
-     "summary": "Resources and Development Committee introduces legislation to protect Navajo water, land and communities from data center development WINDOW ROCK, Ariz. — On Monday, the Resources and Development Committee (RDC) approved Legislation No. 0 Facebook"
-    },
-    {
-     "title": "Navajo presidential recount moves ahead - azcentral.com and The Arizona Republic",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYmJDdUV0VXZ5aXFiZlFYMDIyU0lPNHFDVkE3alRWU1pQY1JabDdEaUhkdEhsMTU5dWhOUDNWQU5yNl85MTc3Z3ZJMXEtRV9yYUROSU9qOTMwUGNWS0k2X2htaHUwRWY5OEhmdXd2NXVSa29aZXVzR1FhamdXSlR6TlVhLWdpYjhhY0xTUVRBNE5YNmVxeEdsSW8zLVRkQkktc2M2WjhPLTRDdFd3R3diWTR3?oc=5",
-     "date": "Wed, 02 Dec 2026 17:20:00 GMT",
-     "summary": "Navajo presidential recount moves ahead azcentral.com and The Arizona Republic"
+     "summary": "Resources and Development Committee introduces legislation to protect Navajo water, land and communities from data center development WINDOW ROCK, Ariz. — On Monday, the Resources and Development Committee (RDC) approved Legislation No. 0279-26, which proposes an indefinite moratorium on advancing generative artificial intelligence (AI) technology and developing data centers of any size within the…"
     },
     {
      "title": "Studies on Navajo Nation link uranium waste to kidney and heart disease, cleanup sees little progress - The Cool Down",
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQS2NFak9laGoxQk5Rek54VkNQU0w5NzVpalVPNkRLa3ZBYjU4bW1FNmRjX1FjNlhaaGpmVFBmRGRvdGItbFVQRi1IdHhPV2NPWmxLbkhFWDBxTTE2SlA2cXA0bVpLZnVXVUlKRUR1ZURwLVlwZXh6UEVNVnBiRUhmSlpIbmp2Qzg?oc=5",
      "date": "Thu, 03 Dec 2026 13:03:00 GMT",
      "summary": "Studies on Navajo Nation link uranium waste to kidney and heart disease, cleanup sees little progress The Cool Down"
-    },
-    {
-     "title": "San Juan County man sentenced to 16 years prison for fatal shooting on Navajo Nation Reservation - Gephardt Daily News",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeFVwTHBhQWt0VTktMjY2VDdBT3RtLWpQSlNIcGFUNUZsWHB4bFlqVnNyVEZxRVlPVlE3X3JjTUVBM3diNFd0cjYtYkQ1dy04UDVCT2piRGxVLXQwQ2Q2VWZ1OVVHRDRnUGduU3VzMGY4aHlXNWwzcERabFhPQnNJcTVHT2hqVTBPNWp5WVZUWUV5OFh0andnYVgzdmNNYU9vcUlSZHJzY2taV2VwQndTRUpHc1JMVDNDeFJfU1B6SDdhZlZ2eUJ4Mw?oc=5",
-     "date": "Thu, 03 Dec 2026 01:12:25 GMT",
-     "summary": "San Juan County man sentenced to 16 years prison for fatal shooting on Navajo Nation Reservation Gephardt Daily News"
     },
     {
      "title": "Navajo Nation general election set for recount - National Indigenous Times",
@@ -938,9 +938,21 @@
      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNzV1anBtUDUydDNOWXpwZVRBYjAzcDRuQTlpTzI5dW1sazBabTBLMVZxZmtWeE9HaEVBampoWUpDVGxRcF9nSVkyckVuZERTRFNsSU5RRXJBZDJJNjkzZHU3V3V2N1FPSk00UU5CRjA1V2l1eUtHOEJ1ZTBFTXA1TEgxUjQ0NWdJUEh5WnVPVjFzLXFPcW5BZWp0bDhkNkI5eW9PY2FnU0RvVkkwOGpFazlBdFRGMXltZ0laUEJYX0FjbWsxRExIcDNzXzRWN0Jic0Y4?oc=5",
      "date": "Thu, 03 Dec 2026 11:00:00 GMT",
      "summary": "Tribal communities continue to endure a long, slow recovery from this year’s flooding KNAU"
+    },
+    {
+     "title": "Speaker Curley joins unveiling of ‘Ascending Girl’ sculpture honoring Indigenous women PHOENIX, Ariz. — Speaker Crystalyne Curley joined tribal leaders, state officials, international representatives and guests Saturday at the Arizona State Capitol for the unveiling of “Ascending Girl,” a sculpture honoring Indigenous women’s leadership, cultural identity and resilience. Created by master artist Johnson Yazzie, the sculpture is part of the internationally recognized Fearless Sisters collection, which promotes women’s empowerment, equality and representation. “Ascending Girl embodies the strength, wisdom and resilience of our Indigenous matriarchs, whose teachings have sustained our families, communities and sovereign nations for generations,” said Speaker Curley. “As Diné people, we are grounded in a matrilineal society where women carry sacred responsibilities as leaders, protectors, and knowledge keepers. This sculpture serves as a powerful reminder to our young Indigenous girl - Facebook",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNemFfeExWU1VXNGVXZENieFpEN0VWSURHeHJCNmNJZTNpbEJsQ1dNNzJIaXh2VFhPdUFjS1FKeTZzN0Z6V3pGODNBdkJWd1NjR19VOEVpNEhVUFM0REg4X1JwTmZGRHFMT2VsbUJQLV9nX2xJTnQ1aG05WWlSUU1OcXQ1OXVwcFdMcTh4Q0UxTnRYZlNUMGI0OF9NVnUxYXJ5SFZjUTlpVG5IMDRQSFJtbTh4bmdjaWN5UktEclhmMWVWVnJseGxlVTZMWE1SdWZpdUEwTklCeGpSYWg3bEdmam1qQQ?oc=5",
+     "date": "Wed, 25 Nov 2026 08:00:00 GMT",
+     "summary": "Speaker Curley joins unveiling of ‘Ascending Girl’ sculpture honoring Indigenous women PHOENIX, Ariz. — Speaker Crystalyne Curley joined tribal leaders, state officials, international representatives and guests Saturday at the Arizona State Capitol for the unveiling of “Ascending Girl,” a sculpture honoring Indigenous women’s leadership, cultural identity and resilience. Created by master artist J…"
+    },
+    {
+     "title": "Navajo Gaming repays $246.9M in tribal debt through KeyBank refinancing - Tribal Business News",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPb2VHOE9YemUyWmNVVGUzaG0xUWlCaHgzNHA1VTNwMVBVdnpGcWlTZTIwV1VlUTZXZUFldTBaOEUwbktjZ3hmVHkwWUd6bWtwVEplcXRnajYxc0FaYjkzVzRRTGxWV29QaGFndUFKdEtFLUtpdWhtc1BJOWhrSlV6Yl9wMDltMlQtYkVGdU84cHdSZGdXWVhna0lVS1JNNWRxcmpvR3RjbXVzQUExUUVJ?oc=5",
+     "date": "Fri, 27 Nov 2026 15:12:57 GMT",
+     "summary": "Navajo Gaming repays $246.9M in tribal debt through KeyBank refinancing Tribal Business News"
     }
    ],
-   "fetched_at": "2026-12-05T20:37:14.904Z",
+   "fetched_at": "2026-12-06T07:42:44.433Z",
    "source": "https://news.google.com/rss/search?q=%22Navajo%20Nation%22%20OR%20%22Hopi%20Tribe%22%20OR%20%22Yavapai-Apache%22%20when%3A14d&hl=en-US&gl=US&ceid=US:en"
   }
  }
