@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T18:40:18.814Z",
+ "updated": "2026-12-09T11:35:17.429Z",
  "concerts": [
   {
    "id": "17AYv0G6249IvS0",
@@ -59,6 +59,21 @@
    "price": 83,
    "status": "onsale",
    "saleStart": "2026-10-12T00:00:00Z",
+   "lineup": []
+  },
+  {
+   "id": "rZ7HnEZ1A4e8pd",
+   "artist": "Chicago",
+   "date": "2026-12-24",
+   "time": "19:00:00",
+   "venue": "Blue Note Los Angeles",
+   "city": "Los Angeles",
+   "state": "CA",
+   "url": "https://www.ticketweb.com/event/maurice-mobetta-brown-blue-note-los-angeles-tickets/15090583",
+   "img": "https://s1.ticketm.net/dam/c/bea/03d47f66-d37b-4aca-aa17-0135be64dbea_105801_RETINA_PORTRAIT_16_9.jpg",
+   "price": 19,
+   "status": "onsale",
+   "saleStart": "2026-12-04T18:00:00Z",
    "lineup": []
   },
   {
@@ -702,36 +717,6 @@
    "lineup": []
   },
   {
-   "id": "G5vzZ_p54FUhp",
-   "artist": "Chicago",
-   "date": "2027-06-15",
-   "time": "19:00:00",
-   "venue": "Sandy Amphitheater",
-   "city": "Sandy",
-   "state": "UT",
-   "url": "https://www.ticketmaster.com/chicago-sandy-utah-06-15-2027/event/1E006562D52366D6",
-   "img": "https://s1.ticketm.net/dam/a/6ff/7d04b884-0a9f-4f74-a8e0-2f688c1536ff_RETINA_PORTRAIT_16_9.jpg",
-   "price": null,
-   "status": "onsale",
-   "saleStart": "2026-11-20T17:00:00Z",
-   "lineup": []
-  },
-  {
-   "id": "vvG1IZ_49-BVD2",
-   "artist": "Chicago",
-   "date": "2027-06-27",
-   "time": "20:00:00",
-   "venue": "Humphreys Concerts By the Bay",
-   "city": "San Diego",
-   "state": "CA",
-   "url": "https://www.ticketmaster.com/chicago-san-diego-california-06-27-2027/event/0A006555E1EB4ECF",
-   "img": "https://s1.ticketm.net/dam/a/6ff/7d04b884-0a9f-4f74-a8e0-2f688c1536ff_RETINA_PORTRAIT_16_9.jpg",
-   "price": null,
-   "status": "onsale",
-   "saleStart": "2026-10-30T17:00:00Z",
-   "lineup": []
-  },
-  {
    "id": "rZ7HnEZ1AfuYaf",
    "artist": "Ambrosia",
    "date": "2027-07-07",
@@ -883,7 +868,8 @@
    "status": "offsale",
    "saleStart": "2026-12-11T18:00:00Z",
    "lineup": [
-    "Foreigner"
+    "Foreigner",
+    "Whale"
    ]
   },
   {
