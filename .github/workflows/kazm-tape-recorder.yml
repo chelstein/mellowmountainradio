@@ -304,8 +304,38 @@ jobs:
       - name: Upload to GitHub Release
         id: upload
         if: always() && steps.measure.outputs.usable == 'true'
+        # TAPE_UPLOAD_TOKEN, not GITHUB_TOKEN, and the reason is the whole point
+        # of this step running on always().
+        #
+        # GitHub revokes GITHUB_TOKEN the moment a run is cancelled. This step
+        # and the manifest push below exist to salvage a partial tape AFTER the
+        # recording was cut short, which is exactly when that token is already
+        # dead. Run 511 (2026-12-08) proved it: the measure step correctly found
+        # 17317s of real audio on disk and labelled it partial, and then this
+        # step failed with
+        #
+        #   error checking for existing release: HTTP 401
+        #   Try authenticating with:  gh auth login
+        #
+        # so 4h48m of airtime was measured, labelled, and thrown away. The same
+        # token had made a successful API call in the archive-guard step of that
+        # same job hours earlier, which is how we know it was revocation and not
+        # a misconfigured token.
+        #
+        # A repository secret is not revoked on cancellation, so a standalone PAT
+        # survives where GITHUB_TOKEN does not. The fallback keeps the workflow
+        # working unchanged when the secret is absent: an undefined secret is the
+        # empty string, which is falsy, so `||` yields GITHUB_TOKEN and behaviour
+        # is exactly as before. A cancelled run then still loses its partial tape
+        # — that is the cost of not setting the secret, not a silent regression.
+        #
+        # The secret wants a fine-grained PAT on this repository only, with
+        # Contents: read and write (needed to create a release and to push the
+        # manifest) and nothing else. The prune step above deliberately stays on
+        # GITHUB_TOKEN: it runs before the recording, while that token is alive,
+        # so it has no reason to use the PAT.
         env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ secrets.TAPE_UPLOAD_TOKEN || secrets.GITHUB_TOKEN }}
         run: |
           FILENAME="${{ steps.block.outputs.filename }}"
           TAG="tape-${FILENAME}"
@@ -328,9 +358,42 @@ jobs:
 
       - name: Commit and push manifest
         if: always() && steps.upload.outputs.download_url != ''
+        env:
+          TAPE_UPLOAD_TOKEN: ${{ secrets.TAPE_UPLOAD_TOKEN }}
         run: |
           git config user.name "mmr-tape-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          # Same revocation problem as the upload step, one layer down: git here
+          # authenticates with the credentials actions/checkout stored, which are
+          # GITHUB_TOKEN, so after a cancellation both the fetch and the push in
+          # the loop below would 401 even though the upload just succeeded on the
+          # PAT. That would leave the tape in a release with no manifest entry —
+          # audio saved but invisible to the player, which is a worse state to
+          # debug than a clean failure.
+          #
+          # Only swap credentials when the secret is actually set. With no secret
+          # GIT_AUTH stays empty, git uses the checkout's own credentials, and
+          # this step behaves exactly as it did before.
+          #
+          # The token is passed through a credential helper that reads it from
+          # the ENVIRONMENT, and the helper is given on the command line rather
+          # than written to .git/config. That is deliberate on these runners:
+          #   - putting it in the remote URL would leave the PAT sitting in
+          #     _work/.../.git/config after the job, and that work directory
+          #     persists between runs on a self-hosted box, where the other
+          #     runner registrations run as other local users;
+          #   - the helper's text names the variable but never holds its value,
+          #     so nothing secret lands on disk or in any process's argv
+          #     (readable through /proc for the life of the process).
+          # The extraheader has to go first either way, or git keeps sending the
+          # checkout's dead Authorization header and never consults the helper.
+          GIT_AUTH=()
+          if [ -n "${TAPE_UPLOAD_TOKEN:-}" ]; then
+            git config --local --unset-all \
+              'http.https://github.com/.extraheader' 2>/dev/null || true
+            GIT_AUTH=(-c 'credential.helper=!f() { echo username=x-access-token; echo "password=$TAPE_UPLOAD_TOKEN"; }; f')
+          fi
           URL="${{ steps.upload.outputs.download_url }}"
           DATE_STR="${{ steps.block.outputs.date }}"
           START_H="${{ steps.block.outputs.start }}"
@@ -339,7 +402,7 @@ jobs:
           ACTUAL="${{ steps.measure.outputs.actual }}"
           COMPLETE="${{ steps.measure.outputs.complete }}"
           for attempt in 1 2 3 4 5; do
-            git fetch origin main
+            git "${GIT_AUTH[@]}" fetch origin main
             # -f is load-bearing. Every failure this workflow has had (runs 34,
             # 36 and 38, 15-16 July) was a plain `git checkout origin/main`
             # aborting with "local changes would be overwritten" after the
@@ -400,7 +463,7 @@ jobs:
               exit 0
             fi
             git commit -m "KAZM tape: $FILENAME [skip ci]"
-            git push origin HEAD:main && exit 0
+            git "${GIT_AUTH[@]}" push origin HEAD:main && exit 0
             echo "[tape] push failed (attempt $attempt/5), retrying in $((attempt * 5))s..."
             sleep $((attempt * 5))
           done
