@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T15:17:42.443Z",
+ "updated": "2026-12-12T09:42:26.230Z",
  "feeds": {
   "news-local": {
    "items": [
@@ -36,7 +36,7 @@
    ],
    "fetched_at": "2026-11-30T08:35:27.856Z",
    "source": "https://www.redrocknews.com/feed/",
-   "last_fetch_attempt": "2026-12-11T15:17:42.443Z",
+   "last_fetch_attempt": "2026-12-12T09:42:26.230Z",
    "last_fetch_error": "HTTP 404",
    "stale": true
   },
@@ -193,14 +193,59 @@
      "summary": "CCC officially opened its new Kaibab Campus, which will house the school’s automotive program."
     }
    ],
-   "fetched_at": "2026-12-06T07:42:44.433Z",
-   "source": "https://azdailysun.com/search/?f=rss&t=article&c=news&l=25",
-   "last_fetch_attempt": "2026-12-11T15:17:42.443Z",
-   "last_fetch_error": "HTTP 429",
-   "stale": true
+   "fetched_at": "2026-12-12T09:42:26.230Z",
+   "source": "https://azdailysun.com/search/?f=rss&t=article&c=news&l=25"
   },
   "news-national": {
    "items": [
+    {
+     "title": "A huge blast at a Serbian explosives factory causes fatalities and injures hundreds",
+     "link": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
+     "date": "Sat, 12 Dec 2026 04:18:01 -0500",
+     "summary": "A massive explosion at an explosives factory near Serbia's capital has caused fatalities, injured hundreds, damaged houses and forced evacuations."
+    },
+    {
+     "title": "What we know about the Milwaukee Islamic center shooting",
+     "link": "https://www.npr.org/2026/12/11/nx-s1-6076311/two-people-dead-including-suspect-in-shooting-at-a-milwaukee-mosque",
+     "date": "Fri, 11 Dec 2026 17:58:23 -0500",
+     "summary": "At least two people — including the suspected shooter — are dead after a shooting at the Islamic Da'wa Center in Milwaukee, Wisc., according to local law enforcement."
+    },
+    {
+     "title": "For nine days, millions of Americans have been locked out of their retirement accounts",
+     "link": "https://www.npr.org/2026/12/11/nx-s1-6076340/principal-retirement-accounts-outage",
+     "date": "Fri, 11 Dec 2026 17:58:14 -0500",
+     "summary": "Principal Financial Group hasn't revealed the details behind the outage — and that's led to some criticism."
+    },
+    {
+     "title": "U.S. draw sets up Sweden showdown at 2027 Women's World Cup",
+     "link": "https://www.npr.org/2026/12/11/nx-s1-6069495/fifa-womens-world-cup-soccer-brazil-2027",
+     "date": "Fri, 11 Dec 2026 17:05:31 -0500",
+     "summary": "The U.S. will face familiar rival Sweden and two other opponents in Group H when the 2027 FIFA Women's World Cup kicks off in Brazil next June. Here's what to know about the draw and the road ahead."
+    },
+    {
+     "title": "Milwaukee mosque was targeted in shooting by a 19-year-old gunman, authorities say",
+     "link": "https://www.npr.org/2026/12/11/nx-s1-6076309/milwaukee-shooting-islamic-center",
+     "date": "Fri, 11 Dec 2026 15:51:10 -0500",
+     "summary": "Milwaukee police chief Jeffrey Norman said authorities recovered multiple rifles, magazines and \"ballistic armor with a swastika on it\" belonging to the suspect at the scene."
+    },
+    {
+     "title": "Sports romance is scoring big right now — and real-life teams are trying to cash in",
+     "link": "https://www.npr.org/2026/12/11/nx-s1-6060359/sports-romance-books",
+     "date": "Fri, 11 Dec 2026 14:02:25 -0500",
+     "summary": "Move over free bobbleheads and t-shirts! Teams across men's sports are tapping into fiction — mostly romance and fantasy — in the hopes of earning new fans and revenue."
+    },
+    {
+     "title": "Guggenheim Abu Dhabi opens, casting a light on global pop art",
+     "link": "https://www.npr.org/2026/12/11/g-s1-158936/abu-dhabi-guggenheim-uae-art",
+     "date": "Fri, 11 Dec 2026 13:26:52 -0500",
+     "summary": "Guggenheim Abu Dhabi museum opens to the public 20 years after its inception, revealing an architectural marvel with regional pieces alongside the giants of modern art."
+    },
+    {
+     "title": "Public Square: How a story about an election became a series about community",
+     "link": "https://www.npr.org/sections/the-picture-show/2026/12/11/g-s1-156834/how-a-story-about-election-became-series-about-community",
+     "date": "Fri, 11 Dec 2026 12:55:20 -0500",
+     "summary": "As a presidential election drew national attention to Wisconsin, photojournalist Joe Timmerman saw a different story emerge, one about belonging and the quiet work of building community."
+    },
     {
      "title": "Indonesia elects new vice president as authorities probe alleged plot",
      "link": "https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot",
@@ -212,83 +257,59 @@
      "link": "https://www.npr.org/2026/12/11/g-s1-158867/up-first-newsletter-gadi-eisenkot-israel-jensen-huang-stock-market-ai-inflation",
      "date": "Fri, 11 Dec 2026 07:14:30 -0500",
      "summary": "Israel approved a new government, but Netanyahu has vowed to take it down. And, Diane Rehm explains her decision after a terminal cancer diagnosis and shares how she wants to cherish her remaining time."
-    },
-    {
-     "title": "Will this law lower your electricity bill?",
-     "link": "https://www.npr.org/sections/planet-money/2026/12/11/nx-s1-6072179/will-this-law-lower-your-electricity-bill",
-     "date": "Fri, 11 Dec 2026 07:00:00 -0500",
-     "summary": "For the first time in decades, the U.S. will take a new approach to getting certain infrastructure projects off the ground. But will it actually save you money?"
-    },
-    {
-     "title": "Don McLean, singer-songwriter behind 'American Pie,' dies at 81",
-     "link": "https://www.npr.org/2026/12/11/nx-s1-6073012/don-mclean-dies-at-81",
-     "date": "Fri, 11 Dec 2026 06:39:40 -0500",
-     "summary": "McLean's career spanned five decades and included 20 solo albums. But his legacy will always be defined by his 1971 eulogy to American innocence \"American Pie.\""
-    },
-    {
-     "title": "Life-changing advice from NPR's most popular self-help stories of 2026",
-     "link": "https://www.npr.org/2026/12/11/nx-s1-6065514/life-changing-advice-npr-most-popular-self-help-stories-2026",
-     "date": "Fri, 11 Dec 2026 05:01:00 -0500",
-     "summary": "Expert tips from our most read stories of the year: how to boost self-esteem, get a better night's sleep, avoid \"forever chemicals\" and more."
-    },
-    {
-     "title": "Can the lessons of 1929 help us avert another economic crisis?",
-     "link": "https://www.npr.org/2026/12/11/nx-s1-6070688/can-the-lessons-of-1929-help-us-avert-another-economic-crisis",
-     "date": "Fri, 11 Dec 2026 05:00:00 -0500",
-     "summary": "The New York Times financial columnist Andrew Ross Sorkin draws parallels between the stock market crash of 1929 and today's economic uncertainty. Originally broadcast Dec. 10, 2025."
-    },
-    {
-     "title": "Hundreds of immigrants join in detention center hunger strikes",
-     "link": "https://www.npr.org/2026/12/11/nx-s1-6072151/ice-detention-hunger-strikes",
-     "date": "Fri, 11 Dec 2026 05:00:00 -0500",
-     "summary": "Hundreds of people in at least eight ICE detention centers across the country have participated in hunger strikes since the end of November, according to detainees' families and immigrant rights activists."
-    },
-    {
-     "title": "Eat, pray, write. Why Liz Gilbert thinks you should pen a love letter to yourself",
-     "link": "https://www.npr.org/2026/12/11/nx-s1-6068158/self-doubt-love-yourself-elizabeth-gilbert",
-     "date": "Fri, 11 Dec 2026 05:00:00 -0500",
-     "summary": "The Eat, Pray, Love author has come through some tumultuous times by practicing a radical form of self love. She shares a practice to unlock your own voice of compassion."
-    },
-    {
-     "title": "Trump administration turns to AI to screen civil rights complaints",
-     "link": "https://www.npr.org/2026/12/11/nx-s1-6058153/education-civil-rights-artificial-intelligence",
-     "date": "Fri, 11 Dec 2026 05:00:00 -0500",
-     "summary": "The U.S. Education Department is outsourcing tasks previously done by federal lawyers to contractors, including one that will use AI to screen complaints about discrimination at school."
-    },
-    {
-     "title": "Fill in the blank in the quiz: Princess Diana's ______ sold for $7.2 million?!",
-     "link": "https://www.npr.org/2026/12/11/g-s1-158570/trump-nvidia-aoc-arch-news-quiz",
-     "date": "Fri, 11 Dec 2026 05:00:00 -0500",
-     "summary": "Plus: AOC, John Wayne, a black sheep and a press secretary!"
     }
    ],
-   "fetched_at": "2026-12-11T15:17:42.443Z",
+   "fetched_at": "2026-12-12T09:42:26.230Z",
    "source": "https://feeds.npr.org/1001/rss.xml"
   },
   "news-world": {
    "items": [
     {
-     "title": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
-     "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 11 Dec 2026 14:22:47 GMT",
-     "summary": "Brig Gen Serhiy Sirchenko is the highest-ranking Ukrainian soldier figure killed for 12 years, in a series of deadly attacks on Ukraine."
+     "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+     "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+     "date": "Sat, 12 Dec 2026 06:02:14 GMT",
+     "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals."
     },
     {
-     "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
-     "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 11 Dec 2026 11:40:39 GMT",
-     "summary": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu."
+     "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+     "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+     "date": "Sat, 12 Dec 2026 01:25:30 GMT",
+     "summary": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it."
     },
     {
-     "title": "Eritreans flee to the mountains as military call-up intensifies",
-     "link": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 11 Dec 2026 08:02:42 GMT",
-     "summary": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s."
+     "title": "Senate passes funding bill to avert US government shutdown",
+     "link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+     "date": "Sat, 12 Dec 2026 03:54:14 GMT",
+     "summary": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump."
+    },
+    {
+     "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+     "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+     "date": "Sat, 12 Dec 2026 07:37:42 GMT",
+     "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted"
+    },
+    {
+     "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
+     "link": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
+     "date": "Sat, 12 Dec 2026 07:42:08 GMT",
+     "summary": "The singer claims his song was never properly licensed for use in the rapper's hit Anxiety."
+    },
+    {
+     "title": "Napoleon sword sells for €3.16m but must remain permanently in France",
+     "link": "https://www.bbc.co.uk/news/articles/c8p3v6r36qn6o?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 11 Dec 2026 17:48:41 GMT",
+     "summary": "The sword is said to have been carried by Napoleon Bonaparte at the Battle of Marengo, which was key to his rise to emperor."
+    },
+    {
+     "title": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
+     "link": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 11 Dec 2026 19:32:10 GMT",
+     "summary": "The Eritrean government has accused the Home Secretary of misrepresenting its position on migrant returns."
     },
     {
      "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
      "link": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 11 Dec 2026 04:17:38 GMT",
+     "date": "Fri, 11 Dec 2026 17:03:26 GMT",
      "summary": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani."
     },
     {
@@ -316,6 +337,18 @@
      "summary": "Canada is the only G7 nation without its own dedicate foreign spy service like the CIA or MI6, and has relied on intelligence collected from allies."
     },
     {
+     "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+     "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 11 Dec 2026 20:56:01 GMT",
+     "summary": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas."
+    },
+    {
+     "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+     "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 11 Dec 2026 11:40:39 GMT",
+     "summary": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu."
+    },
+    {
      "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
      "link": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss",
      "date": "Thu, 10 Dec 2026 21:05:53 GMT",
@@ -334,16 +367,16 @@
      "summary": "Police in Pakistan have arrested six men who they said posed as part of a hockey team to travel to the US but were rumbled after revealing they knew little about the sport."
     },
     {
-     "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
-     "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 11 Dec 2026 11:15:53 GMT",
-     "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security."
+     "title": "Stray Kids say they feel really old after nine years in K-pop - despite all being under 30",
+     "link": "https://www.bbc.co.uk/news/videos/cw772y50ngkpo?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 11 Dec 2026 23:09:01 GMT",
+     "summary": "The BBC sits down the eight-member group to talk all things from topping the charts to looming mandatory military service."
     },
     {
-     "title": "'No siren, no warning': At scene of Kyiv car bomb attack",
+     "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
      "link": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 11 Dec 2026 12:20:40 GMT",
-     "summary": "BBC correspondent Dan Johnson was reporting on a car explosion in Kyiv when Ukrainian officials ordered everyone to take shelter."
+     "date": "Fri, 11 Dec 2026 16:43:48 GMT",
+     "summary": "Four people were killed in the apparent targeted attack in Kyiv, Ukraine correspondent Dan Johnson reports."
     },
     {
      "title": "Watch: Researcher tells BBC why he wanted to expose security flaws in immigration systems",
@@ -376,64 +409,28 @@
      "summary": "The BBC's Bernd Debusmann explains why the US president's new badge might be real - but the powers are not."
     },
     {
-     "title": "Cubans' mental health at breaking point as US blockade bites",
-     "link": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 11 Dec 2026 06:03:06 GMT",
-     "summary": "The Trump administration's policy of \"maximum pressure\" on Cuba has worsened an already dire energy crisis."
-    },
-    {
-     "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
-     "link": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 11 Dec 2026 00:12:22 GMT",
-     "summary": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power."
-    },
-    {
-     "title": "God, drugs and rock 'n' roll - the true meaning of Don McLean's American Pie",
-     "link": "https://www.bbc.co.uk/news/articles/cm8792v3zn8lo?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 11 Dec 2026 14:55:06 GMT",
-     "summary": "The song's lyrics sparked fevered speculation, but McLean did reveal their meaning before his death."
-    },
-    {
-     "title": "What to know about the new US ban on popular hemp products",
-     "link": "https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 11 Dec 2026 00:50:27 GMT",
-     "summary": "Gummies, drinks and vapes will be taken off shelves across the country as a new hemp ban comes into effect."
-    },
-    {
-     "title": "Who is Time Person of The Year Dario Amodei?",
-     "link": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 11 Dec 2026 04:44:15 GMT",
-     "summary": "It comes as advances made by AI are triggering increased concerns about the technology."
-    },
-    {
-     "title": "Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses",
-     "link": "https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 10 Dec 2026 21:37:53 GMT",
-     "summary": "There was a traditional dash of sabre-rattling and little about Ukraine peace talks during the four-hour programme."
-    },
-    {
-     "title": "Africa's $10bn startup boom in question as firms close shop",
-     "link": "https://www.bbc.co.uk/news/articles/cw2030nv7e46o?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 11 Dec 2026 04:57:17 GMT",
-     "summary": "Since 2022, some of Africa's most heavily funded businesses have shut down leaving thousands out of jobs."
+     "title": "A woman who killed her husband escaped jail by impersonating her daughter. Then she vanished",
+     "link": "https://www.bbc.co.uk/news/articles/cwz0kj5xe02ro?at_medium=RSS&at_campaign=rss",
+     "date": "Sat, 12 Dec 2026 00:32:35 GMT",
+     "summary": "Jessica Lancini, who was serving 30 years for the murder, has been on the run since Sunday."
     }
    ],
-   "fetched_at": "2026-12-11T15:17:42.443Z",
+   "fetched_at": "2026-12-12T09:42:26.230Z",
    "source": "https://feeds.bbci.co.uk/news/world/rss.xml"
   },
   "sports-az": {
    "items": [
     {
-     "title": "Best Athletes, Coaches In State Honored At Arizona Cardinals High School Football Honors Event - Arizona Cardinals",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTExCQzBMSHRXTHJsNWUxLVZNcnlKMzZiVWdrNjktNzZ6N2hGMy1Fc3JsSmdzN0otY0lxMU0yUmh2NHVNNXk2Y1pjQTM2cW84OWhBd2NMR0hySHd3QXI5cUl5ajNiVS01OEs5b2dIVGtna3A1TWdZeGdWY2hPRFV0OU55Zm5JNGlsU1V5aEF0aVBKX3dzQXBadlJVcnR2WXhkaWZ1RXdwZjNIWE03ZVpUT2ZyMmRzUk1KYmZQTTFoVXhLcHdm?oc=5",
-     "date": "Thu, 10 Dec 2026 03:43:50 GMT",
-     "summary": "Best Athletes, Coaches In State Honored At Arizona Cardinals High School Football Honors Event Arizona Cardinals"
-    },
-    {
      "title": "Cardae Mack returning to ASU for 2027 season following breakout campaign - Arizona Sports",
      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWHI4bTJtR0EwTXBoR2V3YjFkVUt0cE9kcHdMbnIxUV9CMDNyM003LTRKWFhyS0lEUkJTRmR5a2FvaFl6RFctMlRCUnZuYlJMekhVT0MtSG5WV2VnM3JMdFJNNlJlMGVBTDF3aHN6LVpUYjg4S0hRU2J6WFktYUNwdFZjeGtyazd0aFJHVG5GcUVaQ1hIaUJzakdiYWNJZzRJVHZMZFRKLWpydTd1ekR3WURJdzZnYXA5aWY2RUkxdTFXempHSlRscFVn?oc=5",
      "date": "Sun, 06 Dec 2026 03:51:38 GMT",
      "summary": "Cardae Mack returning to ASU for 2027 season following breakout campaign Arizona Sports"
+    },
+    {
+     "title": "Best Athletes, Coaches In State Honored At Arizona Cardinals High School Football Honors Event - Arizona Cardinals",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTExCQzBMSHRXTHJsNWUxLVZNcnlKMzZiVWdrNjktNzZ6N2hGMy1Fc3JsSmdzN0otY0lxMU0yUmh2NHVNNXk2Y1pjQTM2cW84OWhBd2NMR0hySHd3QXI5cUl5ajNiVS01OEs5b2dIVGtna3A1TWdZeGdWY2hPRFV0OU55Zm5JNGlsU1V5aEF0aVBKX3dzQXBadlJVcnR2WXhkaWZ1RXdwZjNIWE03ZVpUT2ZyMmRzUk1KYmZQTTFoVXhLcHdm?oc=5",
+     "date": "Thu, 10 Dec 2026 03:43:50 GMT",
+     "summary": "Best Athletes, Coaches In State Honored At Arizona Cardinals High School Football Honors Event Arizona Cardinals"
     },
     {
      "title": "Arizona State to play Washington in Independence Bowl - AZ Family",
@@ -448,40 +445,22 @@
      "summary": "Record-Setting RB Makes Decision on Arizona State Future Yahoo Sports"
     },
     {
-     "title": "Gonzaga Bulldogs vs. Arizona State Sun Devils: Game Highlights - ESPN",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ha21zVUwzdy1CdzI0dGgwMWpLV2psWEt5RlNCc21zYXJMaDAxeklPV1JVYkNpNWZ0Tl9vbk5BTjlYZk1BZzE4YkpXZ1dSOTl3UzFMRVUzMDBJLThKTV91RTJjVEtILUJ3OVN3UjF3?oc=5",
-     "date": "Sun, 06 Dec 2026 23:01:23 GMT",
-     "summary": "Gonzaga Bulldogs vs. Arizona State Sun Devils: Game Highlights ESPN"
-    },
-    {
      "title": "Cardinals should trade up for Drew Mestemaker instead of settling at QB - Raising Zona",
      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdzNNeWF3eC1hamk1WjN0WUZzSXE5TmlFRWtyUTdvMVc4LS1SVzltYkhTZUx6cl9xOWFubEJSVFA3QVJlOThiczVUXzhUZ05YTVZHUFFlYkxoUmluMURTY3R4UjRHN0h6Um1Gek9ZZm9fQS1OajlXQUtJU2o5LWFNbnBGdlo?oc=5",
      "date": "Sat, 05 Dec 2026 17:39:23 GMT",
      "summary": "Cardinals should trade up for Drew Mestemaker instead of settling at QB Raising Zona"
     },
     {
-     "title": "Here is where Arizona football would have fit into 24-team College Football Playoff bracket - Arizona Sports",
-     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPaC1RNHVOZ05oVkFQSFNoanpTamY0Mkh2SzA2NnZuSVJfbTRtVy1kczdJbUloS3MwRXNnUk1LaFc4dWZNNk1Oa1Jkd29RWjJadEh2YjdILXlOejVNb1didFNWblpZZXI0enBhUHVqNFF6LWhfaFltNjIzeHdfYXZocndLZl9YTmRzcmotQ1BLRGdHMWFZU19UYktQZ0NrM2g4SE5DVHE4Wmh1VW83ckk2ZER5M3JqUEl4blB1QXE1VHl2LXdvRDBiNjltX2d5WVNEeG9EQnJFV3NBNzkyTW53SFIxczdMR3Nf?oc=5",
-     "date": "Mon, 07 Dec 2026 15:26:01 GMT",
-     "summary": "Here is where Arizona football would have fit into 24-team College Football Playoff bracket Arizona Sports"
+     "title": "Gonzaga Bulldogs vs. Arizona State Sun Devils: Game Highlights - ESPN",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ha21zVUwzdy1CdzI0dGgwMWpLV2psWEt5RlNCc21zYXJMaDAxeklPV1JVYkNpNWZ0Tl9vbk5BTjlYZk1BZzE4YkpXZ1dSOTl3UzFMRVUzMDBJLThKTV91RTJjVEtILUJ3OVN3UjF3?oc=5",
+     "date": "Sun, 06 Dec 2026 23:01:23 GMT",
+     "summary": "Gonzaga Bulldogs vs. Arizona State Sun Devils: Game Highlights ESPN"
     },
     {
-     "title": "PHOTOS: 2026 High School Football Honors - Arizona Cardinals",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5sOXlkQWlCQXE5aEw0UzRvRFB1d3JSSFVnYXdQcnI1eEZXUmhRM3EyNU8xMzBxRXpaWVJSTHBvbmVHNFY4S3h1Z3FNLWVUd3RReV8ybkV6VjhIMlktUUp5eFdrS3gweFFfX0tvSExlTXFLUFR2dzd2Rm83WF9oNWM?oc=5",
-     "date": "Thu, 10 Dec 2026 03:29:24 GMT",
-     "summary": "PHOTOS: 2026 High School Football Honors Arizona Cardinals"
-    },
-    {
-     "title": "Cardae Mack re-signs with Arizona State for 2027 season - Yahoo Sports",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQa2J2VmlPWDdSUF9fang0dmtPeFF3QldRT3AxV3dRN1M5aWo1UGItUFRuM0MzQXZoZkV1RzlmTXNianVpVE9RYlk1UWh3bGJfeGtFcVJtdE9PTWdVNFF4STBiTG96OFJKd2VoMzVFbDlESFp1WlhodkI5RlZKWU9YYXpwc3k2MFdtb0VJaXFBaWFmdndpUTctYzE1VXBEdw?oc=5",
-     "date": "Sun, 06 Dec 2026 04:27:00 GMT",
-     "summary": "Cardae Mack re-signs with Arizona State for 2027 season Yahoo Sports"
-    },
-    {
-     "title": "Arizona State Sun Devils vs. Oklahoma Sooners: Game Highlights - ESPN",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YWHRjMmluYnp1dnBzSU82R2s5OUhkeWR0cFppWXJKUlB2Q0p5eEFOTnZuRE5pTERrTnZ1Q3pTWU5DMnl4UFBQUm5RZjJvYnlCenZaTURsTVBGeGdlTWpfNWlKOU5GdWk3aW9EdlR3?oc=5",
-     "date": "Sat, 05 Dec 2026 19:09:06 GMT",
-     "summary": "Arizona State Sun Devils vs. Oklahoma Sooners: Game Highlights ESPN"
+     "title": "How to buy tickets to Arizona State football's bowl game - azcentral.com and The Arizona Republic",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZ18tbzFGZ2pfRUFWenY3Q1RtS1ZidkV6Y3B2VmJ2Qk5CRWpvdlZUNXUyUlNMeDlPTFdFTFhCeTZZdUZTU2pMNW5mcEx1V2tRSk5mNG9fUGJyMjB4c095eXBxWkk4LThPaWU1N2VMdk04SzI0RENmdkcxYUx5UzZMU1BxZUZzZUZXZ1huSVFjNTFZZXRhTFpGc1VVSHFXamctMzhTRm96aWFhc1hJLUF2eV9pZG1vNHdKM1RZMG5Rb2JHanNDZFBYNGVzRG5oRk1FWGgyd0xB?oc=5",
+     "date": "Tue, 08 Dec 2026 16:15:43 GMT",
+     "summary": "How to buy tickets to Arizona State football's bowl game azcentral.com and The Arizona Republic"
     },
     {
      "title": "What bowl game will ASU football play in? - Arizona Sports",
@@ -490,16 +469,22 @@
      "summary": "What bowl game will ASU football play in? Arizona Sports"
     },
     {
-     "title": "UT Rio Grande Valley Vaqueros vs. Arizona State Sun Devils: Game Highlights - ESPN",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBUeTd1a2V5MEp0SHBHMWVyRUNnX0VvVUVFZlUydUg2NHAtR1dTUFVidXdSUjIxQ1Bqa05aNEpXY2tMQ1EtdFRQT0NHWmVjeFF6ZGk5MlV3cG80QjMtbmlINWV2RTJBeHlMOWVZOXZn?oc=5",
-     "date": "Wed, 09 Dec 2026 01:27:45 GMT",
-     "summary": "UT Rio Grande Valley Vaqueros vs. Arizona State Sun Devils: Game Highlights ESPN"
+     "title": "Cardae Mack re-signs with Arizona State for 2027 season - Yahoo Sports",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQa2J2VmlPWDdSUF9fang0dmtPeFF3QldRT3AxV3dRN1M5aWo1UGItUFRuM0MzQXZoZkV1RzlmTXNianVpVE9RYlk1UWh3bGJfeGtFcVJtdE9PTWdVNFF4STBiTG96OFJKd2VoMzVFbDlESFp1WlhodkI5RlZKWU9YYXpwc3k2MFdtb0VJaXFBaWFmdndpUTctYzE1VXBEdw?oc=5",
+     "date": "Sun, 06 Dec 2026 04:27:00 GMT",
+     "summary": "Cardae Mack re-signs with Arizona State for 2027 season Yahoo Sports"
     },
     {
-     "title": "Arizona DL Landen Wade picks Oklahoma, leaving hometown Arizona State off his finalist list - Yahoo Sports",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdmFGMVQzOTZ5VnNTWVBJNFpKcThRdnhCV0YzX3ZwX3R3cUk2aHVlVmFUdmxPYWYydURDOVpJQ0hkanhKY2I3eUJWZU5lS1FkVGdielRWNHdIejg1dVVmanlpUnI5OFlWMkp0UHhsY3B0a2RNalRCVmlJMzBMa0REMTBGX1VGWTRMOU5Pd0dmZDk3Tk9HX2hHNDV3?oc=5",
-     "date": "Tue, 08 Dec 2026 14:03:09 GMT",
-     "summary": "Arizona DL Landen Wade picks Oklahoma, leaving hometown Arizona State off his finalist list Yahoo Sports"
+     "title": "PHOTOS: 2026 High School Football Honors - Arizona Cardinals",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5sOXlkQWlCQXE5aEw0UzRvRFB1d3JSSFVnYXdQcnI1eEZXUmhRM3EyNU8xMzBxRXpaWVJSTHBvbmVHNFY4S3h1Z3FNLWVUd3RReV8ybkV6VjhIMlktUUp5eFdrS3gweFFfX0tvSExlTXFLUFR2dzd2Rm83WF9oNWM?oc=5",
+     "date": "Thu, 10 Dec 2026 03:29:24 GMT",
+     "summary": "PHOTOS: 2026 High School Football Honors Arizona Cardinals"
+    },
+    {
+     "title": "Arizona State Sun Devils vs. Oklahoma Sooners: Game Highlights - ESPN",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YWHRjMmluYnp1dnBzSU82R2s5OUhkeWR0cFppWXJKUlB2Q0p5eEFOTnZuRE5pTERrTnZ1Q3pTWU5DMnl4UFBQUm5RZjJvYnlCenZaTURsTVBGeGdlTWpfNWlKOU5GdWk3aW9EdlR3?oc=5",
+     "date": "Sat, 05 Dec 2026 19:09:06 GMT",
+     "summary": "Arizona State Sun Devils vs. Oklahoma Sooners: Game Highlights ESPN"
     },
     {
      "title": "Jake Fette to stay at ASU - Arizona Sports",
@@ -508,10 +493,28 @@
      "summary": "Jake Fette to stay at ASU Arizona Sports"
     },
     {
+     "title": "UT Rio Grande Valley Vaqueros vs. Arizona State Sun Devils: Game Highlights - ESPN",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBUeTd1a2V5MEp0SHBHMWVyRUNnX0VvVUVFZlUydUg2NHAtR1dTUFVidXdSUjIxQ1Bqa05aNEpXY2tMQ1EtdFRQT0NHWmVjeFF6ZGk5MlV3cG80QjMtbmlINWV2RTJBeHlMOWVZOXZn?oc=5",
+     "date": "Wed, 09 Dec 2026 01:27:45 GMT",
+     "summary": "UT Rio Grande Valley Vaqueros vs. Arizona State Sun Devils: Game Highlights ESPN"
+    },
+    {
+     "title": "Football commit flips to Cal days after signing with Arizona State - Yahoo Sports",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSWN3dnpkWVhGV2k5WHNMUVB5Nk44Y19lb3RiNUJFYk4tenoyMkpicGpXVzBFOHlZSXZnZHNfRDE4TFNPTVVBOE9XZjVpS050b1NldE1ZVWYzVUMxUVVkWEtvNUJEZWV0NENZRlhpTjRaWi1Ua0JnMEVTYzRyOHFfNW40U1A5NUdTaUJ2ck5nMzY3Qld2YXdMcE12bno?oc=5",
+     "date": "Fri, 11 Dec 2026 23:34:06 GMT",
+     "summary": "Football commit flips to Cal days after signing with Arizona State Yahoo Sports"
+    },
+    {
      "title": "What has ASU done in the transfer portal? - Arizona Sports",
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPem90M29VQUFnM1NrVENZY3V1cFVrLVlWT0s0SUlsaHBSaFBLNDZCZkxObmlLVjBkeFBXY05KX0NxZy0tZnhGNHdEeHViRjQ1TWNHY3c3MmgwRXFwc1BfQUdkMzFpVzdsRUw2Rnd1RTY5aEVKRDkxcU9iaVdKMjgxS3FFQlVHejU5?oc=5",
-     "date": "Tue, 08 Dec 2026 18:05:00 GMT",
+     "date": "Fri, 11 Dec 2026 23:30:00 GMT",
      "summary": "What has ASU done in the transfer portal? Arizona Sports"
+    },
+    {
+     "title": "Arizona DL Landen Wade picks Oklahoma, leaving hometown Arizona State off his finalist list - Yahoo Sports",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdmFGMVQzOTZ5VnNTWVBJNFpKcThRdnhCV0YzX3ZwX3R3cUk2aHVlVmFUdmxPYWYydURDOVpJQ0hkanhKY2I3eUJWZU5lS1FkVGdielRWNHdIejg1dVVmanlpUnI5OFlWMkp0UHhsY3B0a2RNalRCVmlJMzBMa0REMTBGX1VGWTRMOU5Pd0dmZDk3Tk9HX2hHNDV3?oc=5",
+     "date": "Tue, 08 Dec 2026 14:03:09 GMT",
+     "summary": "Arizona DL Landen Wade picks Oklahoma, leaving hometown Arizona State off his finalist list Yahoo Sports"
     },
     {
      "title": "No. 16 Arizona to face Duke in Holiday Bowl - Arizona Sports",
@@ -520,16 +523,10 @@
      "summary": "No. 16 Arizona to face Duke in Holiday Bowl Arizona Sports"
     },
     {
-     "title": "ASU's Omarion Miller out for Independence Bowl - Arizona Sports",
+     "title": "ASU’s Omarion Miller won’t play in Independence Bowl, Kenny Dillingham says - Arizona Sports",
      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOLV80VHhGM3BWazRCWGtsUjJXMldXWThEMWdDS3JXQzZsRWJtYTY3QXVLQWRnc1Z1YUJVQktubFVlQ3VwQktMRERwdVh3R21Od0M3RHZOS2V3cnlYWmlZS3VpdVAtZlJtSEtjcHE3Mlo3dHVyQkJzVGZQRVRuLVRHU0o5M3FvQWJ4aVVweVVUaV9rSGVFZWUzcFVKZWZxZk0tT2hn?oc=5",
      "date": "Mon, 07 Dec 2026 23:11:06 GMT",
-     "summary": "ASU's Omarion Miller out for Independence Bowl Arizona Sports"
-    },
-    {
-     "title": "ESPN analysts identify Cardinals’ positional needs ahead of 2027 offseason - Arizona Sports",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSlZaNUhja3FwUVNCbzM1UmszeEE5MF9NRVFFRXB2UEZueXowM2FEUzROZngtTWRBejNNTXlLaWdMc1d5My10VlQ2LUpWRE5vUl9RdS1Zd1FpM0djYUJ6YWlwZmtCWldJVDVlSEpPVGJOMzZFN3dHdGd0cnBhTkJCX2ZiRHFVVVc5MkJPaUdvajRBYVRaV3NjeHhldjFQTFptYnlzVzdR?oc=5",
-     "date": "Fri, 11 Dec 2026 02:49:03 GMT",
-     "summary": "ESPN analysts identify Cardinals’ positional needs ahead of 2027 offseason Arizona Sports"
+     "summary": "ASU’s Omarion Miller won’t play in Independence Bowl, Kenny Dillingham says Arizona Sports"
     },
     {
      "title": "ASU’s Reed Harris and Owen Long, Arizona’s Isaiah Mizell make AP All-Big 12 first team - Arizona Sports",
@@ -538,16 +535,10 @@
      "summary": "ASU’s Reed Harris and Owen Long, Arizona’s Isaiah Mizell make AP All-Big 12 first team Arizona Sports"
     },
     {
-     "title": "Report saying Kenny Dillingham to meet with Michigan about head-coaching vacancy shot down - Arizona Sports",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNHhpaXZvalMwRW1TYk9JQVhnTTY2aVcycTVObVhrUmVRRG5yd0FRekxaYlRDRUxkaTRlcEtzTjBqVGFYSGJqX2x6ZmVicVhXbHdDSUdfWEZEMDg5THR1NlRudkJWdHRsb0x4ZHE2RTRGMUJBVUdVTFRRUlNaZVlWVmRIaUU5RHR3Q1BLSGlHRkxkQQ?oc=5",
-     "date": "Tue, 08 Dec 2026 22:18:42 GMT",
-     "summary": "Report saying Kenny Dillingham to meet with Michigan about head-coaching vacancy shot down Arizona Sports"
-    },
-    {
-     "title": "Darian Mensah among top prospects to watch for Cardinals in 1st-round of CFP - Arizona Sports",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdFFsa3JiODVhWkpER0RsM0dVd3A0ZkJ0eU5GRXMyd05iS3N3NGoybmVLM1h5bXptTVp4SGtWM0lKNkRNbERBUTJ6TDNhMnE1RE9FRUNLR0o1NnZHdktEYUtPRmswbXpWN0xKZUhaVGwtREZWLVBmMjNfUGtfNzRsVzV0ZzFSTlV1UUl0ZEdTQTJyM3p0djhCb2k1ZzUzTG81dVdWT0ZvTFdicDZRcUwwNGhhUlVWVmtlSVh4SExTZnpIUQ?oc=5",
-     "date": "Tue, 08 Dec 2026 21:37:27 GMT",
-     "summary": "Darian Mensah among top prospects to watch for Cardinals in 1st-round of CFP Arizona Sports"
+     "title": "ASU’s Adrian ‘Boogie’ Wilson plans to transfer - Arizona Sports",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNN1hiOWZ5djN5aWFnZE9MNGxiZkgzSmp1Y1dPWVc1OGx0XzdlM0tVdnZRRnJSREIySDRSbjRQMDhrRWg4TW5vMktJN0FaR0RUbFI3N2ZKb3I5TnA1WkF1MHNnWWFlRVVMX0ZDLTZRZnIxU3NDNUhkdm1WQ05Bd015WkpZSEFDU0MybDlIWU1wdEhsQ0VhWmZBUDdn?oc=5",
+     "date": "Thu, 10 Dec 2026 20:35:48 GMT",
+     "summary": "ASU’s Adrian ‘Boogie’ Wilson plans to transfer Arizona Sports"
     },
     {
      "title": "ASU coasts to win over Mercer, remains unbeaten at home ahead of 1st true road game - Arizona Sports",
@@ -556,185 +547,215 @@
      "summary": "ASU coasts to win over Mercer, remains unbeaten at home ahead of 1st true road game Arizona Sports"
     },
     {
-     "title": "ASU’s Adrian ‘Boogie’ Wilson plans to transfer - Arizona Sports",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNN1hiOWZ5djN5aWFnZE9MNGxiZkgzSmp1Y1dPWVc1OGx0XzdlM0tVdnZRRnJSREIySDRSbjRQMDhrRWg4TW5vMktJN0FaR0RUbFI3N2ZKb3I5TnA1WkF1MHNnWWFlRVVMX0ZDLTZRZnIxU3NDNUhkdm1WQ05Bd015WkpZSEFDU0MybDlIWU1wdEhsQ0VhWmZBUDdn?oc=5",
-     "date": "Thu, 10 Dec 2026 20:35:48 GMT",
-     "summary": "ASU’s Adrian ‘Boogie’ Wilson plans to transfer Arizona Sports"
+     "title": "Arizona could accomplish rare NBA draft feat in 2027 - Yahoo Sports",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSTV2cWZtNnNCNUF3QkdkWHhucUMzc0lRSDRRbnFlbFhBS3NraVlyLWF5NkpwbXNyN1lyWjhseHgwRVg0NU9xazJPVGY0MWRSdnVFV3BSSHVSR3h3aDZTRk1YeVpFOTZLdjBzNkoyMGdvUElqT1FENnVkaGE1VVg2UmduNnowdi1hTDE3S2RoTm5CaTgyUklSOHdCeVlXczRSTUtGVmVXcFFVdw?oc=5",
+     "date": "Fri, 11 Dec 2026 19:35:09 GMT",
+     "summary": "Arizona could accomplish rare NBA draft feat in 2027 Yahoo Sports"
     },
     {
-     "title": "By the numbers: Paulius Murauskas could be building the best single season in ASU history - Arizona Sports",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZ3BxSEw3Z1lpa1otNUhTX2VHSDdCcExKMHRVQmR2djUtQlhGeXpVdVpnRkFselVNQjloNWNxR0JhcjFtTnFpVE90UmRzLUhCZlZ6TTFfdUZuTnV0YnhrMEpqMnpRTXVSbno3MHJ2bC1FOHhzU3pfbGxXWHhmVTFWNGZJeEVXWUNIT1hzNGh6UmFDWFBEek5r?oc=5",
-     "date": "Wed, 09 Dec 2026 16:17:38 GMT",
-     "summary": "By the numbers: Paulius Murauskas could be building the best single season in ASU history Arizona Sports"
+     "title": "Report saying Kenny Dillingham to meet with Michigan about head-coaching vacancy shot down - Arizona Sports",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNHhpaXZvalMwRW1TYk9JQVhnTTY2aVcycTVObVhrUmVRRG5yd0FRekxaYlRDRUxkaTRlcEtzTjBqVGFYSGJqX2x6ZmVicVhXbHdDSUdfWEZEMDg5THR1NlRudkJWdHRsb0x4ZHE2RTRGMUJBVUdVTFRRUlNaZVlWVmRIaUU5RHR3Q1BLSGlHRkxkQQ?oc=5",
+     "date": "Tue, 08 Dec 2026 22:18:42 GMT",
+     "summary": "Report saying Kenny Dillingham to meet with Michigan about head-coaching vacancy shot down Arizona Sports"
     },
     {
-     "title": "Oklahoma Falls to Arizona State After Pitiful First Half - Yahoo Sports",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQblZNNkJWQXdCVmo2akdQYnd5a3pnY2lTRmZmemxuaTllemUzY3o1bVZNUWpMcUIzLURMZHpuN0RfdXdETHo0ZXdkX2tBQVJtcDlJbFhXLUUyemlVNVdRSW9zbUM2X0pxalpVcVpfNG91Nk85OEZXRnExMTgxWTJDWWNqaFJoQ2EwNkZSRE1QNFc4aXFGdGN2MVlscXZoZ21FZjBqb0lpYUI0LURycnc?oc=5",
-     "date": "Sat, 05 Dec 2026 19:11:06 GMT",
-     "summary": "Oklahoma Falls to Arizona State After Pitiful First Half Yahoo Sports"
+     "title": "More quarterbacks, more questions for Arizona Cardinals entering bye week - Arizona Daily Sun",
+     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQclZxOGVVVzY1OWlSeXEyRlBlTi10WDdyRGtsU21nbVJ5bExKZkE1Mzg5OGVDZTNmQ3ZuZGE0d2U3dlplbEFTZXhNT2tJcEFZcHI4V3hjemJ4VUkzeEMtVF83bWFETjEwZC1QRjdhX3B5RXpaYWtJVkVpT2h4OWd4eGVqQXFBbVZNekVua0tVLUhmaHY5dUl5SXdHalZ6SG1WS0dpRHBfOFg3RS1Ld2hSOTl0WFJfM2VHbzBsVWVBdG14TmZ5RWpxTE5iOWc3cmxKUVFEUW53OUxLTU5KbHE5R1pPQkJ6NVVHYmhFUWdIazk5VGc?oc=5",
+     "date": "Fri, 11 Dec 2026 18:30:00 GMT",
+     "summary": "More quarterbacks, more questions for Arizona Cardinals entering bye week Arizona Daily Sun"
+    },
+    {
+     "title": "ASU Football 2027 Tracker: Who is Returning to Tempe Next Year? Who is Entering the Portal? - Yahoo Sports",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbVE2YWJwakVQMENoSExOUXM4OW5XU0xjeFB6Y21mZGRYNXBYN05nb200UDF1d0RGRTdaaWtfT3FBLWt0Vmx5cXYzMlgxSzF1UjlVMm1YLTMtOThOWWkyMTF6YWFvZUVsZE9IQmM2VXVsRFNIaGYySm42bHdrTEtpc2o0SFRZOHlJMkRKUkZ5SEtfRzdlWHpVNnBDSHJLWms4b19R?oc=5",
+     "date": "Mon, 07 Dec 2026 19:18:59 GMT",
+     "summary": "ASU Football 2027 Tracker: Who is Returning to Tempe Next Year? Who is Entering the Portal? Yahoo Sports"
     }
    ],
-   "fetched_at": "2026-12-11T15:17:42.443Z",
+   "fetched_at": "2026-12-12T09:42:26.230Z",
    "source": "https://news.google.com/rss/search?q=%28Arizona%20Diamondbacks%29%20OR%20%28Arizona%20Cardinals%29%20OR%20%28Phoenix%20Suns%29%20OR%20%28Arizona%20Wildcats%29%20OR%20%28Arizona%20State%20Sun%20Devils%29%20when%3A7d&hl=en-US&gl=US&ceid=US:en"
   },
   "sports-national": {
    "items": [
     {
+     "title": "NBA Cup winners, losers, all-tourney team: Tatum, Wemby lead standouts - ESPN",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSFh1RF9GeThodUpvLTlLSHo1amxhVFBaNUFseGZmeGpwTGRaNjhlYXpsMnpSQllJSkF0NGhzUFJyRGJqZlFGYVBXZTdNNVVSQW9OREl0dlVTTXd0bVRXRnBpbDBBWFF0SmFZZHNPVnAtUTd4WHFHMlczd0dkbUxJMEpZOWl2NGtESXhVY3lLQQ?oc=5",
+     "date": "Sat, 12 Dec 2026 07:10:00 GMT",
+     "summary": "NBA Cup winners, losers, all-tourney team: Tatum, Wemby lead standouts ESPN NBA Cup: Celtics' stress test of Victor Wembanyama raises questions about Spurs Yahoo Sports Finding the best seat at Hinkle Fieldhouse for NBA Cup Fox 59 Celtics top Spurs for Boston’s first NBA Cup title in homecoming for Brad Stevens - The Athletic The New York Times 2 Best NBA Bets and Player Props for Spurs vs. Celtic…"
+    },
+    {
+     "title": "Final Results & Scorecards | Fury vs Joshua - UFC.com",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BWDV3NExKclIyY2JqQVdxQTBZbF9hd010TUY0dkY2NWM3bFZUcjBBZkoyRlp5X1RERENneHVnM1lBdVNmRzdhWG04cmxtTHRJeDlDQjZEYmVIQ1kxRFBieXZQLWVTZl9lUFBTUmgzdVo?oc=5",
+     "date": "Sat, 12 Dec 2026 04:19:27 GMT",
+     "summary": "Final Results & Scorecards | Fury vs Joshua UFC.com Cardiff the big winner of Joshua-Fury fight despite anticlimactic showdown The Guardian Anthony Joshua beats rival Tyson Fury in lackluster bout to become 3-time heavyweight champion CNN Anthony Joshua upsets Tyson Fury, dominates to win the WBA 'super' heavyweight world title Fox News Anthony Joshua defeats Tyson Fury, but fans left unimpressed …"
+    },
+    {
+     "title": "Hakeem Jeffries highlights the hypocrisy of the Protect College Sports Act - NBC Sports",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMmU2UUJpQnJxZEFxbFJzVWRpcENLUENmaFU4UWFwcDR1bmZNWldvZ0lDdUc0eW9Jc3pHTGxWLXFrNHhWUmR2UUc4MUcwRUhILWJaT2tUZ1hxTmUwb1prTTVuWDdNMDd2TWNHcFRFNHdqUjM5UG1RZjc1UTVpamJBNWRUY2dNUVp1WkVxbFMtaFpIOURqSzdlMHJaRTEwaUw4eFhIQVo2RFV6NFR4VHZjMWJLX2FlMHZ2NlBkSVFsanNrMUcyYnlldnI5VS1Ya29KNGc?oc=5",
+     "date": "Sat, 12 Dec 2026 01:02:10 GMT",
+     "summary": "Hakeem Jeffries highlights the hypocrisy of the Protect College Sports Act NBC Sports Jake Dickert won't coach Wake Forest in CFP ESPN Michigan football rumors: Jake Dickert not expected to retain long-time Kyle Whittingham assistant Yahoo Sports A bittersweet Heisman moment: Gio Lopez navigates Wake Forest coaching drama as Jake Dickert bolts to Michigan CBS Sports A New Chapter in Michigan Footb…"
+    },
+    {
+     "title": "Frank Martin out as UMass men’s basketball coach after audio leak - The Boston Globe",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNb0ppRGl3RFg2Zjc2V3RLdldQQ08xcGhvdldXQ1BoQnNqV1p4TU05dWQzUk1PejFiUFVVam5DSW9VYm43emloRE5GTzBRMVh3WnBvYmJBSFVyQXgwTWptN0J5SEc4ajEyZzlwa1dteS1LaEhzZGhYbGFuOWlESHZ4aDd3?oc=5",
+     "date": "Sat, 12 Dec 2026 02:40:57 GMT",
+     "summary": "Frank Martin out as UMass men’s basketball coach after audio leak The Boston Globe University of Massachusetts and Coach Frank Martin Announce Mutual Separation University of Massachusetts Athletics UMass, Frank Martin agree to part ways after leak of profanity-laced recording ESPN UMass fires basketball coach Frank Martin after audio leak of alleged tirade against his players CBS Sports UMass mut…"
+    },
+    {
+     "title": "Nebraska Adjusts to Texas, Relies on Outsides to Earn a Four-Set Win - Sports Illustrated",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPempVZWRUSm9kNi1JaTdJeFVlRDVETEdUSmxtR25paFQwUkNQZ25nX2h5M3JIdHpnalpPQlFPRVVILV9wV2lYU3ZpdC02VUxLRDd2Y3dRQ0lkeXdwQ3JDM0RmQXdxQ0V0V3hFMkVBODFReTZfaFA3VnhUNlFoMjE1NHNEQ2ZOeVZVY0QyOUdTYmZkYUxpUk9VMGltYnhjM0dFSXd6RHFGWEdzSmNHN1VrQVVtZDktQ29Nem5V?oc=5",
+     "date": "Sat, 12 Dec 2026 04:46:35 GMT",
+     "summary": "Nebraska Adjusts to Texas, Relies on Outsides to Earn a Four-Set Win Sports Illustrated VB Preview: NCAA Regional Semifinal - University of Nebraska - Official Athletics Website huskers.com Nebraska volleyball storms back to defeat Texas after dropping set: NCAA Tournament highlights USA Today Longhorns Daily News: Texas volleyball’s record-setting Sweet 16 streak continues Burnt Orange Nation Hus…"
+    },
+    {
+     "title": "Pelicans-Nets trade grades: Breaking down the Michael Porter Jr.-Trey Murphy III swap - Yahoo Sports",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbWtJRGpNeENBVXFrLXQ4ODhuV05uVTJVUzBoVFdmSkJvOWNWQmhzTUN2Z0EzZ28yUWpYZTZIcGU2YjJjaGRMS1l0SWFNVGZXbmFia082MXlJbTNpdDRQRW93Q29ZTVc5REdBLWJ0XzI3MmxQMUlFeTJ2LURyemlobGMzd1duYk1oOC1wUlFOY3MyVU5wQlJrcUxiaDFGMS1CNnc0amJnQnRpRDZhVUVDS3JiV1hLckpsbXFkTGpHMmZIYTI5cTJmSVBLeDlCcFgy?oc=5",
+     "date": "Fri, 11 Dec 2026 19:26:07 GMT",
+     "summary": "Pelicans-Nets trade grades: Breaking down the Michael Porter Jr.-Trey Murphy III swap Yahoo Sports NBA trade grades: Trey Murphy to Nets, Michael Porter Jr. and picks to Pelicans ESPN Brooklyn Nets Acquire Trey Murphy III and Jordan Poole NBA.com Damn, That’s Crazy Defector 3 Options for Pacers to Pivot After Stunning Trey Murphy III Trade Sports Illustrated"
+    },
+    {
+     "title": "U.S. draw sets up Sweden showdown at 2027 Women's World Cup - NPR",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTGExZGo1UVJUVThuOEUzVEJ5NnBoRGxSSWpuRlBoY0JDTlp1TjdwZFhlTC1XdGxVaFowX1RQNTh2bDlqZFZ6UFQtdlpPd2w2ZHEtRHAySVBfbS04VXltVlJKaTd1blUtWjh6VmxTNGpsTGxfNllwRndYSlJrWDluZmthYWFsTlhVRzFhTnVn?oc=5",
+     "date": "Fri, 11 Dec 2026 22:05:31 GMT",
+     "summary": "U.S. draw sets up Sweden showdown at 2027 Women's World Cup NPR 2027 Women's World Cup: USWNT to face familiar foe Sweden after tough draw ESPN From Mineirão to Maracanã: Spain's Women's World Cup path 🇪🇸 Yahoo Sports England drawn against Morocco, Colombia and Denmark at Women’s World Cup The New York Times Women's World Cup group stage predictions: Favorites USWNT, Spain to top groups, Jamaica…"
+    },
+    {
+     "title": "Adam Silver says Seattle would get SuperSonics name, history back in NBA expansion - The Athletic - The New York Times",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPY1dpMG5WV0dPbkVsU2VQaWw3RW9kVzVReG4yNG4tMVM0T1F4Y1lORFE5TXlKMjBfel9XVWtfc1d4X3g2TXg4YkoxbzcwOG5XRmF4c3UxMUpwSWZTUHIzM0YxQWZhdFVPaFIxS3VDamdaQjd5WlllZzlDVFprTVZLdXZfN2hVRy05V1p2VTBLd3J1RnJ6bWkyek1nUWRTX0k?oc=5",
+     "date": "Sat, 12 Dec 2026 02:18:24 GMT",
+     "summary": "Adam Silver says Seattle would get SuperSonics name, history back in NBA expansion - The Athletic The New York Times Golden Knights owner abandons pursuit of NBA expansion team in Las Vegas ESPN Commissioner Silver touches on expansion, NBA Europe, future of Emirates NBA Cup ahead of championship NBA.com Who is Nancy Walton Laurie, the billionaire behind Las Vegas’ NBA bid? Las Vegas Review-Journa…"
+    },
+    {
+     "title": "LSU OC Hot Board 1.0: Early names to monitor after Charlie Weis Jr.’s departure for Alabama - 247Sports",
+     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPZmpadVZXdlBscm5jdkw1Y3Y4WUM0aXQ0UDc3ZDU3ZU43cVJveFcwdU83TkUtNVNtdFczY1ItY3NvNG1oZkRmUDYySjlheDhkOUxuWEdBSGZvcFpTRUE3NDNaZkZwN0JVTmpycVFaY1dtNDU0R3dQb0R0dTgxalNuY2pVZWtMVkdaZHQtT2J1V1Nlbnl2Uk1td1U0SFBYWERlekhXNXloOU1idkdxS0lwVHp6aHFqQl8xeU94aUE0UVNZWUdfQlVYZF9aR0V6OGM3VXV2SEpDRVdtR0RBVnBrQTZ3WklKbUhBcFpPeDF4ejlLdw?oc=5",
+     "date": "Fri, 11 Dec 2026 23:34:27 GMT",
+     "summary": "LSU OC Hot Board 1.0: Early names to monitor after Charlie Weis Jr.’s departure for Alabama 247Sports Alabama hires LSU's Charlie Weis Jr. for offensive coordinator vacancy ESPN Alabama hiring LSU offensive coordinator Charlie Weis Jr. for same job in Tuscaloosa Yahoo Sports Lane Kiffin loses play-caller to SEC rival, forcing LSU to possibly replace all 3 coordinators NOLA.com VIP Notes: The lates…"
+    },
+    {
+     "title": "Nebraska OC Pryce Tracy signs three-year deal with significant performance incentives - On3",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSTRtNENVQ0NIb1RwUTRKRDFWTjJvRW9DSXh6OXA1SVNSRzlteTJSVlkxclhZQU9Xa0dSVkFacnRrRTlIMG81bHlGbzkyTHlmckJOSHRCbHBhSVNQWVNQWWNfb04tT2Y5MzdvNVg5OU1YRGFZQklWUEZJdW9KQ096Tk5CQlBlWDZsNVZvSGFlOXNqdFJtQ1l2aFRvZG5McUREWXctMGtDakNRQUhpcGF6MHFJNWlmWjZrTWJ4MEZqSkR4YWI5V0FwRDJPLWVJSWp2NFJRag?oc=5",
+     "date": "Fri, 11 Dec 2026 19:24:00 GMT",
+     "summary": "Nebraska OC Pryce Tracy signs three-year deal with significant performance incentives On3 Rhule rundown: Pryce Tracy, look at Florida, ReliaQuest Bowl The Daily Nebraskan Scattershot thoughts from Matt Rhule's Friday press conference 247Sports Tracy Named Offensive Coordinator - University of Nebraska - Official Athletics Website huskers.com Tom's takes: A tough call, Rhule's thinking behind the O…"
+    },
+    {
+     "title": "Netflix Lands FIFA Men’s World Cup Streaming Rights for 2030 and 2034 for Almost $4 Billion - Variety",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbHFLb3hJSVByS3ozM2JXV0Zfek1WRjZLR29SOHFsZXlKNXJTWTlCckdfOUJOTTVGOTRMdGZUa0VfdWlZWFhBZTBFTzJLX1pzRXotOU0tOHhWVUkwc2dELUwyS0tWVXZ5cVA0bVRoRFRwMHJsaE41OFJGT09tYlJKbGFKcklaYUpHMVZhMlpJRXkxVmpLXzFUWFRB?oc=5",
+     "date": "Fri, 11 Dec 2026 17:27:00 GMT",
+     "summary": "Netflix Lands FIFA Men’s World Cup Streaming Rights for 2030 and 2034 for Almost $4 Billion Variety AP sources: Netflix wins U.S. World Cup broadcast rights for 2030, 2034 ESPN Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups CNBC Netflix lands 2030, 2034 World Cup for $3.5 billion NBC Sports Exclusive | Netflix wins rights to FIFA World Cup — as rival says deal pu…"
+    },
+    {
      "title": "Mike Vrabel not happy with Patriots’ run game in loss to Vikings - NBC Sports",
      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcmM3NGV3UjVSV1RYU1o4NnhxMUNHZWdNWFpzb3RuTU1nVXo4Z19ZakZBRnlLa0ZESVVNU0JkVG9lVkh3VnNuZFRnQ3BibDRzRXBZUk91X0tUTFQ3a2pwcVFWU0lqeHBrR05JcEhoWFRWOG1sSXVRUUZnc0t0OVBNaE15d3ZmUVBORjNsdXlueVVWMDk0emdEVVNqLXZ1VVZuQjlQeFNHSURkWXRET21ncnFYNEh0NHBWb0NmRXhWUHZwRHM?oc=5",
      "date": "Fri, 11 Dec 2026 09:22:23 GMT",
-     "summary": "Mike Vrabel not happy with Patriots’ run game in loss to Vikings NBC Sports Vikings overcome Cousins' 3 turnovers to squeak past Patriots ESPN Vikings defense stands tall, holds off Patriots as Tommy DeVito magic wears off The New York Times NFL Playoff Picture 2026-27, Standings, Bracket Scenarios After Patriots' Loss vs. Vikings Bleacher Report Patriots playoff odds take a hit after a frustratin…"
+     "summary": "Mike Vrabel not happy with Patriots’ run game in loss to Vikings NBC Sports Vikings-Patriots on 'Thursday Night Football': What We Learned from Minnesota's 10-9 win NFL.com Vikings overcome Cousins' 3 turnovers to squeak past Patriots ESPN Tip by Byron Murphy, Jr. Leads to Vikings Game-Sealing Pick at Patriots Vikings.com Tommy DeVito’s magic runs out as Patriots’ playoff chances fall below 50 per…"
     },
     {
-     "title": "Jake Dickert held meeting with Michigan players in Wake Forest facility: Source - The New York Times",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOGpxYzJBbE03LURSdjJYRmtzTEtBRVRzUGlsdWRkMFhfRDJiYlBUOFFYaXQ2N1VQaW5VLUc3NEFyNXJDX0lOSW1tMlZvdmM4N0lnSjRBRXgtS0RDNnd3NkhhbDkyS29PTUs5bUY1N3RLd1RwSFRWaUdqWEtIbUs2aFd1T2J4MkxQUHZKNXlkWmJhblZyczNRN2dXSEhFVjFycjhj?oc=5",
-     "date": "Fri, 11 Dec 2026 14:22:56 GMT",
-     "summary": "Jake Dickert held meeting with Michigan players in Wake Forest facility: Source The New York Times CFP decision on Jake Dickert coaching Wake Forest coming Fri. ESPN Michigan hires Wake Forest's Jake Dickert as head coach Yahoo Sports A New Chapter in Michigan Football: Jake Dickert Named J. Ira and Nicki Harris Family Head Football Coach University of Michigan Athletics Michigan hiring Jake Dicke…"
+     "title": "NFL Week 14 expert picks, odds, best bets: Who has edge in Chiefs-Bengals? Will the Seahawks rout the Giants? - CBS Sports",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbXU5V1hNVGd2UWl2TEhtZXVYUWFtWXZOS0VvcmhPdVE4RXF1LTVlQ3VIZ25rZ1BtMTVWLWZrZk9heGRydzRHcS15V1hVSVFHUV9mVllDMkFBaVRRb09rc1V6NWdEUE00TUgzYlFLWndHVzZFSm1MRG9LdUtUX3lpZnlhUXY3d2RkZnMxNEkyZjdDaTVoN2FnbGJHU09FV0E?oc=5",
+     "date": "Fri, 11 Dec 2026 12:00:41 GMT",
+     "summary": "NFL Week 14 expert picks, odds, best bets: Who has edge in Chiefs-Bengals? Will the Seahawks rout the Giants? CBS Sports NFL Week 14 preview: Picks, predictions, schedule, betting odds, fantasy tips ESPN NFL Week 14 bold predictions: Breece Hall-led Jets upset Broncos; Browns climb to first in AFC North NFL.com Ranking NFL Week 14's most important games based on playoff odds and projections CBS Sp…"
     },
     {
-     "title": "DOJ charges UFC fighters with rigging fights for bribes - The Hill",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcUY2Ml9jUEUyRTUwaEtKUFdScHNacEhYbjVxdloweXdiLVQ3b25aVGVwZUJNM0hmRDhEWjEwOWVlRnUtVHdjT19NMHpVV1lTWFlOOGVkZjNpejFSc0k1VC0wcU56U21NeUhlT3JIU0QwM292U3d4MnB6NXVNWUZfT09PU1FjZmdxM2fSAY8BQVVfeXFMTU51NmRTN2ZvOVdYLU5lSHBiVTMwUG5KMUJHMVJrMHUzN1VjSTVhVElrVEQzUGZHUjFNei1ubzdzQVBmOEl6aUhEQUNxTEFpZkZqUVNSS2xpNkF0aFFvRG1uMzV5SW00SUNnbnV1VElwbm53bzBOemk0T3FTbHcxRmthZFpxYUZuUS1jVFo1OEU?oc=5",
-     "date": "Fri, 11 Dec 2026 01:27:00 GMT",
-     "summary": "DOJ charges UFC fighters with rigging fights for bribes The Hill Ex-UFC fighters, trainer indicted, accused of rigging fights ESPN The Rigged Fights at the Center of the UFC Fixing Scandal WSJ Former UFC fighters indicted for alleged scheme of match fixing, bribery and fraudulent wagering ABC News - Breaking News, Latest News and Videos Former UFC fighters charged in alleged fight-rigging scheme C…"
+     "title": "Mercer vs Montana State Prediction, Odds, Picks: Our FCS Playoffs Best Bet for Friday - Action Network",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYnFLdDJRZS14dGliX2ZyT2liaUQ4SmNNMjdNWjFKTktBZ3g3ZDBzeDhMSkJYekVSdXJVTlBJV0IzQUd0Mk1SdDM0MEx1a2ZUdnZfb2xmbGVlVnZxQWkwem5rVUNfX3EyemFnRlRNVWlMOFNROE9kekdKdUJ4SE1UNmlEc3lJT2tlS1Q1bkhfWmFjaEFIbzhVWjVGLXVuV3MwOWREalBWdXItWnJ3SUlOdndaVl91OEdCdFd2cTB3?oc=5",
+     "date": "Fri, 11 Dec 2026 23:40:00 GMT",
+     "summary": "Mercer vs Montana State Prediction, Odds, Picks: Our FCS Playoffs Best Bet for Friday Action Network Montana State 45-3 Mercer (Dec 11, 2026) Game Recap ESPN BOBCAT GAME DAY NOTEBOOK #14: Adam Jones Looks to Make History on Friday Night in Bobcat Stadium Montana State University Athletics Bears to face top-seeded Montana State in NCAA quarterfinals Mercer University Live updates: Top seed Montana …"
     },
     {
-     "title": "NBA trade grades: Trey Murphy to Nets, Michael Porter Jr. and picks to Pelicans - ESPN",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUlRieEdBeHJqa3pXaHFuTkw5bmN1bTBjaWFoSHpvUDl6SThRWV9HZTlvak1TVVV3a1p6OHl4Q1FrTkdEb1IxUW5ENWhVVXVvbEFyejRLSmRpeVlzSjc0V3FMQzhyYUFJMmJkYjM4Nlc3NV9VcDFZOUFBWkRUYmU3dWN1dkZoejczMDBVWXhn?oc=5",
-     "date": "Fri, 11 Dec 2026 05:06:00 GMT",
-     "summary": "NBA trade grades: Trey Murphy to Nets, Michael Porter Jr. and picks to Pelicans ESPN Sources -- Nets acquiring Poole, Murphy from Pelicans for Porter, two 1st-round picks ESPN How valuable were the first-round picks Nets traded for Trey Murphy? The New York Times Trey Murphy III-for-Michael Porter Jr. trade grades: Why Nets won the exchange of sweet shooting wings CBS Sports Nets Trading MPJ, Mann…"
+     "title": "Charles Oliveira gets called ‘weight bully’ after live streaming brutal UFC 335 weight cut on TikTok - Bloody Elbow",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOU25oZnpkOEZDQ2FjRkF2aDhqSmZmdXY3ZWE5eUlKZU5ObmlMSS10SUhiUktOREN4alp1QkFINTZlbDlJZ2JFNGx2YWZUZmpWR1c1c2o2S1pHY1ZQelJjSzlKZkpiSzZ1akd4cURIVVZadk1kSF8zU2NnNGR0M2tDN1N4QmNMMUF2ZTRlTjY0VTd4WG1lSHIxYV9pUXU5VzdvdVQwVS10OXdxajJYUDBVUnBueHp5aERpdWpyTWtRSlVNUFlBY1ljLVM3RFRqRHc?oc=5",
+     "date": "Fri, 11 Dec 2026 15:00:00 GMT",
+     "summary": "Charles Oliveira gets called ‘weight bully’ after live streaming brutal UFC 335 weight cut on TikTok Bloody Elbow UFC 335 preview, picks for Oliveira vs. Lopes and Pereira vs. Pavlovich ESPN Best value bets for UFC 335, odds: Charles Oliveira vs. Diego Lopes Yahoo Sports Charles Oliveira believes he's redefining what it means to hold the BMF title ahead of UFC 335 CBS Sports UFC 335 weigh-in resul…"
     },
     {
-     "title": "J.J. McCarthy raised red flags with the Vikings. Now the Giants QB reveals how he’s matured - The Athletic - The New York Times",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRk45XzVCMFVXdk1sVXJ4eEF2ME0wQ3BuQUUxU1FfVG5na3h3eTU2VFUtZ2NPbU0tWWRTNkNwMGFMMTU1Y0MwR3dvTUQ0NnpHOWVaWFNDTy1ILTJRc21zS2xsc0JBa2h6OGhGNW5ER3liaGZyb2JXVmNrWlpyYmRkbHBuZlZ5UWNtdGRpSU9VN0oyUk93aTFrUA?oc=5",
-     "date": "Fri, 11 Dec 2026 08:00:12 GMT",
-     "summary": "J.J. McCarthy raised red flags with the Vikings. Now the Giants QB reveals how he’s matured - The Athletic The New York Times J.J. McCarthy's 'rusty axe' accident, frostbite poker night tale legitimize Vikings' reported concerns Bring Me The News J.J. McCarthy Says He Got Frostbite on His Feet with Vikings, 'Like Walking on Legos with Thorns' Bleacher Report Immaturity doomed J.J. McCarthy in Minn…"
+     "title": "NBA admits costly missed call by referee late in Lakers' loss to Jazz - ESPN",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWUFzYTFYRGhVMmpnT3FrblN4cno1Q0hmZ29SSDhxMnIxMVNLM3BCZDVIMHdLVXlkdEpYSF9xTzFkX1dxemdBS0p3dzVBVmd6bVBqcGtNdThmNTJMWEo3NmxOUkZGanNqWjdsN1BTX0FpcVdpM2N0M2ZLcTQ3VW91cmdPQUZfbmoybU5OblBFb3NNZklmYVdTbTRSSW5zd2o3Qmc?oc=5",
+     "date": "Fri, 11 Dec 2026 23:00:00 GMT",
+     "summary": "NBA admits costly missed call by referee late in Lakers' loss to Jazz ESPN NBA admits refs missed pivotal call during Lakers' collapse vs. Jazz Yahoo Sports Keyonte George sinks Lakers with game-winning triple in final seconds KSL Sports ‘It’s devastating’: Matisse Thybulle’s second straight late inbounds turnover costs Lakers Los Angeles Times How the Jazz pulled off an improbable comeback to bea…"
     },
     {
-     "title": "NBA trade intel: What we're hearing on AD, Zion, Herro, more top targets - ESPN",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTGpaemVjYTdzN2hkTkdobjg0TWxxSXFCZ1gwUV9yT1V0Nk44N2lidFVORmtoaDFldjY4U3ZpOEJqTUtURUNMSG5PamQ1eUtiMEVkR3MySnhuaUVPb3g3NEZrYnBZdDlTVDg0UTdZc0RBX0xIbjVuUGxmZWNTbzd5N2NRY1ZLcmhNTWFEVzhR?oc=5",
-     "date": "Fri, 11 Dec 2026 12:35:00 GMT",
-     "summary": "NBA trade intel: What we're hearing on AD, Zion, Herro, more top targets ESPN 1 Player On Every NBA Team Most Likely To Be Traded Bleacher Report NBA Trade Rumor Rankings: Anthony Davis, Naz Reid and more HoopsHype MORE of the latest Late Night NBA Intel The Stein Line 77 NBA trade candidates from every team SB Nation"
+     "title": "Lions, tight end Sam LaPorta agree to 4-year, $76 million contract extension - The New York Times",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRmdRaENIWjZlZEVDQURqLTZFZmhNcGZwcDJ4dFVUcmk1eFdENGhQaDNQeXJ0T2NjUnlXcmNvajNzcl9ia2hOeG03MWxFcEZ5VnVrRjZMRm9GZzRWNE1kUHlyTWZYc0UxM2NCZWhGaVBRZzd5VkpQbFoxbEJLTzlqZlZCemVFQU1pejhCaWlMZzVvZlk?oc=5",
+     "date": "Fri, 11 Dec 2026 21:49:59 GMT",
+     "summary": "Lions, tight end Sam LaPorta agree to 4-year, $76 million contract extension The New York Times Lions keeping TE Sam LaPorta with 4-year, $76M extension ESPN Lions sign TE Sam LaPorta to contract extension through the 2030 season Detroit Lions Sam LaPorta signs massive contract extension NBC Sports NFL news, live updates: Lions, Sam LaPorta agree to extension; Jayden Daniels expects to play Week 1…"
     },
     {
-     "title": "BYU's Frozen Field Undergoing Testing For CFP First-Round Game vs. Indiana - FOX Sports",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcnlvZmJyTV8wTlVCaGs3UU9HT0Eycm9TNXdhamF5ZEVLazIyekM1TVpKb1lLM29DOHRPRmx0S3E2anBWQmtSNU9rck9pR2dVQlVxX2NXczd3bkJNRDAzSTU1Z0QwY05JQmpGU29MeUVCQjJFaEphZFRCTjVuZkVKbFc2WkwwdXc2eUVpV2ZJSG8xUzRXV1NGNDQtQdIBmwFBVV95cUxNOXUwZ1VDcEVBcDRYcnFjU0NtaXM1WTlPTU1tTUdvOG03UjRHbG9xekxja3dvMHBOMF9YOTJROU1DRENienVfdkpQTEtRbjY5djZGZWwtSVpxQTVqRDAxNXRzOURjX2g4d29MYzloTXpVaHlNZGhKZUtsOVFHSzVwRWpYZF8xRmZGOWFfak92ZjNNaENEdzZJQWhaVQ?oc=5",
-     "date": "Thu, 10 Dec 2026 22:32:19 GMT",
-     "summary": "BYU's Frozen Field Undergoing Testing For CFP First-Round Game vs. Indiana FOX Sports CFP 'confident' in BYU's field conditions for Dec. 18 playoff game vs. Indiana ESPN CFP Issues Update on Field Conditions in Provo, Utah College Football Playoff Report: Player safety concerns arise about games in below-freezing temperatures on BYU's natural grass field 247Sports How BYU Plans to Keep Field Warm …"
+     "title": "Tennessee vs Purdue Predictions, Picks, Odds — 12/11 - Action Network",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOOHlwODNlc1psZ2R0VXBJN3BJcVU4X1lJSGtHaE41WjlIWUp6dEN6UnFFbVBfSEhTcDY2ME83cFBXaWN1QldvanFFRFdXYXp0eEpfajlqWE1PUS1XNEtQMzY5eVVfNWxKN3libTY5WHFVbkpjZjZRdEdhMm1PU041cGdPTFFpc2gwVTZMTUdsY1ZoNXIyTUJIQzB0NkRhMW5PeFNSSlBja0FuLUQ5TFlaS3FrNS1CWWdZeENZZ3ZYSkhaa2I1Rk5xMnFKMGpZa1lyWUVLSw?oc=5",
+     "date": "Fri, 11 Dec 2026 22:02:00 GMT",
+     "summary": "Tennessee vs Purdue Predictions, Picks, Odds — 12/11 Action Network Purdue basketball finds winning formula with toughness in rout of Tennessee Journal & Courier Breakdown: Mackey Arena coming to life, maturity emerging and more from Purdue's blowout win over Tennessee On3 Purdue Hosts #17 Tennessee in Friday Night Showdown Purdue Boilermakers What Tennessee basketball said about trip to Purdue in…"
     },
     {
-     "title": "NFL Week 14 schedule, predictions and more - WLWT",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBsakplNG4tMWhWMW1CS2piQ01BbzZDaXZxbGNDTFlQWEhXaHA4ZjJKQWg5OU04Y29rV3NCbHBpT2N5VEFHMndZUG9sYjRLZS1JZGI2aFZJWlJ2d1d6UDFvZFpfWE1IZmV6MGp1czhXbkhPQWdycHpyeWJn?oc=5",
-     "date": "Fri, 11 Dec 2026 13:38:00 GMT",
-     "summary": "NFL Week 14 schedule, predictions and more WLWT NFL Week 14 odds for every game: Bills, Chiefs slight favorites in tough matchups ESPN Week 14 underrated games: Why these three NFL games are must watch this week CBS Sports NFL Week 14 picks: Upset and score predictions, matchup breakdowns for every game NFL.com NFL’s postseason push is full-on as Week 14 kicks off. Here is what to watch this weeke…"
+     "title": "Fantasy Football Week 14 Start ' Em Sit 'Em: Justin Boone's lineup advice - Yahoo Sports",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNX0Z4RGdLWWxHUWVuRFg5NGwwb0h2OHhGM1Rwa2tzSTJIY2JLalF1OTQyTzVCSDNnaXJnY0tuRkpfUnlkaVR6WVZLdUcyYTM0SDZDVXVTVU1Rc2VEajhQRnBYYVh1UTJ4U2M1M1k1SVVLdHBoUFg0NG5YLW9vTWN5ckFXSHlMOFBjTVNnNzZUQUFEWkFCOWduUzc1a25mX2ZWNncwdDZFLUdicF9EVTFnRkpkcVN5ak9oTUJMME51VHBMQWs?oc=5",
+     "date": "Fri, 11 Dec 2026 16:42:29 GMT",
+     "summary": "Fantasy Football Week 14 Start ' Em Sit 'Em: Justin Boone's lineup advice Yahoo Sports Fantasy playbook: Week 14's lineup locks and projected scores for each game ESPN Fantasy Football Rankings: Hayden Winks' WR Blueprint for Week 14 Yahoo Sports NFL Week 14 fantasy sleepers: RB Audric Estimé, WR Treylon Burks and TE Darren Waller offer upside NFL.com Fantasy Football Week 14: 3 players to flex PF…"
     },
     {
-     "title": "3 things must happen for the Buffalo Bills to clinch a playoff spot Sunday - WGRZ",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcElkWnAtalcxaExwTTlQRktpUS00STNlWkN6NVhwc0w5OE10dTlVWVJERkszeWJ0YUNiTjJVQ2pneU1ybV9vcFUzMnY4MC0zWVRNVVpLQzBFVDlnRzJKMXJXOGdhZ0N1bm1naS1OOXY2QnZiX1VpQnR6dkEtaHRlTlFES0ZfWF9FU1FwWHQ0cmlDTExIeDlZRmlLVXVzZFJJWjJVWlh0bVJmYURzSkc4c0tyNGswU0Q3d09Jbno5WG5FLXZab2RzUA?oc=5",
-     "date": "Fri, 11 Dec 2026 11:31:00 GMT",
-     "summary": "3 things must happen for the Buffalo Bills to clinch a playoff spot Sunday WGRZ NFL playoff picture, standings: Seahawks gets huge win; Broncos, Chiefs inch closer to AFC's No. 1 seed CBS Sports Bills playoff scenarios with the Patriots Thursday night loss Buffalo Rumblings Can Bills clinch AFC East if Patriots lose to Vikings today? Democrat and Chronicle Week 14 AFC Playoff Picture 2026 & who Bi…"
+     "title": "NFL news roundup: Lions' Jahmyr Gibbs questionable to play; Dolphins' Malik Willis questionable - NFL.com",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNajJCbm9NTGloN2dxUEhKdy1tSzJvaFQ1ZEJyT01NZ2JYYkM3OWZKejM3QjZjQ29Nc3NLc2RJWDBocGMzdWwyejFqN0NmeW1RaE84X2Fjaml2MnJKeDlHY3VtbUtvSEk2NkdYUkJnVWw2cklEa1ZMemN3V0ZOY1VESmJMc0lwYjJvWFE?oc=5",
+     "date": "Fri, 11 Dec 2026 16:31:24 GMT",
+     "summary": "NFL news roundup: Lions' Jahmyr Gibbs questionable to play; Dolphins' Malik Willis questionable NFL.com Lions RB Jahmyr Gibbs (ankle) returns to practice, feels 'really good' ESPN NOTEBOOK: Lions confident in Vaki & Pacheco if Gibbs can’t go Detroit Lions Jahmyr Gibbs injury update: Lions star questionable vs. Titans with ankle sprain Yahoo Sports Jahmyr Gibbs officially questionable for Week 14 v…"
     },
     {
-     "title": "Sixers match season low in loss to short-handed Pistons - ESPN",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaWxTRWdlTGNKdkkwcTluaktlUHhoemp3dXBnRWlfN1liN1Z4bmthMElleGFwOU5ibWF5VmhDTGdqOHZlTFJmVEZNdEJmUTF0TElYSVJuUGxtYl9CanFMUElZeEc5QmYwYUtxZzZvSVpMRFc0c3ZubGJIazFXNkloR2cyRGdHaTJEUnM2a2tEVHU4X2VvZVlWSnZB?oc=5",
-     "date": "Fri, 11 Dec 2026 05:34:00 GMT",
-     "summary": "Sixers match season low in loss to short-handed Pistons ESPN Short-handed Pistons stomp Philadelphia 76ers on road Detroit Free Press Cade Cunningham injury update: Detroit Pistons get new timeline for star guard’s return ClickOnDetroit | WDIV Local 4 Pistons' balanced efforts lead to road victory over 76ers The Detroit News Sixers fall flat after five-day break in lopsided 110-93 loss to the Pist…"
+     "title": "Awards invite more scrutiny as an All-Big Ten voter reportedly snubbed Jeremiah Smith - NBC Sports",
+     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQaFg5MGYtVDZSMjdPU01fMXdvLU5fY1BhU2xGT2ZNMzI3eGlfOVBGVWJ5REpPc21NUEJ1LXdKWWFDbTV1bHRIdDMwN0hPUHRrU1p0TmZUUEs3TVY5MzZpR2doLUF5V3dqT3BSQTZvVEQ1VnFQWmZrTW9QeF9UdFJPa3RYYUdNdjhobHNrQUx1R2pPYlhLcXdGQS1YQU4yYXZVaTFtRmxVbmVhOWRKekJTVmp2NmtnYmRXTUp5d3daMDBqaXZWRFVCOC1HYnE5VEZYZEJwcExFNjRtUDd4dHNPTQ?oc=5",
+     "date": "Fri, 11 Dec 2026 13:22:02 GMT",
+     "summary": "Awards invite more scrutiny as an All-Big Ten voter reportedly snubbed Jeremiah Smith NBC Sports Ohio State's Jeremiah Smith wins Maxwell, Biletnikoff on eve of Heisman ceremony ESPN 2026 CBS Sports college football awards: Jeremiah Smith wins Player of the Year, Jake Dickert is top coach CBS Sports Ohio State's Jeremiah Smith wins the 2026 Biletnikoff Award 247Sports Ohio State star receiver Jere…"
     },
     {
-     "title": "ESPN reveals 2026-27 bowl game announcers - Awful Announcing",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbEtTUm9RQmNkQWMwbnFUUnNVUndEQzlyX0dEdm9pd1pkWThUdjNCemRxNnF5LTRLaFdpd1JIUkpCZVRuejdKNGFuZTViWUY1eG5yN2ItNWZIbUdCenU4UGRmLWU3ZWNydTFKUzFDeHdtbWJYbm5XQk52eDB3U0FDTFo0VWxWTjltLWx3WnFR?oc=5",
-     "date": "Thu, 10 Dec 2026 13:07:01 GMT",
-     "summary": "ESPN reveals 2026-27 bowl game announcers Awful Announcing 2026 CFP, bowl game picks: We predicted the score of every game ESPN College football bowl games: Confidence pool picks, 2026-27 CFP predictions, rankings, projections CBS Sports Ranking every college football bowl game from worst to best Yahoo Sports ESPN reveals commentators for 2026-27 college football bowl games FBSchedules.com"
+     "title": "Utah’s Devon Dampier wins Davey O’Brien Award as nation’s best quarterback - KSL Sports",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9xVE1zallHOF9VNEFBLXhpeUtaTFRoeEpxcnhzWU0wMXRlcTVjcmNEbFJaQVVFQS1LWTFWci1la1lOV3BBaHlVeW1Ed2VYVTRaWTlyOVo1ZlVVNk90aTE3TmR3anZraTJlaXozbmplVFJEQUp0?oc=5",
+     "date": "Sat, 12 Dec 2026 00:05:32 GMT",
+     "summary": "Utah’s Devon Dampier wins Davey O’Brien Award as nation’s best quarterback KSL Sports 2026 College football awards winners: Jeremiah Smith takes Maxwell, Biletnikoff; Jake Dickert named top coach CBS Sports 2026 College Football Awards: Jeremiah Smith, Devon Dampier among honorees for best players in the country Yahoo Sports 2026 College Football Awards: PFF’s picks for the Heisman Trophy and ever…"
     },
     {
-     "title": "Giannis, Heat Stun Cavs by 50 Points, Box Score Stats & Highlights for Mitchell, Harden, Top Players - Bleacher Report",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQa0V0eWxCeHRibGc3bVo3ZDRxeVlkSS1fampfQmtmX0dmUlhObHBDa3FPZ1llemZJOFk5d0tIUzRFOVR2djNYN1p6eV9ZTmRUU2NacHM2Z19JR0dDYy1NMktVaGp2T2VMTDlCQ1huY1NScnFCY3FVMWI1MVpMZFQ0RVlLT3AwNG52M25fZVFiMkdmcHJVdVNxbnFwUmF0V2pycWJqN1VDLW5oSEkwSDZwWVRndHZUR0FtWEtyNWw2amVvcExPdTI3bFNEQUY?oc=5",
-     "date": "Fri, 11 Dec 2026 03:20:40 GMT",
-     "summary": "Giannis, Heat Stun Cavs by 50 Points, Box Score Stats & Highlights for Mitchell, Harden, Top Players Bleacher Report Heat 139-89 Cavaliers (Dec 10, 2026) Game Recap ESPN ‘We’ve Got To Stop Talking’ – James Harden Gets Brutally Honest on Cavaliers’ Meetings After Embarrassing 50-Point Loss vs. Heat Yahoo Sports Free-falling Cavs hit rock bottom, suffer worst loss of season, 139-89, in Evan Mobley’s…"
+     "title": "The Protect College Sports Act Crapped Out In The Home Stretch - Defector",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUXgzcy10SDJxeTVxOG1HRExXelRHLVZGd0Fza2RQdU50Z1FJX3E3Y3d1dHN1YVZlcWdQdjgyNy1kTndtZkxsOENua0xmMXM5dVZNRnFEWndTUkdnb0VJeVB0Xy0zZ3M1QXd1bWUtTW42TEdBejJuVGZNSTNoaktzVThpc3c5czRlanow?oc=5",
+     "date": "Fri, 11 Dec 2026 17:46:00 GMT",
+     "summary": "The Protect College Sports Act Crapped Out In The Home Stretch Defector U.S. House votes against moving forward with Protect College Sports Act ESPN After 'Protect College Sports Act' bill suffers major blow, lawmakers strategizing on new approach Yahoo Sports House kills college sports NIL bill, dealing blow to NCAA and Trump The Hill What’s next if Congress drops the college sports bill? A roste…"
     },
     {
-     "title": "Pool Report from Tonight’s Utah at Los Angeles Lakers Game - Official NBA",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNN1B2bTk5cTMyc0hMNVc1UkNqOEVKOGRrdzRtQ1FZR0RJTkJ1RXR5Q09WNlFSSTM2TG10MlZleEg2bWM1QUVsN09vYlVIbk5NQVdKeGZtYU1QS3dYVENMcnFiOHRqaHV5ZVdpN0dtVWRXMzlqVDdGUWdvX25PZ0FWNzRUdl9BZEctWHhKWDBB?oc=5",
-     "date": "Fri, 11 Dec 2026 07:10:45 GMT",
-     "summary": "Pool Report from Tonight’s Utah at Los Angeles Lakers Game Official NBA Lakers' late-game woes resurface in last-minute collapse against lowly Jazz ESPN ‘Shameful,’ ‘(JJ) Redick and (Matisse) Thybulle Threw This Game Away’ – Lakers Fans Fume As Late 6-Point Lead Vanishes in ‘Pathetic’ Loss to Jazz Yahoo Sports ‘It’s devastating’: Matisse Thybulle’s second straight inbounds turnover costs Lakers Lo…"
+     "title": "Ilia Malinin wins Grand Prix Final with highest-scoring jump combination in history - NBC Sports",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQm9rcGs5N2x3UWI3VUxyNmhEOENYQ09qS24tTlZjdWFZcEJWUnlaVldha0txVUh1azVhZmszSEM2WW44ZWFzS0JaWmdod3VNT3I2c3VMbF9odGdyRWN1VjJQcXZ0Y0tsNmppX2NWTXpLcDRMaGkyUGdnSnM4ald5V3RJSi1YNDBtWjNJS01mUGZxSnM?oc=5",
+     "date": "Fri, 11 Dec 2026 14:06:21 GMT",
+     "summary": "Ilia Malinin wins Grand Prix Final with highest-scoring jump combination in history NBC Sports Ilia Malinin, with unprecedented combo, wins fourth straight Grand Prix Final The New York Times ‘Quad God’ Ilia Malinin lands highest-scoring element in ⁠figure skating history The Guardian 2026 Grand Prix Final figure skating: How to watch, schedule, preview NBC Sports Malinin on Course for Fourth Cons…"
     },
     {
-     "title": "House blocks Trump-backed legislation aiming to overhaul college sports - PBS",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVVwUmw3TThKaFh5SUU3bVdtZkdhb3QwR1ZVMTN6MnhZb1RWZ1lDSmhBTDFKQTNVcTd2OW5hRWJVcHVFZ1NaN0pqd1pPODZfTnBfenpaX25Wallzb3BrNExnXzJZc0tYNThzZGlpX1FtTlJablo4aXpoM1NMeC1KTVFhVlVGWmJpTXU5MWZLb2ppNEdjRmtLRlBRYU0tdnZGbnBWNHFaOXNPMmhXRnc?oc=5",
-     "date": "Thu, 10 Dec 2026 21:48:59 GMT",
-     "summary": "House blocks Trump-backed legislation aiming to overhaul college sports PBS U.S. House votes against moving forward with Protect College Sports Act ESPN Protect College Sports Act is 'almost dead' Yahoo Sports House kills college sports NIL bill, dealing blow to NCAA and Trump The Hill College Sports Bill Falters in the House, Likely Sealing Its Fate The New York Times"
-    },
-    {
-     "title": "NBA star Dwyane Wade’s son charged with attempted murder and animal cruelty in California - ABC News - Breaking News, Latest News and Videos",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZXNSN0hPWmVYbVB6bFF5Ul80TzlCd2w3MlRlODNGRlYxQTNxWlhtVzFPMEtuV0hiaHEteHVxSC0xRGpWWk8xX0x1bUZhTHYtMy14ejBYQzJRSVNWcWdTckJEY3RDb0cyLWJrODE0VUUtVUxScS1HbmRkSXVIX0ZJS0ljcTdmU1JyeGFCamR4RkxPWFI5S2htalFIbHZkd9IBowFBVV95cUxNVGJwZmFCcHY0dVdlY09qUDZ6aTZVbHotRzM5QTB1Znh0Nmt1VDV4SmE5ZlBCN3BxXzdIcW9SNXMxRml0VG0ta2xpLXBuR2ZxaHBJWlh4cHhUaWhIdUJmTkdNNHNVRGRPUXBXN2NSUjVNOFpoYllpX21FNFN6Y205X0JoQTFUeUd6dTRvVEQ0QXBaU3VrX0ZjZVRKd1p0OGhoX3hn?oc=5",
-     "date": "Fri, 11 Dec 2026 08:36:09 GMT",
-     "summary": "NBA star Dwyane Wade’s son charged with attempted murder and animal cruelty in California ABC News - Breaking News, Latest News and Videos See more headlines & perspectives on Google News"
-    },
-    {
-     "title": "MLB and union both support playoff re-seeding, but salary cap questions linger - The New York Times",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQalhRWkxfUkcxUm5OaGozdHZZa1hBTHYxdC1BOGtJYWZTNzZnS2JoVk1XNUd4V2hwMVY3N3liN29Ca3UxM1d0QmhQRGhWZGhKVC1SR3BaRjZlejlQNzVIX1JVamY4bERvNUlNUi10b1pyZTdTbHBWTC04ajZvVmxtS0U4ZjBNUU9PN3J4aDlMVUZjenJlU1E?oc=5",
-     "date": "Fri, 11 Dec 2026 01:42:03 GMT",
-     "summary": "MLB and union both support playoff re-seeding, but salary cap questions linger The New York Times MLB, MLBPA hold first post-lockout bargaining session MLB.com MLB News: CBA negotiations, free agency, Rob Manfred, Athletics suit, Hall of Fame Bleed Cubbie Blue What MLB's TV rights deadline could mean for 2027 season ESPN Mets Morning News: MLB and MLBPA meet, make no progress Amazin' Avenue"
-    },
-    {
-     "title": "Capitals utterly smother and smash the Kraken in another road-trip win: numbers for the morning after - RMNB",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOHBVREw4T1J6M1Q5VlR3V1RNdEZFT18ya0tRbG45bUNOS2FJRVBZS3dRRnB5X0FMOFJ0OENESFE5YU9QTDhydTREUzFxXzNqZkUtTUY2d2lFLURpeEZkVG1wc1k1M2UyUTQxZ2lrZlNzOWhTdUU5dFJjZ2dyaFVwcEFSbFFDUGxzU1hPWTNEVlp6TDdtbi1xX1IybVUwMkRzMHhhMW9PQ2NtcVlUbTR0TE04ZlRFTTZrd3FKMkluZmo?oc=5",
-     "date": "Fri, 11 Dec 2026 10:11:26 GMT",
-     "summary": "Capitals utterly smother and smash the Kraken in another road-trip win: numbers for the morning after RMNB Jenner, Hutson each scores twice, Capitals cruise past Kraken NHL.com Capitals 6-3 Kraken (Dec 10, 2026) Game Recap ESPN Kraken Fall To Capitals As Ovechkin Reunites With Former Stanley Cup Teammates In Seattle Yahoo Sports Kraken fall to Capitals 6-3 as Washington extends win streak KOMO"
-    },
-    {
-     "title": "Sabres acquire defenseman Schneider from Rangers - NHL.com",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRmtkZ2dMWHktVFJsU0VMdDZ3Z21oX1lWQXluZVlnZG1UbHhtZ0xFbmk2M2NPeWRWV2MzTUVWdWR6aDV0eUNDeU5IalRERnppcnVvQUhhanRYR3JHaW9pb3pVaGZsR2RqcF9UbXpNc3ZGbnRpZXd4cGVMa2JDR19QY2dXZVFmY3Y4?oc=5",
-     "date": "Fri, 11 Dec 2026 04:23:34 GMT",
-     "summary": "Sabres acquire defenseman Schneider from Rangers NHL.com NHL trade grades: Sabres on wrong end of lopsided McLeod-Schneider deal with Rangers The New York Times Sabres And Rangers Shake Up Rosters With McLeod-Schneider Trade: The Hockey News Morning Skate Yahoo Sports McLeod traded to Rangers by Sabres for Schneider NHL.com Sabres trade Ryan McLeod to Rangers, get back Braden Schneider ESPN"
-    },
-    {
-     "title": "Fury vs. Joshua weigh-in: 'Gypsy King' refuses handshake, heavier on the scales - ESPN",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNDRUT2MxOEF2NF9mbTlYemx4TWhIdEJia1diTlVuRGtxSzhxUEFQMmlBOWc1YVA0Z294aWYtSGkzN0xYUWV5b3NMYmMwVEVqMklZSEx3UVlNZzdSakVkNW95Nm1UY2RTdXJiak1HQzV5OEZsSW44M1JmMDdlaHo3QzM4enRvYmhSQlE?oc=5",
-     "date": "Thu, 10 Dec 2026 18:17:00 GMT",
-     "summary": "Fury vs. Joshua weigh-in: 'Gypsy King' refuses handshake, heavier on the scales ESPN Fury Vs. Joshua Odds, Full Fight Preview & Prediction Yahoo Sports Fury or Joshua? Seven boxing experts predict winner of long-awaited bout The Guardian Fury vs. Joshua: Big in Britain but U.S. interest muted NBC News BetMGM bonus code CBSSPORTS: Get up to $1,500 bonus bets for Fury vs. Joshua, Spurs vs. Celtics N…"
-    },
-    {
-     "title": "Top 10 revealed in 2026 Heisman Trophy voting: Did Keelon Russell make it? - 247Sports",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOM2VGNnV0c2dqNC15RTI2ekRldm4wZmdwTHhLNmYydWFUb2hOM2NqeGdwaVNRZHo4OGRFd0o4bWltOS1odHNhTDhHN01NdkpoZktjcFFQaHo3VDA4R21SU292RE1sWDBiSWd2bzZGLTNKcEE5VDhQc1NOZVNwcnlTNi1XU2ZLREZDRUF4TGpqNHFnNnNudC1WeUhHQTFSZ0M4R3UxbmUtYU55RXdZWk9nX0VHRkx3dEJSQWgteXBpLV9JTGkzWWVYQg?oc=5",
-     "date": "Fri, 11 Dec 2026 06:52:54 GMT",
-     "summary": "Top 10 revealed in 2026 Heisman Trophy voting: Did Keelon Russell make it? 247Sports Former Arizona high school star Devon Dampier is a Heisman finalist Axios Heisman Trophy finalists: Breaking down the 4 contenders for college football's biggest individual award Yahoo Sports Geno Smith reflects on his cousin, Jeremiah Smith ahead of Heisman ceremony ESPN 2026 Heisman Trophy Top 10 Announced Heism…"
-    },
-    {
-     "title": "Live scores, updates news: Penguins vs. Panthers, 7:08 p.m. - DK Pittsburgh Sports",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTHFIZVdwWlJKZUpYcXJPZnV2NzBNTVRhSUoyWjJOQzM1WWpGbm8xRjlpOVJkNXBqUkVqM09XX0o4N05pdExPb25tWnplRWNSZ2FvVkZ1Z2QwQmMwbFF2cUMxRm83U3JoVXo1T3FGVUZ0TjNBcWRqS21uU2ZaYTFyVHg4elh2OGdYbHJFMFpTOV9KWW92Ynh3dFBrU0paSkRuRkE?oc=5",
-     "date": "Thu, 10 Dec 2026 13:26:18 GMT",
-     "summary": "Live scores, updates news: Penguins vs. Panthers, 7:08 p.m. DK Pittsburgh Sports Evgeni Malkin comments on his future after the Panthers shut out the Penguins Pittsburgh Post-Gazette Penguins’ Evgeni Malkin, Erik Karlsson address trade speculation following loss - The Athletic The New York Times Drive to the Net: This all really needs to end DK Pittsburgh Sports NHL Tonight: What to watch in Pengu…"
-    },
-    {
-     "title": "Ilia Malinin tops Grand Prix Final short program, brings back quad Axel for slim lead - NBC Sports",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQb0VCQ3NobTBPVGU5U2pDMXlXQlBGNF9iWEpJZU8zYmh3ZHo2a1BMYTc2MS1WMUlzQ0R4V2g2MjhuaHFSY0c4WDAtbXVXbUtQc05wSVZTeFY3blF2WUVhWXY1a19WV2RJbmQxd3ctZHpnVVN4ZFJuZEdEak9mcXBVR0Y0Yk9FeTR0dGFzT1BaaXhvS3M?oc=5",
-     "date": "Thu, 10 Dec 2026 14:53:05 GMT",
-     "summary": "Ilia Malinin tops Grand Prix Final short program, brings back quad Axel for slim lead NBC Sports Ilia Malinin wins Grand Prix Final with highest-scoring jump combination in history NBC Sports Ilia Malinin lands quadruple axel, leads Grand Prix Final after short program ESPN American skater Ilia Malinin wins 4th straight Grand Prix Final title to equal Yuzuru Hanyu WRAL (SP)CHINA-CHONGQING-FIGURE S…"
-    },
-    {
-     "title": "Fantasy Football Rankings: Hayden Winks' QB/TE/DEF/K Blueprint for Week 14 - Yahoo Sports",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ1ZRR2djSFRDOXpfZFotNmRQeW5fUDQydVdnZDcwY3BpU0ZFT1dXUUF3T0lHcDVfTC1BU0EzMlkxUVJyTU1pT0c1ZDNSdE1ZZVE2MXZ4REhjbUptd0lCckhPYmMxRC1Gbnd6VFpCRzdmUjNJOW9KZjZWY0xyeGNOdDJlMkl4N3JWQUx5QmRJX213V0pxSWZiaVVjM3p6b1hpQXdxNWpGMDhlTVhoeXkxOEc5a3VveDFNMkFLbzBXei1DcG8?oc=5",
-     "date": "Thu, 10 Dec 2026 16:56:02 GMT",
-     "summary": "Fantasy Football Rankings: Hayden Winks' QB/TE/DEF/K Blueprint for Week 14 Yahoo Sports NFL Fantasy 2026 Start 'Em, Sit 'Em: Running backs for Week 14 NFL.com Fantasy football rankings, projections, lineup advice, sleeper picks for Week 14 from proven model CBS Sports Fantasy playbook: Week 14's lineup locks and projected scores for each game ESPN Fantasy Football Rankings: Hayden Winks' RB Bluepr…"
-    },
-    {
-     "title": "Stephon Castle, San Antonio Spurs have ‘pretty high’ motivation entering NBA Cup final - Andscape",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNWpVMFp6SUhqRjlDUjZEaWxpRFVjUmRabkZTaVBiUXZCY21sb1pvd0E4NUlzTUU2S2VsM2NrSjdwOFdRNVJMR2ZjaVdRa2VHY0lLbWRXSkoyNEdzY0FUZnUzVUlPYXowNjhiaUl6ZVYwYS15b3hIX3pnb2JXRTVSSmJZS0JRYmFWLVdmNktn?oc=5",
-     "date": "Thu, 10 Dec 2026 14:40:16 GMT",
-     "summary": "Stephon Castle, San Antonio Spurs have ‘pretty high’ motivation entering NBA Cup final Andscape Why a return to the NBA Cup Finals is step one for the Spurs ESPN Predicting the NBA Cup final: Expert picks for Spurs vs. Celtics CBS Sports Emirates NBA Cup finalists Celtics, Spurs look to add another trophy NBA.com Game Preview: San Antonio Spurs vs. Boston Celtics Pounding The Rock"
-    },
-    {
-     "title": "Caleb Williams, Maxx Crosby among 32 selections for Walter Payton Man of the Year - NBC Sports",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQm9TTGk1clFzNnJneFIzN0tzU21VdURNR3l6MjFndndBaUN6Zzhqa1pTR0cxbXlrQmpnZ2ZJSnkyVGF6cnBseXJHNWxCZEFteFdZMkZmNjlLejctaHZTV2xoMzdFS2xRR3Jza3VqX0lVVFY1RVJsTGxBY3VwNERMWmRPX1ZUQldjY0dMRDlWbTl3Y1o1VG0zTlVWbElqZlNKWkdETHA2NFI2eFlRZGNLUnVfSElIb3hlUDcxVUZJTjNZSFBVVnIxMHJGbmY2SF9UVGRLTEN0c2tQQQ?oc=5",
-     "date": "Thu, 10 Dec 2026 17:27:28 GMT",
-     "summary": "Caleb Williams, Maxx Crosby among 32 selections for Walter Payton Man of the Year NBC Sports Tyler Smith named Cowboys' 2026 Walter Payton Man of the Year club winner Dallas Cowboys | Official Site of the Dallas Cowboys Caleb Williams named Bears' 2026 Walter Payton Man of the Year club winner Chicago Bears Trey Smith Named Kansas City Chiefs Club Winner For Walter Payton NFL Man of the Year Award…"
+     "title": "College football has lost its soul. Army-Navy reminds us where to find it - USA Today",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNHFSS0x4ekVaUlFsZlRoTEh2R2VCS0FPUlM3Z1R6eFNaQVl3LTZFQjJZWUdSRG1yZDNrMERuRHJEOFNFTjNPTFlhVElHbXpjSG9TZWlGWENFXzd2UW44SHZhS2hTQThiWjg4a1dSVWlRVVJUbkY1eGpOZ0JBZWJRMmhwc3dYWmdoRVVIUEFSRk5KTUswOVJBX29IWkdlbVp6U3JLMkx2eERhMUloWnYyN0V1ak55OWZYbG1sN190YWEzdE9BMndyc3ZYY0VFMjQ?oc=5",
+     "date": "Fri, 11 Dec 2026 10:07:00 GMT",
+     "summary": "College football has lost its soul. Army-Navy reminds us where to find it USA Today Those who played in Army-Navy after 9/11, then went to war ESPN How to Follow the 127th Army-Navy Game presented by USAA Army Navy Game Inside the Making of Army's 2026 ‘Ivy Soldier’ Rivalry Uniform About Nike Army vs. Navy Game 2026 prediction, pick, odds, spread: Black Knights, Midshipmen meet for 127th time CBS …"
     }
    ],
-   "fetched_at": "2026-12-11T15:17:42.443Z",
+   "fetched_at": "2026-12-12T09:42:26.230Z",
    "source": "https://news.google.com/rss/headlines/section/topic/SPORTS?hl=en-US&gl=US&ceid=US:en"
   },
   "native-ict": {
    "items": [
+    {
+     "title": "‘This is where we pass the baton’",
+     "link": "https://ictnews.org/opinion/this-is-where-we-pass-the-baton/",
+     "date": "Sat, 12 Dec 2026 02:00:00 +0000",
+     "summary": "Senate Minority Leader Chuck Schumer of N.Y., speaks during a news conference after a policy luncheon at the Capitol, Tuesday, Sept. 16, 2025, in Washington. (AP Photo/Mariam Zuhaib) \" data-large-file=\"https://ictnews.org/wp-content/uploads/2025/09/AP25259742659030-1024x683.jpg\" /> Thinking about generational change in the Senate and life The post ‘This is where we pass the baton’ appeared first o…"
+    },
+    {
+     "title": "U.S. Rep. Sharice Davids makes history again",
+     "link": "https://ictnews.org/news/u-s-rep-sharice-davids-makes-history-again/",
+     "date": "Fri, 11 Dec 2026 21:16:37 +0000",
+     "summary": "Sharice Davids will chair of the U.S. House Committee on Small Businesses, making her the first Native American woman to chair a full congressional committee (Photo via Sharice Davids Facebook page) \" data-large-file=\"https://ictnews.org/wp-content/uploads/2026/12/Sharice-Davids-small-business-committee-820x1024.jpeg\" /> Kansas Democrat will become the first Native American woman to chair a full c…"
+    },
+    {
+     "title": "Tohono O’odham Nation gets a win in case against border wall",
+     "link": "https://ictnews.org/news/southwest-bureau/tohono-oodham-nation-gets-a-win-in-case-against-border-wall/",
+     "date": "Fri, 11 Dec 2026 18:28:35 +0000",
+     "summary": "The San Miguel Gate border crossing allows for Tohono O’odham members to move between the U.S. and Mexico without having to go to a regular port of entry. Sept. 3, 2026. (Daniel Herrera Carbajal/ICT) \" data-large-file=\"https://ictnews.org/wp-content/uploads/2026/09/San-Miguel-Gate-Border-Crossing-Tohono-Oodham-1024x574.png\" /> Federal appeals court rules that Customs and Border Protection does not…"
+    },
+    {
+     "title": "ICT NEWSCAST: Boarding school bill faces deadline, educators honored and more",
+     "link": "https://ictnews.org/newscasts/ict-newscast-boarding-school-bill-faces-deadline-educators-honored-and-more/",
+     "date": "Fri, 11 Dec 2026 18:26:00 +0000",
+     "summary": "The week's edition of the ICT Newscast covers the news for the week ending December 11, 2026 The post ICT NEWSCAST: Boarding school bill faces deadline, educators honored and more appeared first on ICT ."
+    },
     {
      "title": "Alaska Natives powered Peltola’s Senate win. Now they want to be heard.",
      "link": "https://ictnews.org/news/alaska-natives-powered-peltolas-senate-win-now-they-want-to-be-heard/",
@@ -770,33 +791,9 @@
      "link": "https://ictnews.org/news/canada/indigenous-youth-lead-day-of-action-protests-held-across-canada/",
      "date": "Wed, 09 Dec 2026 21:15:25 +0000",
      "summary": "Kakeká Thundersky (Miles Morrisseau, ICT) \" data-large-file=\"https://ictnews.org/wp-content/uploads/2026/12/Kakeka-Thundersky-1024x763.jpg\" /> Thousands rally against Mark Carney’s Building Canada Strong Act, which is seen as a reaction to the Trump Administration’s tariff and trade war against Canada The post Indigenous youth lead Day of Action protests held across Canada appeared first on ICT ."
-    },
-    {
-     "title": "New jobs, new schools, same longing for home: Typhoon Halong survivors one year later",
-     "link": "https://ictnews.org/news/typhoon-halong-survivors-one-year-later/",
-     "date": "Wed, 09 Dec 2026 10:00:00 +0000",
-     "summary": "Emma, Brandon, and their two children visit the Alaska state fair in September of 2026. (Photo courtesy of Emma Albert) \" data-large-file=\"https://ictnews.org/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-5.30.36-PM-1024x764.png\" /> Displaced families have built new routines in Anchorage, but with Federal Emergency Management Agency housing aid ending in April 2027 and their villages voting …"
-    },
-    {
-     "title": "Alaska Natives’ cancer rates have risen over the past half century, report says",
-     "link": "https://ictnews.org/health/alaska-natives-cancer-rates-have-risen-over-the-past-half-century-report-says/",
-     "date": "Wed, 09 Dec 2026 01:00:00 +0000",
-     "summary": "Native patients’ cancer death rates, led by lung and colorectal cancers, continue to surpass those for non-Native cancer patients The post Alaska Natives’ cancer rates have risen over the past half century, report says appeared first on ICT ."
-    },
-    {
-     "title": "New uranium recycling facility is coming to Utah, the first of its kind built in decades",
-     "link": "https://ictnews.org/news/new-uranium-recycling-facility-is-coming-to-utah-the-first-of-its-kind-built-in-decades/",
-     "date": "Tue, 08 Dec 2026 22:00:00 +0000",
-     "summary": "Stephen Etsitty, executive director of the Navajo Nation Environmental Protection Agency speaks during the announcement of a new uranium recycling facility to be built on the former Lisbon Valley Uranium Mill site in San Juan County on Dec. 3, 2026. (Alixel Cabrera/Utah News Dispatch) \" data-large-file=\"https://ictnews.org/wp-content/uploads/2026/12/Stephen-Estitty-1024x768.jpeg\" /> 'We want to be…"
-    },
-    {
-     "title": "Oglala Sioux high court dismisses election challenges",
-     "link": "https://ictnews.org/news/oglala-sioux-high-court-dismisses-election-challenges/",
-     "date": "Tue, 08 Dec 2026 19:54:57 +0000",
-     "summary": "Numerous challenges to tribe’s election results tossed out, clearing way for Cleone “Henny” Whalen to be sworn in as president The post Oglala Sioux high court dismisses election challenges appeared first on ICT ."
     }
    ],
-   "fetched_at": "2026-12-11T15:17:42.443Z",
+   "fetched_at": "2026-12-12T09:42:26.230Z",
    "source": "https://ictnews.org/feed"
   },
   "native-nations": {
@@ -844,22 +841,46 @@
      "summary": "Sharing meals, stories and moments of gratitude across the Navajo Nation Navajo-Hopi Observer"
     },
     {
-     "title": "Navajo Nation presidential election recount indicates larger win margin for Crystalyne Curley - Santa Fe New Mexican",
-     "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxOSHdQa002NzZ4UkYzNjZrcWZnYzRmQXItVnJxdmdPTlZQbXAwNWNmV2kxV2w4VlFaQ3NJbnVLSEFOUFpXUFgtUzNiVWZmUTNCVkUxNnBxVXJURXczbnlaTldsek9XTnBqeDFfTGR4LTJBY0tBVGF2NldENGQ3OXVxMjFqOEZCTHpwTlI0TGdoc2pMcDVzNnE2YzBZYkxCOHdERXNkdlFxTVBzZ3lJM09yYWU4TVBVR2Zua29FT0dNOXBPWHJtUkZGYldQSFZMZnd1YU9UY3ZqaVBUdjRoS3lWWF84SndibFZzU2RvOEw3RDFoS3pGcUF5SXVWZFhobmhhMFNKUkMzOXF0bEJfSTlYM1dhWlZzdlBWSnljRWtn?oc=5",
-     "date": "Sat, 05 Dec 2026 04:45:00 GMT",
-     "summary": "Navajo Nation presidential election recount indicates larger win margin for Crystalyne Curley Santa Fe New Mexican"
-    },
-    {
      "title": "Arizona winemaker travels to the Navajo Nation to pick the state’s oldest grapes - Phoenix New Times",
      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZWxBcHhxWHE2YVNLMzlybE5XVllqczl0WEw2Zm9ndDR4ci1rVXhJNXJkQ2lhcnFUTW5ZV0p1bDBoUzhoMk1sTWY2QzV4MksyTEtqd0NPM1N6MXo1ajctZVZoOXFUNE5zUmhFYW5PeURadTd3TTVxOXlhYkJ3cXZ1ZTRLS0I4X2hudDlIWXdfMjE3RUVsanNUR1lOSjJwWlNBbDFKY01DYUlDOEx0RThYRjFDQUpTWk9CX0V5Q0JTaldJZHFlaFhHelZZdWo?oc=5",
      "date": "Thu, 10 Dec 2026 17:57:22 GMT",
      "summary": "Arizona winemaker travels to the Navajo Nation to pick the state’s oldest grapes Phoenix New Times"
     },
     {
+     "title": "Navajo Nation presidential election recount indicates larger win margin for Crystalyne Curley - Santa Fe New Mexican",
+     "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxOSHdQa002NzZ4UkYzNjZrcWZnYzRmQXItVnJxdmdPTlZQbXAwNWNmV2kxV2w4VlFaQ3NJbnVLSEFOUFpXUFgtUzNiVWZmUTNCVkUxNnBxVXJURXczbnlaTldsek9XTnBqeDFfTGR4LTJBY0tBVGF2NldENGQ3OXVxMjFqOEZCTHpwTlI0TGdoc2pMcDVzNnE2YzBZYkxCOHdERXNkdlFxTVBzZ3lJM09yYWU4TVBVR2Zua29FT0dNOXBPWHJtUkZGYldQSFZMZnd1YU9UY3ZqaVBUdjRoS3lWWF84SndibFZzU2RvOEw3RDFoS3pGcUF5SXVWZFhobmhhMFNKUkMzOXF0bEJfSTlYM1dhWlZzdlBWSnljRWtn?oc=5",
+     "date": "Sat, 05 Dec 2026 04:45:00 GMT",
+     "summary": "Navajo Nation presidential election recount indicates larger win margin for Crystalyne Curley Santa Fe New Mexican"
+    },
+    {
      "title": "How Community Relationships Support Infection Prevention on the Navajo Nation - Infection Control Today",
      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQmkyUHQ5VUhXWjNTdHJVTEJ6bXZ4dFNuYzgzT1NhTEdTZWhCV2FtTUIwZHNtcDliWEk5SDBXdUtCRTgzREw5ckJpdXVyT082dnlWQWZrT2xvUGxGbGZqQ3Q1Q0NQd1FpWFRaNzctb2pJUXNERmdFTmVpSzBiUGNNNGkzcHF6UnpHODIzVGZsRE0wX0lmeng2OXAtNy1MWG5OdzFUSG1WLUlPMEl1YXIwQTlZRQ?oc=5",
-     "date": "Thu, 03 Dec 2026 14:39:06 GMT",
+     "date": "Thu, 03 Dec 2026 08:00:00 GMT",
      "summary": "How Community Relationships Support Infection Prevention on the Navajo Nation Infection Control Today"
+    },
+    {
+     "title": "25th Navajo Nation Council congratulates Navajo Technical University’s fall 2026 graduates CROWNPOINT, N.M. — The 25th Navajo Nation Council congratulates Navajo Technical University’s (NTU) fall 2026 graduating class on their academic achievements and commitment to higher education. Graduates, family members, faculty, staff and distinguished guests gathered at the NTU Wellness Center for the fall commencement ceremony, recognizing students who earned degrees and certificates across various academic disciplines. Former Navajo Nation President Jonathan Nez delivered the commencement address, emphasizing leadership, perseverance and responsibility to family and community. He encouraged graduates to apply their education in service to others, reminding them that leadership begins at home and is demonstrated through integrity, compassion and service. The 25th Navajo Nation Council also recognizes Roy Rafael, who earned a Master of Science degree in electrical engineering. His achie - Facebook",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZ2NzNlg3SFVUbXIwV2lZLU50ZDBuWU92Tnp1Nm04dUd1Vl9MN2EyWHZOSVBIdi16ekhNU3B5MThfNWl2LU0zT0JLcy1ZcFdXdWdnend0Ylpsby1Oa3ZUTmFyRDJaR1RZNGx0a1c4czB5Smt5T05Wa25GX1IyRGwxZjF2S0tHV2tiaUQ3LWlEWEE4R0xKZWNQR2xIXzRpWTRfLVBwVFZBdGt4LTB5NGtKVTBqWkJWYS03M3VPT2J5QmtycEhfNFY2ejg2eE50d0xYNUtvaFNrY2Y0S0w0VGZ1UmNn?oc=5",
+     "date": "Sat, 12 Dec 2026 01:23:14 GMT",
+     "summary": "25th Navajo Nation Council congratulates Navajo Technical University’s fall 2026 graduates CROWNPOINT, N.M. — The 25th Navajo Nation Council congratulates Navajo Technical University’s (NTU) fall 2026 graduating class on their academic achievements and commitment to higher education. Graduates, family members, faculty, staff and distinguished guests gathered at the NTU Wellness Center for the fall…"
+    },
+    {
+     "title": "25th Navajo Nation Council mourns passing of Navajo Code Talker Thomas H. Begay WINDOW ROCK, Ariz. - The 25th Navajo Nation Council mourns the passing of Navajo Code Talker and U.S. military veteran Thomas H. Begay, who passed peacefully in his sleep at 8:39 a.m. on Dec. 6, 2026, at the age of 101. “Thomas H. Begay represented the courage, sacrifice and commitment of the Navajo Code Talkers, whose language and service helped lead the United States to victory in the Pacific Theater during World War II. His legacy extends beyond the battlefield through his dedication to serving the Navajo people and preserving the history of the Code Talkers for future generations,” said Speaker Crystalyne Curley. Begay was Tsé Náájiin clan and born for the Dibé Łizhiní (Black Sheep) clan. He was born in Two Wells, New Mexico. At approximately 16 years old, he enlisted in the U.S. Marine Corps in 1943 and was assigned to the 5th Marine Division's Signal Company. During World War II, he used Diné Biz - Facebook",
+     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOS1k5dEplcGdlelRzOGREU3h2Mk1rT1FtVnpPclh3SWEwYXhnSk5abXRkTGxoZWRqMXFpOWxJVnQ5NWVpb1NIQzRIOUZHWEMyckJlaUVkZ2piWlI5dnZZbEViU1B5MFU3V1hZTGUxcTJPck5xMmFzTUw5N0h2Mkg1NHd3SEllaDd3MUtsYzNTa1NnSDhrUXRiY3lzQkxIREFXalFLMG93aXdHa0FZdzkzNFIteXhteWtURUpaWVZKdkZNT3IzMjRKbXNNVXZNeXZNUkZ3YmF4dWtyZ2Z6SXhVY1BVZG4?oc=5",
+     "date": "Mon, 07 Dec 2026 04:42:22 GMT",
+     "summary": "25th Navajo Nation Council mourns passing of Navajo Code Talker Thomas H. Begay WINDOW ROCK, Ariz. - The 25th Navajo Nation Council mourns the passing of Navajo Code Talker and U.S. military veteran Thomas H. Begay, who passed peacefully in his sleep at 8:39 a.m. on Dec. 6, 2026, at the age of 101. “Thomas H. Begay represented the courage, sacrifice and commitment of the Navajo Code Talkers, whose…"
+    },
+    {
+     "title": "25th Navajo Nation Council. . Fall 2026 Diné College Commencement - Facebook",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORFBRSXVGWmNKNU9rTE1WLUJrWGJRMGhmVUg1UVZPWXE3bnE4YUZKaTREVS05V2VQRGgyemdOaWpOa3NLVmlmRF8wcUF6SUpWOGxHTWRROXdBTk5iX1RpUW9CMnRuc2NxbnJlV1BZOUxpZTBwNnREMDNnQmFFaFFwVUpTM0RncmhvOUFYYUJaLWFVVW85NXlnR0MzOGdUQzNoRmlRMjFnZWxReTVvUUw0?oc=5",
+     "date": "Fri, 11 Dec 2026 17:30:52 GMT",
+     "summary": "25th Navajo Nation Council. . Fall 2026 Diné College Commencement Facebook"
+    },
+    {
+     "title": "Flooding cut off Navajo Nation communities. Here’s how residents are preparing - AZ Family",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbGtSWnJhV3B5ZzhHNEJRLXFoZTNXSjdtcGQ1M1FiRk9jM3EyU05jSl84bFJZdUpNRktCNW1kZEttMDJnWVBBNlpRODhFdklCSks0OURGd0FaRnRfUmhzemE3SXRIMjJfallVYTRCclQ0Ui1UOEM5dTc3NDZQQ0FGdldBLWNWamx1LXN2elRPYjMwZWJVSVNFck45RUpCSjhfLXR4emxYVkVBajlTYkgzR1lCONIBxwFBVV95cUxPbFJkMmF1T2UyU09vaDFCZ3NjMDBEWnlHWTZSOFhmM3JydXNaSEJlWUxlRXdJNi1oTldGN1l3LUllM21PSEEwOVk0VVpTQkhkdmlZWlNxOGNDNzVGMWFuTExELXVMTTRJcGpKM1Bxa1BkanZfMGcyb1VQSDNoSTZVWWlwTW8zQURtRjA0WkxqNmpXMWxtRmRXQWJJYUs2a2tLVU1GeUdLRDVZT3BVc2RON0ZSOE12OVFOS2lUZGxhNDl5M3djTDFB?oc=5",
+     "date": "Thu, 10 Dec 2026 23:35:00 GMT",
+     "summary": "Flooding cut off Navajo Nation communities. Here’s how residents are preparing AZ Family"
     },
     {
      "title": "Navajo Nation president rallies support for Colorado River water settlement, but Utah isn't signing on yet - FOX 13 News Utah",
@@ -868,21 +889,33 @@
      "summary": "Navajo Nation president rallies support for Colorado River water settlement, but Utah isn't signing on yet FOX 13 News Utah"
     },
     {
-     "title": "Navajo Nation recount shows Curley maintains lead for president - Tri City Record",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSFlqZGNxempOVFQ0eFJIajE4MThCX2l6di15aFFzOFo1RjhjMEE0WUQ3bExYc2VVSHRKcUNMcnE4NlZzcXN2dlZjZ0RaVkJ3VVpXMWcyaWNRdkFOdjhTOTQ4c3NfVUJaVnNGZnY2RURkUlkyLVZuNk52R3J0TmxfN1pneHc1U0FmRnJjdS1TVzNJNzcydFh3aEtmcHNrOUcwX29DdTVoMV9zc01UdkxrTkRJN2twMDA?oc=5",
-     "date": "Mon, 07 Dec 2026 19:18:40 GMT",
-     "summary": "Navajo Nation recount shows Curley maintains lead for president Tri City Record"
-    },
-    {
      "title": "What is CERT training, and why are Navajo Nation residents taking it? - AZ Family",
      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSHpqaXpLYVJhX1FlMUw3NG9rMGc1ZHNBZDJhSXRtV2ZBNFhXZG5MSG03OU04ektVQWZEVENGTlJoTGpMb3dNWDJtZzFDa3pHbTgwQlJIWTloTVVVYzRuNWNPNWtXMjRqVnVfSlJrRndXZFQ1T2RLWFY1LVBfQnZFZGJEUFRfSGpGdExNbVNJOGs5UmZ6TkRNWVg4R2J0bUs2R3I5cHFVUjZwdw?oc=5",
      "date": "Thu, 10 Dec 2026 23:31:00 GMT",
      "summary": "What is CERT training, and why are Navajo Nation residents taking it? AZ Family"
     },
     {
+     "title": "Navajo Nation Mourns Passing of Thomas H. Begay, 101, One of the Last Navajo Code Talkers - Native News Online",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYVB6cEJIU0NocWdYdXZNc3pJVzBNSzh0VlBmbE5hdzhLOThGUFNSME1handJMHFxRlRWUGlHT2RYRGduMjVydlZPNE41N0FnY3RENEdPVk1tQmJwbWF0aEZvYnZ1cThmYk5fRkxRd3Vva2Q3ZVJCc1R3ekhMZEZoa1NjZHNWZjREWFFBeXZ5WGdBQTg4MWFIMUp0eHhRd3MtUVZVTEJPYVlzQldRZEN6NE5rVEhlTkdlSXI1VjZwUEFENTQ?oc=5",
+     "date": "Mon, 07 Dec 2026 13:14:57 GMT",
+     "summary": "Navajo Nation Mourns Passing of Thomas H. Begay, 101, One of the Last Navajo Code Talkers Native News Online"
+    },
+    {
+     "title": "Vincent Randall, a teacher, Apache scholar and former Yavapai-Apache Nation Tribal Council chairman has died - Arizona Daily Sun",
+     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNeUJUZV9KdHFqTFp6c3RyTEw3ZnlpRDNQUm9oQkJqWGZVVS1lcFF6anNra3FJR25WUlYtLXRjSzhvRENydGFtTjNMM25nN2d3cFVqeXdXVW15NlNNZFdnX2FEbHUyZmswSWpsXzVDT3dQUl9nNGZaeXBvLTFoUXkzRXZwVkE3QXhtUXRGRExQTjNSZ2k3YXRSbWdqZmZiVmZwV25WVG94TDBMUnMwU0NPaDZ4UXRSYUJzOGo2dlFSRmo2RXhaUlc5M2p2RW43UjNqQi1TeUFtaTJrejVuTTN3?oc=5",
+     "date": "Mon, 30 Nov 2026 08:00:00 GMT",
+     "summary": "Vincent Randall, a teacher, Apache scholar and former Yavapai-Apache Nation Tribal Council chairman has died Arizona Daily Sun"
+    },
+    {
+     "title": "Navajo Nation recount shows Curley maintains lead for president - Tri City Record",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSFlqZGNxempOVFQ0eFJIajE4MThCX2l6di15aFFzOFo1RjhjMEE0WUQ3bExYc2VVSHRKcUNMcnE4NlZzcXN2dlZjZ0RaVkJ3VVpXMWcyaWNRdkFOdjhTOTQ4c3NfVUJaVnNGZnY2RURkUlkyLVZuNk52R3J0TmxfN1pneHc1U0FmRnJjdS1TVzNJNzcydFh3aEtmcHNrOUcwX29DdTVoMV9zc01UdkxrTkRJN2twMDA?oc=5",
+     "date": "Mon, 07 Dec 2026 19:18:40 GMT",
+     "summary": "Navajo Nation recount shows Curley maintains lead for president Tri City Record"
+    },
+    {
      "title": "A new weather station is a welcome installation for the flooded Navajo Nation - KUNC",
      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOTlsQXQ1MnZjQnkzNDRuN0VDZ3RZemx2WF9Zdk1tMk43ZVpOQklZWEtVODdvZ2dLUTFWUnRQOXU3NnlKa0hlWTlPVW0zM1I4RTdmQmRHSkpGX3E5NTRTU3Q0VTFGM0lwbkY3MjZfMU5uVnpUZVZVRGJWY0czNFU4ZWtVbVdEaHRrRFBkclVzRmJtd0stQU1DWXRDdUxCdTJVczRuVG9wdW1sT01WOVlOUjhubHNjczVhX2tZOTdpWk0?oc=5",
-     "date": "Sun, 29 Nov 2026 13:00:00 GMT",
+     "date": "Sun, 29 Nov 2026 08:00:00 GMT",
      "summary": "A new weather station is a welcome installation for the flooded Navajo Nation KUNC"
     },
     {
@@ -892,40 +925,16 @@
      "summary": "Trump administration denies Navajo Nation request for September flood support KJZZ"
     },
     {
-     "title": "Flooding cut off Navajo Nation communities. Here’s how residents are preparing - KOLD",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNFpVamZZcjA2RDNzVkI1QVFxYUVyZ01lRTBac2lHOGlaVWFPVDZGMVMteC1VLXFTWF8xaHFFSUxUekQtRXFZMG5JLWNiaUJYSGRvZkMyM3dDTjAyQTlSZlNoYklLLVVoeXl3dmNpZDlXX0c4MWY4MVdhbTJ6MWowdnFLNFdPUVFXZ1V0bkxGb1FUejc3aHpHUk5hdnZNT1lNbVRuRzc3ZjAzdWktZHfSAcIBQVVfeXFMTy1jNTZ6WF9jcE1GTjVMRWNZcWVDTDdsSnhnYnNiTW5TMVV6N2paUEw5R1F1eUtIYVlMTTVNa3B6b0lXblVWV3hlNTdRc2E5eEp3emZrWkxMSFR2aUF0bEFVdnl3YzJFWlAxZTNCMDR0T084ekJlZHVqZmRKR3NkN1N6cE1rMWhHUUc0TkR4Rjc5ZXZwa3lFRTd0bEFOMDZKeXpyNkdrdkd2UVM4MFdhc2JnUjRMYWZoeEh1NDhFdU5pTXc?oc=5",
-     "date": "Thu, 10 Dec 2026 23:35:00 GMT",
-     "summary": "Flooding cut off Navajo Nation communities. Here’s how residents are preparing KOLD"
-    },
-    {
-     "title": "For Her People: Rosita Tsosie Helps Guide Flood Recovery on the Navajo Nation - American Red Cross",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdmFqQXI0bkh4N2UyS1BLM3ZYWDRhdWF1NkR2cEcwZWpTUjdEZGt2WGpfUGZ1ZW5raXh2UFVaUXdzM2dRVmU3OUxXREhyYUxQZWJONXp6cGlQcndrMUliczlxSDJfTVNUMVVkZ3VSU0ZpS3Q2aklZYTJ0MnFmeTdqbjNBRzFEWHJMajViQTBDWGtjdC1Mbm5wZkFlNWhhLWhuTzRteU5KaHBKeGhWenI3dG82SU5rRmRORjFvYnQwaUxfRlhNVWR4aHB0dk9OQQ?oc=5",
-     "date": "Thu, 10 Dec 2026 00:09:17 GMT",
-     "summary": "For Her People: Rosita Tsosie Helps Guide Flood Recovery on the Navajo Nation American Red Cross"
-    },
-    {
-     "title": "25th Navajo Nation Council mourns passing of Navajo Code Talker Thomas H. Begay WINDOW ROCK, Ariz. - The 25th Navajo Nation Council mourns the passing of Navajo Code Talker and U.S. military veteran Thomas H. Begay, who passed peacefully in his sleep at 8:39 a.m. on Dec. 6, 2026, at the age of 101. “Thomas H. Begay represented the courage, sacrifice and commitment of the Navajo Code Talkers, whose language and service helped lead the United States to victory in the Pacific Theater during World War II. His legacy extends beyond the battlefield through his dedication to serving the Navajo people and preserving the history of the Code Talkers for future generations,” said Speaker Crystalyne Curley. Begay was Tsé Náájiin clan and born for the Dibé Łizhiní (Black Sheep) clan. He was born in Two Wells, New Mexico. At approximately 16 years old, he enlisted in the U.S. Marine Corps in 1943 and was assigned to the 5th Marine Division's Signal Company. During World War II, he used Diné Biz - Facebook",
-     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOS1k5dEplcGdlelRzOGREU3h2Mk1rT1FtVnpPclh3SWEwYXhnSk5abXRkTGxoZWRqMXFpOWxJVnQ5NWVpb1NIQzRIOUZHWEMyckJlaUVkZ2piWlI5dnZZbEViU1B5MFU3V1hZTGUxcTJPck5xMmFzTUw5N0h2Mkg1NHd3SEllaDd3MUtsYzNTa1NnSDhrUXRiY3lzQkxIREFXalFLMG93aXdHa0FZdzkzNFIteXhteWtURUpaWVZKdkZNT3IzMjRKbXNNVXZNeXZNUkZ3YmF4dWtyZ2Z6SXhVY1BVZG4?oc=5",
-     "date": "Mon, 07 Dec 2026 04:42:22 GMT",
-     "summary": "25th Navajo Nation Council mourns passing of Navajo Code Talker Thomas H. Begay WINDOW ROCK, Ariz. - The 25th Navajo Nation Council mourns the passing of Navajo Code Talker and U.S. military veteran Thomas H. Begay, who passed peacefully in his sleep at 8:39 a.m. on Dec. 6, 2026, at the age of 101. “Thomas H. Begay represented the courage, sacrifice and commitment of the Navajo Code Talkers, whose…"
-    },
-    {
-     "title": "Navajo Nation Mourns Passing of Thomas H. Begay, 101, One of the Last Navajo Code Talkers - Native News Online",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYVB6cEJIU0NocWdYdXZNc3pJVzBNSzh0VlBmbE5hdzhLOThGUFNSME1handJMHFxRlRWUGlHT2RYRGduMjVydlZPNE41N0FnY3RENEdPVk1tQmJwbWF0aEZvYnZ1cThmYk5fRkxRd3Vva2Q3ZVJCc1R3ekhMZEZoa1NjZHNWZjREWFFBeXZ5WGdBQTg4MWFIMUp0eHhRd3MtUVZVTEJPYVlzQldRZEN6NE5rVEhlTkdlSXI1VjZwUEFENTQ?oc=5",
-     "date": "Mon, 07 Dec 2026 13:14:57 GMT",
-     "summary": "Navajo Nation Mourns Passing of Thomas H. Begay, 101, One of the Last Navajo Code Talkers Native News Online"
-    },
-    {
      "title": "Navajo | Nation, Code Talkers, Language, & History - Britannica",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HTTJ4UHFCZDhza0lrN3otLWNnTEF0Wlo3aVl2TTNPd2Z2N0xNaTJLczc4ZkNZR3pFYWZKMzdMSTJCbHd5a3MxemNZSms5cXlveEp1dVpZSFZpdw?oc=5",
      "date": "Wed, 09 Dec 2026 08:00:00 GMT",
      "summary": "Navajo | Nation, Code Talkers, Language, & History Britannica"
     },
     {
-     "title": "Navajo Nation president and vice president-elect reaffirmed - azcentral.com and The Arizona Republic",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMl9MblQ1dE9waFRlRXhzdDJjTVdpM213RThJT2tERDNsRFNPUWV1Y09UY18xcXFRNXN4VWJIQzhGX29iV3RpLW02LWF4enlSM01tOHpTYVVGdktUS1o0N2pwNXhYR084YmFsMkJWcGdRM3I5TGZiSUl6Rk9NZnhubERZeVM0R0ZGMExHYkE5UUR2d3dKVzVQMUh4dzlPX2VuQnYwS3BCdXMxNmw2MVRPM3hjV2k3ejFSU2xBWWVvU3RoV2ZwMFRJ?oc=5",
-     "date": "Sat, 05 Dec 2026 12:03:49 GMT",
-     "summary": "Navajo Nation president and vice president-elect reaffirmed azcentral.com and The Arizona Republic"
+     "title": "FEMA on the ground assessing Navajo Nation flood damage - Tri City Record",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaXBvR3lQajFXOHdDVzZIQnpJZG9NOW4tYTQxR2ZfNEdCUUxDb0xKR0NWOE5VOTNnblZBUTVXazJCMkloR0ZCTjRUVnoxZ2xRV2hjYW1RNUlDZWdoZS1ib1NUMGZhNUUya2FqQlYxdVJyTHJDYVZfbUNJV3piRFZwV0xrdDFuOGNfdkg5YlY1MFJCUjFMMmR5NHAxb1h2WW11MXpJcQ?oc=5",
+     "date": "Fri, 11 Dec 2026 21:43:09 GMT",
+     "summary": "FEMA on the ground assessing Navajo Nation flood damage Tri City Record"
     },
     {
      "title": "Crystalyne Curley’s lead increases in Navajo Nation presidential election after recount - Buffalo’s Fire",
@@ -938,21 +947,9 @@
      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTU5qNnFsODB3djVyekNwbUtGT2pGbmhxMHltQ1ZEZXR1YVFFSVBTZHkzc05kbms3dk9WcDhHR2lYcURnV01QcDVLenc5VDRBRHNJMWhEOGs1N0l1ZWtmMDBkWjl0Z3VCTElXay12ZzRwZndVQVUzV0JkdzBJUVh1Y0g4aU9jZkhsc2VaQnR3VzZhY2IyS3Y1NG9SbzI5NGFYRTU2OF9KLUN1VkpsNk5xZDFodjNiZE80RVJFNWhGem93cWx1c19yV3VxdzlhWW15OHdyYncwQkhJNWprMHc?oc=5",
      "date": "Thu, 10 Dec 2026 16:54:19 GMT",
      "summary": "Colorado River Board of California urges congressional approval of historic Tribal water rights settlement Maven's Notebook"
-    },
-    {
-     "title": "How Rainwater Harvesting Is Unlocking the Navajo Nation’s Future - Dwell",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMnJTam92Q0ZaUHBxWkJJUWxLYWdPalR2TlkyQ2k5Z0dSU3QzRWVWTVA3M0IzU1dNYmQ1Y2huUTI2LUxMRzgyaHJfU01BQVhtbXRsUXU1X21PcUFFZE5OSUJ4Ql9lbjNlejhXRElIcktNbVdtY213d0lzOThJTHZGdDgxTWhVeFRSVGEzdGszQTBUaVNIeW5OcHdBbEJhdTYwT3hLd1J2Y9IBrAFBVV95cUxNTEFuNU1kMWFUbDJQTFkza2paSWdqUUNJRDBiMV9JSUd4d0FCdmJtVG4xdi1mRmNPSlVrTTFnc2FqajdMSU9mZG9pZUlhbEUyTjMtNVd5TmxDa1kxenN1RjROU2I5dVJDdWlWZGp3Y0hMTThzT3J1REZERHg3X05WZGxLTTN4eFhndE12dHFGdHhMQ2FVRGZsZHZXcDdsQ2V1LVJocllNT2pEVlMy?oc=5",
-     "date": "Mon, 07 Dec 2026 17:24:18 GMT",
-     "summary": "How Rainwater Harvesting Is Unlocking the Navajo Nation’s Future Dwell"
-    },
-    {
-     "title": "San Juan County man sentenced to 16 years for fatal shooting on Navajo Nation reservation - KUTV",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPN0huQ3pZR1RkYUIzNFFSWDlhSGZTaWFfQmZoVHRvbnA1dkxLSnVmbUh4Y2ZnRVU5b0dKdlJxOVp4RFRsbkVoa18zNTdlMC12eFJVcEtTVkoySHM0cjR5azZlN1lYWmJaM0pDaUFCYnY4RTdLLU9fYmNYUjJnY1dWVE5lLV9GOTFlbk9SdWFLU05YQ1ZKMzJNR1AwSDNCbXVvRWlzck5uX29UTzdOUE1sZGtSbUNnNG1Z?oc=5",
-     "date": "Wed, 02 Dec 2026 22:29:41 GMT",
-     "summary": "San Juan County man sentenced to 16 years for fatal shooting on Navajo Nation reservation KUTV"
     }
    ],
-   "fetched_at": "2026-12-11T15:17:42.443Z",
+   "fetched_at": "2026-12-12T09:42:26.230Z",
    "source": "https://news.google.com/rss/search?q=%22Navajo%20Nation%22%20OR%20%22Hopi%20Tribe%22%20OR%20%22Yavapai-Apache%22%20when%3A14d&hl=en-US&gl=US&ceid=US:en"
   }
  }
