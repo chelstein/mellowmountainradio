@@ -1,21 +1,6 @@
 {
- "updated": "2026-12-12T09:42:16.196Z",
+ "updated": "2026-12-13T04:35:34.290Z",
  "concerts": [
-  {
-   "id": "1A9Zk3dGkdpXRsO",
-   "artist": "Eagles",
-   "date": "2026-12-11",
-   "time": "20:30:00",
-   "venue": "Sphere",
-   "city": "Las Vegas",
-   "state": "NV",
-   "url": "https://www.ticketmaster.com/eagles-live-at-sphere-las-vegas-nevada-12-11-2026/event/17006483D6FAFC60",
-   "img": "https://s1.ticketm.net/dam/a/531/e32ef1da-b869-442c-9357-428baa6f0531_RETINA_PORTRAIT_16_9.jpg",
-   "price": null,
-   "status": "offsale",
-   "saleStart": "2026-07-17T17:00:00Z",
-   "lineup": []
-  },
   {
    "id": "17AYv0G6249IoSJ",
    "artist": "Eagles",
@@ -27,7 +12,7 @@
    "url": "https://www.gofevo.com/event/EaglesSphere121226",
    "img": "https://s1.ticketm.net/dam/a/531/e32ef1da-b869-442c-9357-428baa6f0531_RETINA_PORTRAIT_16_9.jpg",
    "price": null,
-   "status": "onsale",
+   "status": "offsale",
    "saleStart": "2026-07-19T15:00:00Z",
    "lineup": []
   },
@@ -41,8 +26,8 @@
    "state": "CA",
    "url": "https://www.ticketweb.com/event/the-new-orleans-legends-with-catalina-jazz-club-tickets/14375304",
    "img": "https://i.ticketweb.com/i/00/13/09/09/74_Edp.jpg?v=4",
-   "price": 83,
-   "status": "onsale",
+   "price": 0,
+   "status": "offsale",
    "saleStart": "2026-10-12T00:00:00Z",
    "lineup": []
   },
@@ -577,6 +562,21 @@
    "price": null,
    "status": "onsale",
    "saleStart": "2026-10-16T17:00:00Z",
+   "lineup": []
+  },
+  {
+   "id": "1AvjZ_bGkmcFk9K",
+   "artist": "Eagles",
+   "date": "2027-03-26",
+   "time": "20:30:00",
+   "venue": "Sphere",
+   "city": "Las Vegas",
+   "state": "NV",
+   "url": "https://www.gofevo.com/event/EaglesSphere032627",
+   "img": "https://s1.ticketm.net/dam/a/531/e32ef1da-b869-442c-9357-428baa6f0531_RETINA_PORTRAIT_16_9.jpg",
+   "price": null,
+   "status": "onsale",
+   "saleStart": "2026-12-10T18:00:00Z",
    "lineup": []
   },
   {
