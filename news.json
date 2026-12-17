@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T06:00:14.471Z",
+ "updated": "2026-12-17T13:18:07.056Z",
  "feeds": {
   "news-local": {
    "items": [
@@ -36,7 +36,7 @@
    ],
    "fetched_at": "2026-11-30T08:35:27.856Z",
    "source": "https://www.redrocknews.com/feed/",
-   "last_fetch_attempt": "2026-12-17T06:00:14.471Z",
+   "last_fetch_attempt": "2026-12-17T13:18:07.056Z",
    "last_fetch_error": "HTTP 404",
    "stale": true
   },
@@ -195,95 +195,167 @@
    ],
    "fetched_at": "2026-12-16T21:10:01.258Z",
    "source": "https://azdailysun.com/search/?f=rss&t=article&c=news&l=25",
-   "last_fetch_attempt": "2026-12-17T06:00:14.471Z",
+   "last_fetch_attempt": "2026-12-17T13:18:07.056Z",
    "last_fetch_error": "HTTP 429",
    "stale": true
   },
   "news-national": {
    "items": [
     {
-     "title": "Trump vetoes second Epstein transparency bill",
+     "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
+     "link": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick",
+     "date": "Thu, 17 Dec 2026 07:13:24 -0500",
+     "summary": "President Trump's veto came just before the transparency bill would have become law. And, Trump says the U.S. should replace him as the lawsuit's defendant because he made the statements as president."
+    },
+    {
+     "title": "How to stop trying to fix yourself and unlock contentment",
+     "link": "https://www.npr.org/2026/12/17/nx-s1-5996691/2027-resolutions-happiness-mindset-robert-waldinger",
+     "date": "Thu, 17 Dec 2026 07:00:00 -0500",
+     "summary": "This New Year's instead of trying to optimize your life, learn what it means to \"rest in what you already have.\" Here's advice for shifting your mindset from a psychiatrist and Zen priest."
+    },
+    {
+     "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
+     "link": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
+     "date": "Thu, 17 Dec 2026 05:22:33 -0500",
+     "summary": "Philippine senators, acting as impeachment judges, on Thursday found Vice President Sara Duterte guilty of amassing unexplained wealth in a verdict punishable by her expulsion from her post and permanent ban from public office."
+    },
+    {
+     "title": "'Walking soccer' keeps athletes on the field into old age",
+     "link": "https://www.npr.org/2026/12/17/nx-s1-6078883/walking-soccer-senior-athletes-old-age-movement-aging",
+     "date": "Thu, 17 Dec 2026 05:06:00 -0500",
+     "summary": "The sport, which has now caught on worldwide, is designed to reap all the benefits of soccer (the exercise, social connections, and fun) while minimizing the risk of injury."
+    },
+    {
+     "title": "The 'China Shock' led to mass layoffs in the 2000s. How can the U.S. better prepare for AI?",
+     "link": "https://www.npr.org/2026/12/17/nx-s1-6003539/china-shock-layoffs-lessons-for-ai",
+     "date": "Thu, 17 Dec 2026 05:00:00 -0500",
+     "summary": "Offshoring jobs to China led to mass layoffs in the 2000s and helped trigger a decade of political upheaval. How can the U.S. better prepare today's workforce for potential AI job shocks?"
+    },
+    {
+     "title": "How the head of the federal prison system is trying to fix a staffing crisis",
+     "link": "https://www.npr.org/2026/12/17/nx-s1-6062490/federal-prison-staff-shortage-crisis-bop-director",
+     "date": "Thu, 17 Dec 2026 05:00:00 -0500",
+     "summary": "Staff shortages at federal prisons are at what the employee union calls \"a catastrophic point.\" NPR toured a prison with the head of the Bureau of Prisons, who laid out plans for improving conditions."
+    },
+    {
+     "title": "Kids who migrate alone are entitled to protection. The U.S. deported 30,000 in 2026",
+     "link": "https://www.npr.org/2026/12/17/nx-s1-6012813/kids-who-migrate-alone-are-entitled-to-protection-the-u-s-deported-30-000-in-2026",
+     "date": "Thu, 17 Dec 2026 05:00:00 -0500",
+     "summary": "The system to protect children who enter the U.S. alone crumbled this summer. Since then, children have been deported at unprecedented rates, lawyers say."
+    },
+    {
+     "title": "Commerce Secretary Howard Lutnick will testify to Senate amid Nvidia scandal",
+     "link": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
+     "date": "Thu, 17 Dec 2026 05:00:00 -0500",
+     "summary": "Lutnick will be questioned about how the Trump administration enforced export controls and what senior officials knew about chip smuggling to China, amid the ongoing scandal surrounding semiconductor giant Nvidia."
+    },
+    {
+     "title": "Morning news brief",
+     "link": "https://www.npr.org/2026/12/17/nx-s1-6075971/morning-news-brief",
+     "date": "Thu, 17 Dec 2026 04:19:04 -0500",
+     "summary": "U.S. Commerce Secretary Howard Lutnick to testify before Senate, Trump vetoes bill designed to release more Epstein files, SCOTUS to hear appeal on E. Jean Carroll's case."
+    },
+    {
+     "title": "Trump vetoes Epstein transparency bill, as lawmakers look to override",
      "link": "https://www.npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein",
      "date": "Thu, 17 Dec 2026 00:26:09 -0500",
      "summary": "The veto is only the president's third in his second term. It signals his disapproval on a bipartisan issue where his party has once again gone against his wishes."
-    },
-    {
-     "title": "A Trump order led to an English-only federal voter registration form and a lawsuit",
-     "link": "https://www.npr.org/2026/12/16/nx-s1-6080202/federal-voter-registration-form-multilingual-support",
-     "date": "Wed, 16 Dec 2026 17:57:06 -0500",
-     "summary": "Civil rights groups argue Trump officials discriminated against naturalized U.S. citizens by removing links to translations of federal voter registration forms and other resources in 20 languages."
-    },
-    {
-     "title": "Rep. Henry Cuellar, who Trump pardoned, may now be facing a censure in the House",
-     "link": "https://www.npr.org/2026/12/16/nx-s1-6081614/henry-cuellar-house-ethics-committee",
-     "date": "Wed, 16 Dec 2026 17:52:15 -0500",
-     "summary": "The House ethics committee has recommended the Texas Democrat face a censure vote after concluding he took hundreds of thousands of dollars in \"impermissible payments\" from foreign entities."
-    },
-    {
-     "title": "Q was deported before she could apply for asylum. Months later, she was fatally beaten",
-     "link": "https://www.npr.org/2026/12/16/nx-s1-6072462/q-was-deported-before-she-could-apply-for-asylum-months-later-she-was-fatally-beaten",
-     "date": "Wed, 16 Dec 2026 17:38:59 -0500",
-     "summary": "A trans woman was killed just months after she was deported from the U.S. to her native Venezuela."
-    },
-    {
-     "title": "Google says it will let schools turn off its AI features following a $1B settlement",
-     "link": "https://www.npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement",
-     "date": "Wed, 16 Dec 2026 17:01:42 -0500",
-     "summary": "Google said it will let schools turn off AI features in its search engine following a $1 billion settlement with the FTC, which accused the tech giant of deceptively integrating AI into software."
-    },
-    {
-     "title": "Supreme Court to hear Trump's appeal of E. Jean Carroll defamation verdict",
-     "link": "https://www.npr.org/2026/12/16/nx-s1-6081351/e-jean-carroll-trump-defamation-supreme-court",
-     "date": "Wed, 16 Dec 2026 16:52:47 -0500",
-     "summary": "The Supreme Court revived President Trump's challenge to a multi-million dollar jury award won by writer E. Jean Carroll."
-    },
-    {
-     "title": "'Morning Edition' hosts revisit their favorite interviews of 2026",
-     "link": "https://www.npr.org/2026/12/16/g-s1-159699/morning-edition-favorite-interviews-2026",
-     "date": "Wed, 16 Dec 2026 15:51:51 -0500",
-     "summary": "Curious what we talked about this year beyond the headlines? Here are eight Morning Edition interviews worth a second listen."
-    },
-    {
-     "title": "A blue 5-gallon bucket went viral over the weekend. Yep, a bucket",
-     "link": "https://www.npr.org/2026/12/16/nx-s1-6079958/bucket-viral-bluesky-multipail",
-     "date": "Wed, 16 Dec 2026 13:37:36 -0500",
-     "summary": "When 26-year-old Carter Nelson's dad saw a problem with the classic 5-gallon bucket, Nelson, an entrepreneur in Minneapolis, got to work. He designed a new one — and now, social media can't get enough."
-    },
-    {
-     "title": "What can a Democrat-controlled Congress do with Trump in the White House?",
-     "link": "https://www.npr.org/2026/12/16/nx-s1-6080365/what-can-a-democrat-controlled-congress-do-with-trump-in-the-white-house",
-     "date": "Wed, 16 Dec 2026 11:45:02 -0500",
-     "summary": "The New York Times Chief Congressional Correspondent Carl Hulse takes stock of the dramatic changes coming to Washington in January, as Democrats control the House and Senate with healthy majorities."
-    },
-    {
-     "title": "A new maternity billing system starts Jan. 1 and it's no bundle of joy",
-     "link": "https://www.npr.org/2026/12/16/nx-s1-6072178/health-insurance-pregnancy-birth-costs-affordability",
-     "date": "Wed, 16 Dec 2026 11:32:04 -0500",
-     "summary": "For patients who are expecting a baby, the scheduled Jan. 1 switch to à la carte maternity care billing may result in more copayments and higher out-of-pocket costs."
     }
    ],
-   "fetched_at": "2026-12-17T06:00:14.471Z",
+   "fetched_at": "2026-12-17T13:18:07.056Z",
    "source": "https://feeds.npr.org/1001/rss.xml"
   },
   "news-world": {
    "items": [
     {
-     "title": "Trump vetoes Epstein files bill minutes before deadline",
+     "title": "Congress to vote on overriding Trump after he vetoes new Epstein bill",
      "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 17 Dec 2026 05:07:15 GMT",
-     "summary": "The bill would have become a law compelling his administration to release more files connected to the late sex offender."
+     "date": "Thu, 17 Dec 2026 12:13:04 GMT",
+     "summary": "The president blocked the bill at the last minute, but lawmakers look poised to defy him on Thursday."
     },
     {
-     "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-     "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 17 Dec 2026 04:43:02 GMT",
-     "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights."
+     "title": "What's in the new Epstein bill and why is Trump trying to block it?",
+     "link": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 17 Dec 2026 10:59:20 GMT",
+     "summary": "US lawmakers are battling to compel the release of more files related to Epstein, the late convicted sex offender."
     },
     {
-     "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-     "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-     "date": "Wed, 16 Dec 2026 14:22:58 GMT",
-     "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war."
+     "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+     "link": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 17 Dec 2026 11:20:14 GMT",
+     "summary": "The Senate impeachment court convicts the 48-year-old of unexplained wealth."
+    },
+    {
+     "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+     "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 17 Dec 2026 06:22:05 GMT",
+     "summary": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars."
+    },
+    {
+     "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+     "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 17 Dec 2026 12:29:05 GMT",
+     "summary": "The social media platform said it strongly disagreed with the decision and would be appealing."
+    },
+    {
+     "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+     "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 17 Dec 2026 10:58:14 GMT",
+     "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\"."
+    },
+    {
+     "title": "Teacher fined for taping children's mouths in Swedish preschool class",
+     "link": "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 17 Dec 2026 12:55:51 GMT",
+     "summary": "The teacher was also found to have placed sticky notes on two of the children’s foreheads."
+    },
+    {
+     "title": "Mitch McConnell portrait unveiled as veteran senator bows out of politics",
+     "link": "https://www.bbc.co.uk/news/articles/cwvg229jekv9o?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 17 Dec 2026 10:12:48 GMT",
+     "summary": "The 84-year-old has wielded power in the US Senate since 1985, but has battled health issues in recent years."
+    },
+    {
+     "title": "Nigeria hit by nationwide blackout after power grid collapse",
+     "link": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 17 Dec 2026 09:33:39 GMT",
+     "summary": "Nigeria grid collapse exposes long-standing challenges in the country's electricity sector."
+    },
+    {
+     "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
+     "link": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 17 Dec 2026 11:22:57 GMT",
+     "summary": "Djibouti says the cause of the fire on the tanker Lilac is unknown, but a British maritime agency reports that it was hit by a projectile."
+    },
+    {
+     "title": "Former fighter pilot extradited from Australia to face charges in US",
+     "link": "https://www.bbc.co.uk/news/articles/cqlykk99401eo?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 17 Dec 2026 06:05:08 GMT",
+     "summary": "The Australian citizen is accused of breaking US arms-control laws by training Chinese fighter pilots."
+    },
+    {
+     "title": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
+     "link": "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 17 Dec 2026 07:58:48 GMT",
+     "summary": "Wayne Brown launched expletives and a death threat against a journalist who questioned him about his views on China."
+    },
+    {
+     "title": "Former Bachelor Australia star pleads guilty to strangling wife",
+     "link": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 17 Dec 2026 02:00:49 GMT",
+     "summary": "Sam Wood, who rose to fame in 2015 on the reality TV show, was charged in October with two domestic violence offences."
+    },
+    {
+     "title": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
+     "link": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 17 Dec 2026 10:55:00 GMT",
+     "summary": "Donald Trump did not invite South Africa to the recent G20 summit after criticising the government over a number of issues."
+    },
+    {
+     "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+     "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 17 Dec 2026 00:18:13 GMT",
+     "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive."
     },
     {
      "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
@@ -298,76 +370,16 @@
      "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her."
     },
     {
-     "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
-     "link": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
-     "date": "Wed, 16 Dec 2026 14:21:56 GMT",
-     "summary": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part."
-    },
-    {
-     "title": "Former Bachelor Australia star pleads guilty to strangling wife",
-     "link": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 17 Dec 2026 02:00:49 GMT",
-     "summary": "Sam Wood, who rose to fame in 2015 on the reality TV show, was charged in October with two domestic violence offences."
-    },
-    {
-     "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
-     "link": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
-     "date": "Wed, 16 Dec 2026 19:26:16 GMT",
-     "summary": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen."
-    },
-    {
-     "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
-     "link": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
-     "date": "Wed, 16 Dec 2026 17:45:34 GMT",
-     "summary": "Only a handful are reported by opposition media to have so far been released, including some political prisoners."
-    },
-    {
-     "title": "Florida couple charged after pet raccoon kills baby at nursery",
-     "link": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
-     "date": "Wed, 16 Dec 2026 17:46:06 GMT",
-     "summary": "Police allege the raccoon, which will be euthanised, was left \"free to roam\" at the home-operated nursery."
-    },
-    {
-     "title": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
-     "link": "https://www.bbc.co.uk/news/articles/cj62pyx0zvlro?at_medium=RSS&at_campaign=rss",
-     "date": "Wed, 16 Dec 2026 13:27:46 GMT",
-     "summary": "Jeriah West, 45, told police he had molested more than 30 boys in Haiti over the course of 15 years."
-    },
-    {
-     "title": "Five dead after eating anthrax-infected hippo meat in Kenya",
-     "link": "https://www.bbc.co.uk/news/articles/c6205rz9np0ro?at_medium=RSS&at_campaign=rss",
-     "date": "Wed, 16 Dec 2026 05:41:11 GMT",
-     "summary": "Authorities are urging people to avoid slaughtering livestock at home and have announced quarantine measures."
-    },
-    {
-     "title": "Latvian security guard jailed for spying for Russia",
-     "link": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&at_campaign=rss",
-     "date": "Wed, 16 Dec 2026 22:15:30 GMT",
-     "summary": "Igors Andrejevs is jailed for eight years for gathering information on Ukraine supporters and border defences."
-    },
-    {
-     "title": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
-     "link": "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo?at_medium=RSS&at_campaign=rss",
-     "date": "Wed, 16 Dec 2026 18:10:29 GMT",
-     "summary": "The star faces accusations from child actors he worked with on TV series The Cleaning Lady. He denies any wrongdoing."
-    },
-    {
-     "title": "Ex-Goldman Sachs banker jailed for 10 years in US for bribing Ghanaian officials",
-     "link": "https://www.bbc.co.uk/news/articles/c9rkgy38xz4ko?at_medium=RSS&at_campaign=rss",
-     "date": "Wed, 16 Dec 2026 15:46:04 GMT",
-     "summary": "The US court did not name the officials involved and no-one in Ghana has been charged over the matter."
-    },
-    {
-     "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
-     "link": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
-     "date": "Wed, 16 Dec 2026 16:02:12 GMT",
-     "summary": "Gadi Eisenkot says demonstrators in Jerusalem crossed a \"red line\" by attacking passers-by and motorists."
+     "title": "Watch: Moment Trump's Epstein files veto comes minutes before deadline",
+     "link": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 17 Dec 2026 07:52:54 GMT",
+     "summary": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter by the president that was read out to the House of Representatives for ten minutes."
     },
     {
      "title": "Two catchy songs, one familiar tune and a $10m dispute",
      "link": "https://www.bbc.co.uk/news/videos/cqe877nn938no?at_medium=RSS&at_campaign=rss",
      "date": "Thu, 17 Dec 2026 01:51:07 GMT",
-     "summary": "The BBC's Shaimaa Khalil breaks down the latest on the lawsuit between Gotye and Doechii over the use his song Somebody That I Used to Know."
+     "summary": "The BBC's Shaimaa Khalil breaks down the latest on the lawsuit between Gotye and Doechii over the use of his song Somebody That I Used to Know."
     },
     {
      "title": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
@@ -388,10 +400,10 @@
      "summary": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners."
     },
     {
-     "title": "'Agonising wait' for families of miners trapped in India's West Bengal",
-     "link": "https://www.bbc.co.uk/news/videos/ck7v2pg5jyq3o?at_medium=RSS&at_campaign=rss",
-     "date": "Wed, 16 Dec 2026 11:44:47 GMT",
-     "summary": "The BBC's South Asia correspondent Azadeh Moshiri reports from the scene as rescuers try to reach the remaining trapped miners."
+     "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
+     "link": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 17 Dec 2026 00:30:57 GMT",
+     "summary": "Around 60 Ukrainian soldiers have fallen victim to the tactic, police say, and a number of the suspects were children."
     },
     {
      "title": "Young Africans hired to play video games for Chinese players",
@@ -404,21 +416,9 @@
      "link": "https://www.bbc.co.uk/news/articles/c6gm304ey2yko?at_medium=RSS&at_campaign=rss",
      "date": "Thu, 17 Dec 2026 01:42:43 GMT",
      "summary": "Radhika was 10 when the BBC first met her in India's Jharkhand state in 2021. Five years on, she still struggles to read."
-    },
-    {
-     "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
-     "link": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 17 Dec 2026 00:30:57 GMT",
-     "summary": "Around 60 Ukrainian soldiers have fallen victim to the tactic, police say, and a number of the suspects were children."
-    },
-    {
-     "title": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
-     "link": "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss",
-     "date": "Wed, 16 Dec 2026 00:23:55 GMT",
-     "summary": "Five young men have come forward with sexual assault allegations against the former owners of a major US immigration business."
     }
    ],
-   "fetched_at": "2026-12-17T06:00:14.471Z",
+   "fetched_at": "2026-12-17T13:18:07.056Z",
    "source": "https://feeds.bbci.co.uk/news/world/rss.xml"
   },
   "sports-az": {
@@ -460,22 +460,22 @@
      "summary": "What MLB’s lockout means for AZ: The Arizona Republic senior sports writer and columnist Bob McManaman and others weigh in Northeast Valley News"
     },
     {
-     "title": "3-star QB from prestigious high school reportedly flips commitment from ASU to Cal - Arizona Sports",
+     "title": "Arizona State hires Sean Brophy as offensive coordinator under Kenny Dillingham - www.yourvalley.net",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNT002MHZUbDlCNWlrTTBkZ2FwSi1tam1qeENTaThsdkNSSWpfXzYwem83bWI1QmlDU254RnN4YmtYelh0UFBLZWNCV3FPV3RSTEp5alFaYWM4WVNLaHloTmdKVmdqcFRBdEtyaFlpV3N0UWtxMkRDd0ZLTlV1T0xjRE9CbjVSbVZvVnBJN1o3ZkJ6c3hWaDRuNTRjOWplOFNsY21SenBjU3VFN05fY0taVlR2YVowQUtKX25rdFBZLWtEeUZRQy02WXc1S3ZFbm5PVE9vcHRB?oc=5",
+     "date": "Tue, 15 Dec 2026 01:44:16 GMT",
+     "summary": "Arizona State hires Sean Brophy as offensive coordinator under Kenny Dillingham www.yourvalley.net"
+    },
+    {
+     "title": "3-star QB from prestigious high school flips commitment from ASU to Cal - Arizona Sports",
      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQThncnZ1eld0Z2VDOGRsVXB3NE5CVjZfSzlPdHhKSnBra2FGb185eG95ZlZVbERkOU1CVElPSjM2S0lJN2w4em8ya2t3OG45cS0yTzNtQkxVd2hxRkZQcDJka1RzR3FOdnRNUWl2aFNHMzZlVy1iS2hJLVMyZDUwbVByZDdJaW80aXBLY055elhFUQ?oc=5",
      "date": "Fri, 11 Dec 2026 20:35:00 GMT",
-     "summary": "3-star QB from prestigious high school reportedly flips commitment from ASU to Cal Arizona Sports"
+     "summary": "3-star QB from prestigious high school flips commitment from ASU to Cal Arizona Sports"
     },
     {
      "title": "Arizona State NFL Draft Stock Watch: Which Sun Devils are Climbing, Falling in the Ranks with Bowl Season Upon Us? - Yahoo Sports",
      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPd2w0algzdW1uQVpBRVFaeWtST3diT2NZazB0c2ZIenZWd0FZekxJX18tR2gxRE15SXpQaEU1eWVKdnRzV3A5d3BKazlWNUZvUXppcUJVSG5wWU5WTDJBOGswTUVoaXF0SnZiTGFpN0pvbnNxeVE5UzZ4NW5JeVB0Nmk2dXFicVNPWUJ4VUZoVnc5WXpmU281cU1mUQ?oc=5",
      "date": "Fri, 11 Dec 2026 19:41:51 GMT",
      "summary": "Arizona State NFL Draft Stock Watch: Which Sun Devils are Climbing, Falling in the Ranks with Bowl Season Upon Us? Yahoo Sports"
-    },
-    {
-     "title": "Oregon State faces Arizona State following Gory's 31-point game - FOX Sports",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa2pGWjZQbEtBZlVtbkw0TmhlVVEwb2ZrSFB4R3FveGR6ek52THc4NEJ3VFl4OHZxT0V6Tk9KRnN1dDBYdURtaHpUcmRXUkFpUGtkdDdyOURfUFJ6NHoxNV9WUVlYS0hlVnM0ZWNpcHgzZHduV3JfY1dfVG9CUy14c3dJZ2g5YnV1Rmh0bGJLWDc2WE9RbW5xdWxqakFLajR5VFE?oc=5",
-     "date": "Sun, 13 Dec 2026 09:24:14 GMT",
-     "summary": "Oregon State faces Arizona State following Gory's 31-point game FOX Sports"
     },
     {
      "title": "Arizona State loses close one to Oregon State as Randy Bennett bested by former assistant - Arizona Sports",
@@ -502,10 +502,10 @@
      "summary": "Washington State 2026 Spring Opponent Outlook: Arizona Wildcats Yahoo Sports"
     },
     {
-     "title": "Owen Long reportedly re-signs with ASU for 2027 - Arizona Sports",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONUl4ZW4tUTJWdHFTbmtzTzZHRGZ1UkJ1R1hGX2VmcGZpVWdtaGdFd05XY1lFRDFmazhFTUJfNEw1anV2ajM2V1plbF9WbVh5cjBQQUNMSzVDbkZuRW5FM1VPZU02Y0x4WHRHb19RNWR5ZzNXZGhEZWhqcERNUm9xOGxRZw?oc=5",
-     "date": "Sun, 13 Dec 2026 23:47:31 GMT",
-     "summary": "Owen Long reportedly re-signs with ASU for 2027 Arizona Sports"
+     "title": "ASU faces Quad 1 test at Oregon State, a team familiar to both Randy Bennett and Pac-12 fans - Arizona Sports",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOX2N0VUl2MGFGZEUyejhUVXVYeXAtUjlFdWpkbmFTbC1KeFBVR3Q4WmtJTFYwYXdFYWJvZm5KSmptelJ2WDBpbjRMc1ctYUR6NVlYclV5M2dVMTlIbFZYVVFNUlRCU2hpZktsS2VaYXFiQ202RHVRYzdxcUl0MVFmbUkxVThKQQ?oc=5",
+     "date": "Sun, 13 Dec 2026 23:02:16 GMT",
+     "summary": "ASU faces Quad 1 test at Oregon State, a team familiar to both Randy Bennett and Pac-12 fans Arizona Sports"
     },
     {
      "title": "Football commit flips to Cal days after signing with Arizona State - Yahoo Sports",
@@ -514,10 +514,10 @@
      "summary": "Football commit flips to Cal days after signing with Arizona State Yahoo Sports"
     },
     {
-     "title": "ASU faces Quad 1 test at Oregon State, a team familiar to both Randy Bennett and Pac-12 fans - Arizona Sports",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOX2N0VUl2MGFGZEUyejhUVXVYeXAtUjlFdWpkbmFTbC1KeFBVR3Q4WmtJTFYwYXdFYWJvZm5KSmptelJ2WDBpbjRMc1ctYUR6NVlYclV5M2dVMTlIbFZYVVFNUlRCU2hpZktsS2VaYXFiQ202RHVRYzdxcUl0MVFmbUkxVThKQQ?oc=5",
-     "date": "Sun, 13 Dec 2026 23:02:16 GMT",
-     "summary": "ASU faces Quad 1 test at Oregon State, a team familiar to both Randy Bennett and Pac-12 fans Arizona Sports"
+     "title": "What has ASU done in the transfer portal? - Arizona Sports",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPem90M29VQUFnM1NrVENZY3V1cFVrLVlWT0s0SUlsaHBSaFBLNDZCZkxObmlLVjBkeFBXY05KX0NxZy0tZnhGNHdEeHViRjQ1TWNHY3c3MmgwRXFwc1BfQUdkMzFpVzdsRUw2Rnd1RTY5aEVKRDkxcU9iaVdKMjgxS3FFQlVHejU5?oc=5",
+     "date": "Tue, 15 Dec 2026 00:10:00 GMT",
+     "summary": "What has ASU done in the transfer portal? Arizona Sports"
     },
     {
      "title": "Running It Back: Arizona State Star Outside Hitter Returning for 2026-27 Season - Yahoo Sports",
@@ -526,16 +526,16 @@
      "summary": "Running It Back: Arizona State Star Outside Hitter Returning for 2026-27 Season Yahoo Sports"
     },
     {
-     "title": "What has ASU done in the transfer portal? - Arizona Sports",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPem90M29VQUFnM1NrVENZY3V1cFVrLVlWT0s0SUlsaHBSaFBLNDZCZkxObmlLVjBkeFBXY05KX0NxZy0tZnhGNHdEeHViRjQ1TWNHY3c3MmgwRXFwc1BfQUdkMzFpVzdsRUw2Rnd1RTY5aEVKRDkxcU9iaVdKMjgxS3FFQlVHejU5?oc=5",
-     "date": "Tue, 15 Dec 2026 00:10:00 GMT",
-     "summary": "What has ASU done in the transfer portal? Arizona Sports"
+     "title": "Owen Long reportedly re-signs with ASU for 2027 - Arizona Sports",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONUl4ZW4tUTJWdHFTbmtzTzZHRGZ1UkJ1R1hGX2VmcGZpVWdtaGdFd05XY1lFRDFmazhFTUJfNEw1anV2ajM2V1plbF9WbVh5cjBQQUNMSzVDbkZuRW5FM1VPZU02Y0x4WHRHb19RNWR5ZzNXZGhEZWhqcERNUm9xOGxRZw?oc=5",
+     "date": "Sun, 13 Dec 2026 23:47:31 GMT",
+     "summary": "Owen Long reportedly re-signs with ASU for 2027 Arizona Sports"
     },
     {
-     "title": "Eagles Can Officially Place Drew Mestemaker on NFL Draft Board - Yahoo Sports",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQODBoemIzem8wRHotdk5ILWlabFZyS2pxUWRlTWRqRzduSE8zdGVuSVV2V3EzX0kyMzRrOWlZTS15V0NnYkNXb000OUx0NmY1OG9jMlc5eGFqOE1iQ1lUem5QOEZmSnYwTXVaMkVMMmp3bVZLZWIzX3NoZ0x5VEVTYXdRbVV5NVMzbkp2dUNmLWMzX0RYaUpz?oc=5",
-     "date": "Sat, 12 Dec 2026 17:36:41 GMT",
-     "summary": "Eagles Can Officially Place Drew Mestemaker on NFL Draft Board Yahoo Sports"
+     "title": "QB Jaden Jefferson Flips His Commitment from Arizona State to Cal - Yahoo Sports",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVDB1czRhWFlWcEZsVnVqdTRkb1Z0QXlrNnZqTGJqOGdlR19iSFduUmZxbVM4ZHVaVVpIcjRyQ21LQ3JjRXVzNGtHdWE1SExjWnhjdVJ0elgzOXFpZ2hLQmdVN3ZkRFpkTk9aUGp2UkRLZkVpc2xwSHhZRXVGWWIwajBMSUZTMmxPbUEzUUdIWFFZOHE5V0s2ZlFwcmlYTjFmRmdV?oc=5",
+     "date": "Sat, 12 Dec 2026 01:17:00 GMT",
+     "summary": "QB Jaden Jefferson Flips His Commitment from Arizona State to Cal Yahoo Sports"
     },
     {
      "title": "Jake Fette, Cardae Mack explain why decisions to stay at ASU were a ‘no-brainer’ - Arizona Sports",
@@ -550,16 +550,16 @@
      "summary": "Arizona State hires new OC before facing UW Huskies in Independence Bowl Seattle Sports"
     },
     {
-     "title": "QB Jaden Jefferson Flips His Commitment from Arizona State to Cal - Yahoo Sports",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVDB1czRhWFlWcEZsVnVqdTRkb1Z0QXlrNnZqTGJqOGdlR19iSFduUmZxbVM4ZHVaVVpIcjRyQ21LQ3JjRXVzNGtHdWE1SExjWnhjdVJ0elgzOXFpZ2hLQmdVN3ZkRFpkTk9aUGp2UkRLZkVpc2xwSHhZRXVGWWIwajBMSUZTMmxPbUEzUUdIWFFZOHE5V0s2ZlFwcmlYTjFmRmdV?oc=5",
-     "date": "Sat, 12 Dec 2026 01:17:00 GMT",
-     "summary": "QB Jaden Jefferson Flips His Commitment from Arizona State to Cal Yahoo Sports"
-    },
-    {
      "title": "4 Biggest Things Cardinals Need to Figure Out During Bye Week - Sports Illustrated",
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGQyZ2w2a25pVWJvcmhwYW9obEpEZnFFLU9VSUlCRWxpYVdvUkctX0x4Q0p1dE9ZRnpLeW5ZVksyV0l0aTdiTWFQVmZBa1hiQUIyUEllXzNuRGpTR2ExSTUwRTU1OENIYWNMTDRXMDgxM19mUVVyRzFWbkhLb01SWml2NWo5bmlyRnA3M24xWjBKSDlGeGtYMWlKT2RLQkluc2ppU1BZOA?oc=5",
      "date": "Thu, 10 Dec 2026 14:00:01 GMT",
      "summary": "4 Biggest Things Cardinals Need to Figure Out During Bye Week Sports Illustrated"
+    },
+    {
+     "title": "Talented freshman duo said return to ASU football was a 'no-brainer' - azcentral.com and The Arizona Republic",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNV0pXNmhPM29KVDlqNDczWXJHcnBQd1pRQ09zdFBObWVCYjRQcjNFcWJxa3dKLTdyZlVQMng4OFNiSFdNNVE4ZC1xak84SERjajdoc0Y0bnJTLUdjY284S3NZeEhOTmluQ2FORm9pZ2tRajhvc2xEOS1ydWZXT0dzcDFsTnhVUHJqYmFpSGF5OE1pMkVHSzUtTlJmdUx1NG42ZjFUMHZrSWhBaGN5Mlg4aUVNcTdvWU5vNkc2cnJoejlGQXQ5QndNZlN0Y3FiWXdOckE?oc=5",
+     "date": "Tue, 15 Dec 2026 22:52:00 GMT",
+     "summary": "Talented freshman duo said return to ASU football was a 'no-brainer' azcentral.com and The Arizona Republic"
     },
     {
      "title": "Here's why Arizona State men's basketball needs a win at Oregon State - azcentral.com and The Arizona Republic",
@@ -568,13 +568,13 @@
      "summary": "Here's why Arizona State men's basketball needs a win at Oregon State azcentral.com and The Arizona Republic"
     },
     {
-     "title": "Arizona Sports HOF announces class. GCU hoops adds ex-USC standout - azcentral.com and The Arizona Republic",
-     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPRDR3NzE1N3hmVnlsaUVCODdQaGY2MkxqRTJGT0w5RE10UW1XWi1uWkJPZ0dOZEdOODU2c0pxb3l6TmdiMEhGUjIzMFpRQUxXTzJhb1BMRWtLU3VsYlVjOWJEX25pNEZ0VTdCOVMxOGpKeHduVWJ5NDNsZjZKM1BvQ2M3NGlYenMxTFhIYzZpdGVoSUFRMEc4aW00NVFGaGt1YjlkMG9CbUlZWmowbjhEak9VSXduYVA4Ny1sS2tNQWJyOV9rSWRzS05IejhkYXk4ek5ieEV5U1YyT0hGQkU2MHVzZTFGTkR2NWQyaQ?oc=5",
-     "date": "Mon, 14 Dec 2026 21:26:36 GMT",
-     "summary": "Arizona Sports HOF announces class. GCU hoops adds ex-USC standout azcentral.com and The Arizona Republic"
+     "title": "Arizona Cardinals face serious questions as federal prosecutors move to charge Ryan Gold - Burn City Sports",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBNcnJjMGRMVFRhWlJ0aW5qY1gtWjZySTZ0WUJ1Rm5vMHdfMTQ1M2hUNHFyd0RJWUlIV2hwR3Q5T01aYzYwM2JjSnVuN0p5cENwN0VIUGtHczFCQ2h5YXBPUTNfQlQ2TDBSVWdoOHp3MjZsVGpUNUJMeEtPYk5jQQ?oc=5",
+     "date": "Wed, 16 Dec 2026 20:54:06 GMT",
+     "summary": "Arizona Cardinals face serious questions as federal prosecutors move to charge Ryan Gold Burn City Sports"
     }
    ],
-   "fetched_at": "2026-12-17T06:00:14.471Z",
+   "fetched_at": "2026-12-17T13:18:07.056Z",
    "source": "https://news.google.com/rss/search?q=%28Arizona%20Diamondbacks%29%20OR%20%28Arizona%20Cardinals%29%20OR%20%28Phoenix%20Suns%29%20OR%20%28Arizona%20Wildcats%29%20OR%20%28Arizona%20State%20Sun%20Devils%29%20when%3A7d&hl=en-US&gl=US&ceid=US:en"
   },
   "sports-national": {
@@ -731,10 +731,19 @@
     }
    ],
    "fetched_at": "2026-12-17T06:00:14.471Z",
-   "source": "https://news.google.com/rss/headlines/section/topic/SPORTS?hl=en-US&gl=US&ceid=US:en"
+   "source": "https://news.google.com/rss/headlines/section/topic/SPORTS?hl=en-US&gl=US&ceid=US:en",
+   "last_fetch_attempt": "2026-12-17T13:18:07.056Z",
+   "last_fetch_error": "HTTP 429",
+   "stale": true
   },
   "native-ict": {
    "items": [
+    {
+     "title": "Late push to make Ocmulgee Mounds Georgia’s first national park gains traction",
+     "link": "https://ictnews.org/news/late-push-to-make-ocmulgee-mounds-georgias-first-national-park-gains-traction/",
+     "date": "Thu, 17 Dec 2026 11:00:00 +0000",
+     "summary": "Earth Lodge at Ocmulgee National Historical Park is seen here in a photo taken in 2015. (Photo courtesy of the National Park Service \" data-large-file=\"https://ictnews.org/wp-content/uploads/2026/12/ocmulgee.jpg\" /> The legislation would require the secretary of the interior to ensure traditional cultural and religious sites within the park are protected and provide access to members of federally …"
+    },
     {
      "title": "Nevada senator to lead Senate Committee on Indian Affairs",
      "link": "https://ictnews.org/politics/nevada-senator-to-lead-senate-committee-on-indian-affairs/",
@@ -788,15 +797,9 @@
      "link": "https://ictnews.org/news/standing-up-for-native-children/",
      "date": "Mon, 14 Dec 2026 11:00:00 +0000",
      "summary": "Participants of the Memorial March to Honor Lost Children held Nov. 25, 2026, walk walk down a hill in Sioux City, Iowa. The march is meant to honor Native children lost in state foster care systems across the country. (Kevin Abourezk / ICT) \" data-large-file=\"https://ictnews.org/wp-content/uploads/2026/12/Main-photo-1024x683.jpg\" /> Marchers in Iowa, national organizations, lawyers keep spotlight…"
-    },
-    {
-     "title": "Truth and Reconciliation report captures picture of ‘atrocities’ in Vermont’s history",
-     "link": "https://ictnews.org/news/truth-and-reconciliation-report-captures-picture-of-atrocities-in-vermonts-history/",
-     "date": "Sun, 13 Dec 2026 22:53:08 +0000",
-     "summary": "The Vermont Truth and Reconciliation Commission holds a truth-telling session in Winooski in Oct. 2025. (File photo by Glenn Russell/VTDigger) \" data-large-file=\"https://ictnews.org/wp-content/uploads/2026/12/Vermont-truth-and-reconciliation-1024x681.webp\" /> The 1,100-page account will be the culmination of years of work by a state commission that was at times challenged by the sweeping scope of …"
     }
    ],
-   "fetched_at": "2026-12-17T06:00:14.471Z",
+   "fetched_at": "2026-12-17T13:18:07.056Z",
    "source": "https://ictnews.org/feed"
   },
   "native-nations": {
@@ -820,16 +823,16 @@
      "summary": "25th Navajo Nation Council joins Diné College in celebrating 2026 Fall Commencement graduates TSAILE, Ariz. – On Friday, Speaker Crystalyne Curley joined Council Delegate Dr. Andy Nez in celebrating Diné College’s 2026 Fall Commencement. Hundreds of family members, friends, dignitaries and local leaders gathered in Diné College’s gymnasium to recognize the graduates as they received their degrees.…"
     },
     {
-     "title": "Navajo Nation unofficial recount results show Crystalyne Curley remains winner - ICT News",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObGpoZzVxYm50Nml1TE8yRGxrd3ROYVNFQS1wRVkxYlBuTFJka0VkZVI3TWdJc3d6Y0xsX0ZzZlZnb2NVU0ZkRDNlYzFLaktNVEYxOWNIbU1qU0s5SFlkdm5MdU9QR1BoM1FOU3ppN3czZWJmc3ZHMmhRcG1abG8ybms1ZWg5blhVY1JoM0JvZ2NoekxPUjJDZ0VNbUoyMHNGa0lkQndQQnBPYUpzLWg1M3lJN0pjdGFWQjNWLTVrcw?oc=5",
-     "date": "Fri, 04 Dec 2026 08:00:00 GMT",
-     "summary": "Navajo Nation unofficial recount results show Crystalyne Curley remains winner ICT News"
-    },
-    {
      "title": "California backed tribes’ deal for Colorado River water. Here’s why Utah has held off. - The Salt Lake Tribune",
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQV0hrZHg5SVhMMXpVYkhXOWJFbVN3bjJvT3RROVBuakV2bmYxQnRqNWpCWXJyaFA0N2V1WE5pN0dpdWlTVEVMcmhaV1duTGlPdjNQZlFhdnZGM29EVXRzeG1LNlNOU0EtWlVqUzRGVlZDelNjY2YwV05TTjgzQkU4MTZxUjU2Q2Nx?oc=5",
      "date": "Thu, 10 Dec 2026 13:02:03 GMT",
      "summary": "California backed tribes’ deal for Colorado River water. Here’s why Utah has held off. The Salt Lake Tribune"
+    },
+    {
+     "title": "Navajo Nation unofficial recount results show Crystalyne Curley remains winner - ICT News",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObGpoZzVxYm50Nml1TE8yRGxrd3ROYVNFQS1wRVkxYlBuTFJka0VkZVI3TWdJc3d6Y0xsX0ZzZlZnb2NVU0ZkRDNlYzFLaktNVEYxOWNIbU1qU0s5SFlkdm5MdU9QR1BoM1FOU3ppN3czZWJmc3ZHMmhRcG1abG8ybms1ZWg5blhVY1JoM0JvZ2NoekxPUjJDZ0VNbUoyMHNGa0lkQndQQnBPYUpzLWg1M3lJN0pjdGFWQjNWLTVrcw?oc=5",
+     "date": "Fri, 04 Dec 2026 08:00:00 GMT",
+     "summary": "Navajo Nation unofficial recount results show Crystalyne Curley remains winner ICT News"
     },
     {
      "title": "Federal filing marks final land transfer for Hopi Tribe - The Circle News",
@@ -838,10 +841,10 @@
      "summary": "Federal filing marks final land transfer for Hopi Tribe The Circle News"
     },
     {
-     "title": "Navajo Nation Mourns Passing of Thomas H. Begay, 101, One of the Last Navajo Code Talkers - Native News Online",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYVB6cEJIU0NocWdYdXZNc3pJVzBNSzh0VlBmbE5hdzhLOThGUFNSME1handJMHFxRlRWUGlHT2RYRGduMjVydlZPNE41N0FnY3RENEdPVk1tQmJwbWF0aEZvYnZ1cThmYk5fRkxRd3Vva2Q3ZVJCc1R3ekhMZEZoa1NjZHNWZjREWFFBeXZ5WGdBQTg4MWFIMUp0eHhRd3MtUVZVTEJPYVlzQldRZEN6NE5rVEhlTkdlSXI1VjZwUEFENTQ?oc=5",
-     "date": "Mon, 07 Dec 2026 08:00:00 GMT",
-     "summary": "Navajo Nation Mourns Passing of Thomas H. Begay, 101, One of the Last Navajo Code Talkers Native News Online"
+     "title": "Navajo Nation Conducts Flood Damage Assessments; Residents Urged to Contact Emergency Operations Center - Native News Online",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNR21oUmRPZkNEYTdJbTlkazdsU0JJSkRVNGQ5aFc3YVc1d3E5ZnFJSUpaaElfUkQ4S0xXZHl1dUtHWTIwX1k0S09tOE1WWXFqTTVxRFFSLU82eFZ5V0JhY3BpQUFYUWJRTm10S2VrbUFROFZVY3FLS0FJbTZoQXVGd0E1bmJHVTBtNDgxcGE2d210QW1LY1FiRGluVzNJbDgtMUpFQUE3VncxTnBoRks2UkwxaFI3VktfY0ZSNEFfYTFxVUl3Y1VXaGNvaURvQ3hVZzE4dW9DVFMwaV9w?oc=5",
+     "date": "Fri, 11 Dec 2026 01:30:03 GMT",
+     "summary": "Navajo Nation Conducts Flood Damage Assessments; Residents Urged to Contact Emergency Operations Center Native News Online"
     },
     {
      "title": "Arizona winemaker travels to the Navajo Nation to pick the state’s oldest grapes - Phoenix New Times",
@@ -856,6 +859,12 @@
      "summary": "Flooding cut off Navajo Nation communities. Here’s how residents are preparing AZ Family"
     },
     {
+     "title": "Navajo Nation president rallies support for Colorado River water settlement, but Utah isn't signing on yet - FOX 13 News Utah",
+     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQWlpZLVdTY3JReDBBcERfMHJUQTJyTmRyYXgwNlY2ZV9kWG13a2laQUlFMjZpUjdTa08ya3V1aERDSlFYY0VhUlFFN0JJSlRiYURIOS1yUlpGMnA1X1pCWkRNdVRlTU5mUTIyRkhZMHNNdWxnTDQ2SklXemQ4bkNaWG52Y1BvSzNKR0pPMnBlYlFxaHVjMnJ6Wi1qdWtGZVN2VXJHc3RRTnR3bG1yVTI5QWxjX1RjTkdOTThCTTBoXzd4YnJyRmZsRFBnVW4wZjRsWXlsYkIyRVFSMWIwdTZMM1NVYmR2SFk?oc=5",
+     "date": "Fri, 11 Dec 2026 00:10:36 GMT",
+     "summary": "Navajo Nation president rallies support for Colorado River water settlement, but Utah isn't signing on yet FOX 13 News Utah"
+    },
+    {
      "title": "Navajo Nation presidential election recount indicates larger win margin for Crystalyne Curley - Santa Fe New Mexican",
      "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxOSHdQa002NzZ4UkYzNjZrcWZnYzRmQXItVnJxdmdPTlZQbXAwNWNmV2kxV2w4VlFaQ3NJbnVLSEFOUFpXUFgtUzNiVWZmUTNCVkUxNnBxVXJURXczbnlaTldsek9XTnBqeDFfTGR4LTJBY0tBVGF2NldENGQ3OXVxMjFqOEZCTHpwTlI0TGdoc2pMcDVzNnE2YzBZYkxCOHdERXNkdlFxTVBzZ3lJM09yYWU4TVBVR2Zua29FT0dNOXBPWHJtUkZGYldQSFZMZnd1YU9UY3ZqaVBUdjRoS3lWWF84SndibFZzU2RvOEw3RDFoS3pGcUF5SXVWZFhobmhhMFNKUkMzOXF0bEJfSTlYM1dhWlZzdlBWSnljRWtn?oc=5",
      "date": "Fri, 04 Dec 2026 08:00:00 GMT",
@@ -868,10 +877,10 @@
      "summary": "Chip Thomas went to the Navajo Nation as a doctor. His photos earned him a MacArthur Fellowship KJZZ"
     },
     {
-     "title": "Navajo Nation president rallies support for Colorado River water settlement, but Utah isn't signing on yet - FOX 13 News Utah",
-     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQWlpZLVdTY3JReDBBcERfMHJUQTJyTmRyYXgwNlY2ZV9kWG13a2laQUlFMjZpUjdTa08ya3V1aERDSlFYY0VhUlFFN0JJSlRiYURIOS1yUlpGMnA1X1pCWkRNdVRlTU5mUTIyRkhZMHNNdWxnTDQ2SklXemQ4bkNaWG52Y1BvSzNKR0pPMnBlYlFxaHVjMnJ6Wi1qdWtGZVN2VXJHc3RRTnR3bG1yVTI5QWxjX1RjTkdOTThCTTBoXzd4YnJyRmZsRFBnVW4wZjRsWXlsYkIyRVFSMWIwdTZMM1NVYmR2SFk?oc=5",
-     "date": "Fri, 11 Dec 2026 00:10:36 GMT",
-     "summary": "Navajo Nation president rallies support for Colorado River water settlement, but Utah isn't signing on yet FOX 13 News Utah"
+     "title": "Navajo Nation recount shows Curley maintains lead for president - Tri City Record",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSFlqZGNxempOVFQ0eFJIajE4MThCX2l6di15aFFzOFo1RjhjMEE0WUQ3bExYc2VVSHRKcUNMcnE4NlZzcXN2dlZjZ0RaVkJ3VVpXMWcyaWNRdkFOdjhTOTQ4c3NfVUJaVnNGZnY2RURkUlkyLVZuNk52R3J0TmxfN1pneHc1U0FmRnJjdS1TVzNJNzcydFh3aEtmcHNrOUcwX29DdTVoMV9zc01UdkxrTkRJN2twMDA?oc=5",
+     "date": "Mon, 07 Dec 2026 08:00:00 GMT",
+     "summary": "Navajo Nation recount shows Curley maintains lead for president Tri City Record"
     },
     {
      "title": "25th Navajo Nation Council. . 25th Navajo Nation Council Christmas Tree lighting - Facebook",
@@ -880,10 +889,10 @@
      "summary": "25th Navajo Nation Council. . 25th Navajo Nation Council Christmas Tree lighting Facebook"
     },
     {
-     "title": "Navajo Nation Conducts Flood Damage Assessments; Residents Urged to Contact Emergency Operations Center - Native News Online",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNR21oUmRPZkNEYTdJbTlkazdsU0JJSkRVNGQ5aFc3YVc1d3E5ZnFJSUpaaElfUkQ4S0xXZHl1dUtHWTIwX1k0S09tOE1WWXFqTTVxRFFSLU82eFZ5V0JhY3BpQUFYUWJRTm10S2VrbUFROFZVY3FLS0FJbTZoQXVGd0E1bmJHVTBtNDgxcGE2d210QW1LY1FiRGluVzNJbDgtMUpFQUE3VncxTnBoRks2UkwxaFI3VktfY0ZSNEFfYTFxVUl3Y1VXaGNvaURvQ3hVZzE4dW9DVFMwaV9w?oc=5",
-     "date": "Fri, 11 Dec 2026 01:30:03 GMT",
-     "summary": "Navajo Nation Conducts Flood Damage Assessments; Residents Urged to Contact Emergency Operations Center Native News Online"
+     "title": "Navajo Nation Mourns Passing of Thomas H. Begay, 101, One of the Last Navajo Code Talkers - Native News Online",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYVB6cEJIU0NocWdYdXZNc3pJVzBNSzh0VlBmbE5hdzhLOThGUFNSME1handJMHFxRlRWUGlHT2RYRGduMjVydlZPNE41N0FnY3RENEdPVk1tQmJwbWF0aEZvYnZ1cThmYk5fRkxRd3Vva2Q3ZVJCc1R3ekhMZEZoa1NjZHNWZjREWFFBeXZ5WGdBQTg4MWFIMUp0eHhRd3MtUVZVTEJPYVlzQldRZEN6NE5rVEhlTkdlSXI1VjZwUEFENTQ?oc=5",
+     "date": "Mon, 07 Dec 2026 08:00:00 GMT",
+     "summary": "Navajo Nation Mourns Passing of Thomas H. Begay, 101, One of the Last Navajo Code Talkers Native News Online"
     },
     {
      "title": "25th Navajo Nation Council honors Karson Apodaca, survivors and families during Impaired Driving Prevention Awareness Walk WINDOW ROCK, Ariz. — On Monday, the 25th Navajo Nation Council and the Missing and Murdered Diné Relatives (MMDR) Task Force hosted the National Impaired Driving Prevention Awareness Walk in honor of Karson Apodaca, survivors and families affected by impaired driving. In recognition of National Impaired Driving Prevention Month, community members, families, advocates and tribal leaders walked from the Navajo Nation Library to the Council Chamber ahead of the Naabik’íyáti’ Committee’s special meeting. Guest speakers shared personal experiences, emphasized prevention and called for legislative action to strengthen public safety laws across the Navajo Nation. “Families harmed by impaired driving deserve justice, resources and meaningful support as they heal,” said Council Delegate Amber Kanazbah Crotty, chair of the MMDR Task Force. “Working with the Law and Or - Facebook",
@@ -892,34 +901,16 @@
      "summary": "25th Navajo Nation Council honors Karson Apodaca, survivors and families during Impaired Driving Prevention Awareness Walk WINDOW ROCK, Ariz. — On Monday, the 25th Navajo Nation Council and the Missing and Murdered Diné Relatives (MMDR) Task Force hosted the National Impaired Driving Prevention Awareness Walk in honor of Karson Apodaca, survivors and families affected by impaired driving. In recog…"
     },
     {
-     "title": "25th Navajo Nation Council. . Naabik'íyáti’ Committee Special Meeting - Tues, Dec. 15, 2026 - Facebook",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOckJuaWYzY3l0S3JrWDRaNHNhaDFUMVljX0Y0Q3ZMRF9kSTRIT0Fvemt0NUtDQ3BsRzNYWkJPN1BLR0llTUFTeXNSYUVPbDVGb1hiZi1EdS1GVTcweHBWZkNHa21EbzZvNlBFVUl5NjdPcG1ZSGtTMnFBTU1zZF9pTENoVnBqQzhyNVYxd0RTY3ZaYXhPYjVlSGFjRTFFbkhqWEpTbjlYeFg3MzZpLTVpTkJ5X2ZiUW1VcTZSZVVMcFZ0emlqR25ZeEczbTljYlk?oc=5",
-     "date": "Tue, 15 Dec 2026 17:18:39 GMT",
-     "summary": "25th Navajo Nation Council. . Naabik'íyáti’ Committee Special Meeting - Tues, Dec. 15, 2026 Facebook"
+     "title": "Resources and Development Committee approves Arizona Public Service right-of-way reissuance WINDOW ROCK, Ariz. — On Nov. 24, the Resources and Development Committee (RDC) approved Legislation No. 0288-26, sponsored by Council Delegate Rickie Nez, to amend and reissue an existing right-of-way granted to Arizona Public Service Company (APS) for transmission lines originating from the Four Corners Power Plant on Navajo Nation trust lands. “This resolution supports two industries that provide for the livelihood of employees of the Four Corners Power Plant and the Navajo Mine,” said Delegate Nez. The resolution amends the existing right-of-way approved under Resolution No. CF-08-11, changing its expiration date from July 6, 2041, to July 6, 2031, and approving its reissuance for a new term extending through July 6, 2066, with an automatic renewal provision of 25 years. The right-of-way covers existing transmission infrastructure associated with the Cholla and El Dorado (Moenkopi Substat - Facebook",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNY21aQjBScWVZQ3llc3Z0QTNvQ0F4blo1dEx3bUZSU25XVVgzOTY4UmhQd0V6bkZSU3ZMd0VqVTROcTR5UHE5UGVXQXpfc0ctRnR3eFhWaWxpQVkwM0dUSkxhTm5HelFucmFRTGI0dng4N3hlRXp3TUxmVGJ4VFJqUTJpcnppZ3Z3TmlkLUo2YTduQi1WREhQaEQySW9DZmppVVpfX2dKNm8xU2FDVWtsUnhDYi1EcGxYQjEyMFY4UXMtY0thakJoN2VLRk5ZUUNQZ3dtMi1TRDJJeDNHbE1ld00tZw?oc=5",
+     "date": "Mon, 07 Dec 2026 08:00:00 GMT",
+     "summary": "Resources and Development Committee approves Arizona Public Service right-of-way reissuance WINDOW ROCK, Ariz. — On Nov. 24, the Resources and Development Committee (RDC) approved Legislation No. 0288-26, sponsored by Council Delegate Rickie Nez, to amend and reissue an existing right-of-way granted to Arizona Public Service Company (APS) for transmission lines originating from the Four Corners Po…"
     },
     {
-     "title": "How Community Relationships Support Infection Prevention on the Navajo Nation - Infection Control Today",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQmkyUHQ5VUhXWjNTdHJVTEJ6bXZ4dFNuYzgzT1NhTEdTZWhCV2FtTUIwZHNtcDliWEk5SDBXdUtCRTgzREw5ckJpdXVyT082dnlWQWZrT2xvUGxGbGZqQ3Q1Q0NQd1FpWFRaNzctb2pJUXNERmdFTmVpSzBiUGNNNGkzcHF6UnpHODIzVGZsRE0wX0lmeng2OXAtNy1MWG5OdzFUSG1WLUlPMEl1YXIwQTlZRQ?oc=5",
-     "date": "Thu, 03 Dec 2026 08:00:00 GMT",
-     "summary": "How Community Relationships Support Infection Prevention on the Navajo Nation Infection Control Today"
-    },
-    {
-     "title": "Trump administration denies Navajo Nation request for September flood support - KJZZ",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRU0tc0ZKLW4yT2dlU1RJXzBlVlg3aTdLUjQ3cVg3ZXFfaHZxWHhweEQxYTdfcnU3b2ZHQlZfckhKSVNKUVFHWUdneDQweFZiRWpmdTJ1UXNySjZkdG16V0NBOUNSekZsVUpib1RVZEJKUEZmSmtNOVNXUFpPZmhJR0ZXSURQd2x0c0ZvZmJwcGF0cC1EMU0waHV6dTVuQzcydGEwdUJxTndoaEpsSldNYWdUcnRMNG1CeDY3aHJ3Y2Zad1ZxSE1z?oc=5",
-     "date": "Thu, 10 Dec 2026 20:27:00 GMT",
-     "summary": "Trump administration denies Navajo Nation request for September flood support KJZZ"
-    },
-    {
-     "title": "25th Navajo Nation Council. . Naabik'íyáti’ Committee Special Meeting - Dec. 15, 2026 - Facebook",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcFlEOEZzc2VOMDljUHRnU0xWVVdxX0VsZ2plRmEtVGtlb3EyN24yd25PZUJMZjhWQUtWaDB2OU9nWHlSaHlPbC1UbXBQdjhiSmZNU21qUURVWTNXSE1CSlNKSkVacmthcW9NT1dvSGZGUkh3UEp2aEd0eHlvbUJzUkRwemF0RkdUcjdKU1hXNjBGUlJTbGpsMGtWZS1DRHpxdGlhbHpaYWowS0ZLWnFtMWdaX2UtWlQ5cXVOOVRJTjJnQmFDVncxWQ?oc=5",
-     "date": "Wed, 16 Dec 2026 01:21:31 GMT",
-     "summary": "25th Navajo Nation Council. . Naabik'íyáti’ Committee Special Meeting - Dec. 15, 2026 Facebook"
-    },
-    {
-     "title": "Naabik’íyáti’ Committee approves six-year renewal for Johnson O’Malley Program WINDOW ROCK, Ariz. — On Tuesday, the Naabik’íyáti’ Committee approved Legislation No. 0294-26, authorizing the Navajo Nation to renew its Johnson O’Malley (JOM) Program contract with the U.S. Department of the Interior’s Bureau of Indian Affairs for six years. The contract covers Jan. 1, 2027, through Dec. 31, 2032, and supports supplemental education services for eligible Native American students on and near the Navajo Nation. The JOM Program within the Department of Diné Education (DODE) administers the contract through agreements with school districts throughout the southwest. Legislation sponsor, Council Delegate Dr. Andy Nez said the program has more than 30 subcontractors across Arizona, New Mexico and Utah. He said participating school districts use the funding to primarily support Diné language instruction, cultural classes and activities, and graduation-related expenses. Dr. Nez said previous - Facebook",
-     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOaVFsRHh0N0Jvam5tcUlLQ1BpZFVpU1JVRTZMa1JZYjI3S1JuZ1Y2SERRcHlhOUtQSTFmbDZGLUREZF9YQ3JqTjZlZDZUOVl4cDZKWXdjdFY4dDlnVjZpUGtTOWlrZms3UmU5OGUxZjdDLXZibFFpcDFyMEIxank4WDE5aC04QzZjdUtOYVAwVkFuUm5QcGJwRWdiVU9QLVF1dXVpWFcteDNLVFN4MS1OdGtuaXpUOUgwOGE5S0NTUGFsa1RuSXZZdnVsLWVDX3g5cUl0OEpnOHhXN0FxNVJ2WU5Ka29xTV9qOHlNYUxUT1Y?oc=5",
-     "date": "Thu, 17 Dec 2026 04:59:14 GMT",
-     "summary": "Naabik’íyáti’ Committee approves six-year renewal for Johnson O’Malley Program WINDOW ROCK, Ariz. — On Tuesday, the Naabik’íyáti’ Committee approved Legislation No. 0294-26, authorizing the Navajo Nation to renew its Johnson O’Malley (JOM) Program contract with the U.S. Department of the Interior’s Bureau of Indian Affairs for six years. The contract covers Jan. 1, 2027, through Dec. 31, 2032, and…"
+     "title": "25th Navajo Nation Council. . Naabik'íyáti’ Committee Special Meeting - Monday, Dec. 14, 2026 - Facebook",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSTFuVGo4QmpVeU12LWZvRWRod25GSzc0aXNGcVc0UGFRNUpHTm1uQnRFWHM5VE93LTRyYnd0TEhHbEVUZ04ySW41eXJxcDJtVDZKQkZyaER2cjJwYXhBai1aQlN5d3BHeG5oNWhCRHhhcGZWVEF1YWFNdjNfQ29ocEFheWRZajFqWnBXYkFDeldnRGFiZXV1aFIzaUdOTnE0U241MWluLXJJejR6Zklxa1BuQlBfbGhoNDZyQVQ1M0N0Z3Ux?oc=5",
+     "date": "Mon, 14 Dec 2026 17:18:51 GMT",
+     "summary": "25th Navajo Nation Council. . Naabik'íyáti’ Committee Special Meeting - Monday, Dec. 14, 2026 Facebook"
     },
     {
      "title": "Justice Department files final condemnation to transfer Arizona land to Hopi Tribe - Navajo-Hopi Observer",
@@ -928,22 +919,34 @@
      "summary": "Justice Department files final condemnation to transfer Arizona land to Hopi Tribe Navajo-Hopi Observer"
     },
     {
+     "title": "25th Navajo Nation Council. . Naabik'íyáti’ Committee Special Meeting - Tues, Dec. 15, 2026 - Facebook",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOckJuaWYzY3l0S3JrWDRaNHNhaDFUMVljX0Y0Q3ZMRF9kSTRIT0Fvemt0NUtDQ3BsRzNYWkJPN1BLR0llTUFTeXNSYUVPbDVGb1hiZi1EdS1GVTcweHBWZkNHa21EbzZvNlBFVUl5NjdPcG1ZSGtTMnFBTU1zZF9pTENoVnBqQzhyNVYxd0RTY3ZaYXhPYjVlSGFjRTFFbkhqWEpTbjlYeFg3MzZpLTVpTkJ5X2ZiUW1VcTZSZVVMcFZ0emlqR25ZeEczbTljYlk?oc=5",
+     "date": "Tue, 15 Dec 2026 17:18:39 GMT",
+     "summary": "25th Navajo Nation Council. . Naabik'íyáti’ Committee Special Meeting - Tues, Dec. 15, 2026 Facebook"
+    },
+    {
+     "title": "Trump administration denies Navajo Nation request for September flood support - KJZZ",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRU0tc0ZKLW4yT2dlU1RJXzBlVlg3aTdLUjQ3cVg3ZXFfaHZxWHhweEQxYTdfcnU3b2ZHQlZfckhKSVNKUVFHWUdneDQweFZiRWpmdTJ1UXNySjZkdG16V0NBOUNSekZsVUpib1RVZEJKUEZmSmtNOVNXUFpPZmhJR0ZXSURQd2x0c0ZvZmJwcGF0cC1EMU0waHV6dTVuQzcydGEwdUJxTndoaEpsSldNYWdUcnRMNG1CeDY3aHJ3Y2Zad1ZxSE1z?oc=5",
+     "date": "Thu, 10 Dec 2026 20:27:00 GMT",
+     "summary": "Trump administration denies Navajo Nation request for September flood support KJZZ"
+    },
+    {
      "title": "Sage Memorial Hospital to open women and infant services on the Navajo Nation - Arizona Daily Sun",
      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQczFsc2kzQXRuNkFZQkl0amdsM3F4Z1hxNzc4aFFscTlzX1VBTTM1TTJEX0RTVGpvem10M3BZdHZRYW42OGpJcGZmdW5BUUt5VTFSdHBTbUY2RWV3NnNiMW9xYmxQT3Z2akFtYlA3NnZmUHRMS2tVaTFCbWxsbWRBaDdsYXBNcDFpZmtDT0MzUlBjZUlRX1dZVi01ekYtQ3QtdEIzWWNVTnJoa0VqSV9sTEdRVnZSeS1Xa3NxN1V5VDNDMmlkaFBxVDN3OEdfTG1TTW04Y3UwV1dZT3BjYTVqVEh1SGdLckc3ZTlmNHJTeDg0aVJ0UmJINzFlZXhod0o3T1o4UQ?oc=5",
      "date": "Sat, 12 Dec 2026 20:45:00 GMT",
      "summary": "Sage Memorial Hospital to open women and infant services on the Navajo Nation Arizona Daily Sun"
     },
     {
-     "title": "Navajo Nation recount shows Curley maintains lead for president - Tri City Record",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSFlqZGNxempOVFQ0eFJIajE4MThCX2l6di15aFFzOFo1RjhjMEE0WUQ3bExYc2VVSHRKcUNMcnE4NlZzcXN2dlZjZ0RaVkJ3VVpXMWcyaWNRdkFOdjhTOTQ4c3NfVUJaVnNGZnY2RURkUlkyLVZuNk52R3J0TmxfN1pneHc1U0FmRnJjdS1TVzNJNzcydFh3aEtmcHNrOUcwX29DdTVoMV9zc01UdkxrTkRJN2twMDA?oc=5",
-     "date": "Mon, 07 Dec 2026 08:00:00 GMT",
-     "summary": "Navajo Nation recount shows Curley maintains lead for president Tri City Record"
+     "title": "To’hajiilee man pleads guilty to shooting 2 Navajo Nation police officers - KOB 4",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWFdPWm1MZjh4bFJERkEtYmZQb0llbDFXc1dvOUl0M285QllDRTlaOHFuR0lNdEdWbnQ1Zk5OWFJHVDdNbURRUnVMNUxJTGhPbzk1UDZ5WV9UY2xLbmJTNnFVMHl4c0ZQc2hoa3p1VUg4RFo0NGN2cmx2SUZRMmxjSzBCOThPWlFoTzByTkxtdGlPM0pMekF6dmtwc2FxTi1ETXFyUnE1d1JIejQ?oc=5",
+     "date": "Tue, 15 Dec 2026 22:04:55 GMT",
+     "summary": "To’hajiilee man pleads guilty to shooting 2 Navajo Nation police officers KOB 4"
     },
     {
-     "title": "Crystalyne Curley’s lead increases in Navajo Nation presidential election after recount - Buffalo’s Fire",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbkRLNU1vTDJlc2pVT1ZzUF84TlkyNUl1VmxkaGl2S0p6Uzg0aFk5WVBwSUItWV9aN0dSY3pCa0V1Mk1CWnFQZFRNSDN4R1ZkUkN2NkR5ZW1rdU9vemQ1ZVlHMnU1eUVaOUJrOVZuVUF6NTh5WWE1dENOclViMndyY0RWakFxMmVURjRWLUlfbVhJbE1adGctOUstR1dYNkh3N3VKT3lIdG1vYlFsQzlZYk1xNlpSWTlRM0RyM3Y1RFRvN21Bc0ZlcGFLRQ?oc=5",
-     "date": "Tue, 08 Dec 2026 16:27:43 GMT",
-     "summary": "Crystalyne Curley’s lead increases in Navajo Nation presidential election after recount Buffalo’s Fire"
+     "title": "Naabik’íyáti’ Committee approves six-year renewal for Johnson O’Malley Program WINDOW ROCK, Ariz. — On Tuesday, the Naabik’íyáti’ Committee approved Legislation No. 0294-26, authorizing the Navajo Nation to renew its Johnson O’Malley (JOM) Program contract with the U.S. Department of the Interior’s Bureau of Indian Affairs for six years. The contract covers Jan. 1, 2027, through Dec. 31, 2032, and supports supplemental education services for eligible Native American students on and near the Navajo Nation. The JOM Program within the Department of Diné Education (DODE) administers the contract through agreements with school districts throughout the southwest. Legislation sponsor, Council Delegate Dr. Andy Nez said the program has more than 30 subcontractors across Arizona, New Mexico and Utah. He said participating school districts use the funding to primarily support Diné language instruction, cultural classes and activities, and graduation-related expenses. Dr. Nez said previous - Facebook",
+     "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOaVFsRHh0N0Jvam5tcUlLQ1BpZFVpU1JVRTZMa1JZYjI3S1JuZ1Y2SERRcHlhOUtQSTFmbDZGLUREZF9YQ3JqTjZlZDZUOVl4cDZKWXdjdFY4dDlnVjZpUGtTOWlrZms3UmU5OGUxZjdDLXZibFFpcDFyMEIxank4WDE5aC04QzZjdUtOYVAwVkFuUm5QcGJwRWdiVU9QLVF1dXVpWFcteDNLVFN4MS1OdGtuaXpUOUgwOGE5S0NTUGFsa1RuSXZZdnVsLWVDX3g5cUl0OEpnOHhXN0FxNVJ2WU5Ka29xTV9qOHlNYUxUT1Y?oc=5",
+     "date": "Wed, 16 Dec 2026 22:57:33 GMT",
+     "summary": "Naabik’íyáti’ Committee approves six-year renewal for Johnson O’Malley Program WINDOW ROCK, Ariz. — On Tuesday, the Naabik’íyáti’ Committee approved Legislation No. 0294-26, authorizing the Navajo Nation to renew its Johnson O’Malley (JOM) Program contract with the U.S. Department of the Interior’s Bureau of Indian Affairs for six years. The contract covers Jan. 1, 2027, through Dec. 31, 2032, and…"
     },
     {
      "title": "Navajo | Nation, Code Talkers, Language, & History - Britannica",
@@ -952,7 +955,7 @@
      "summary": "Navajo | Nation, Code Talkers, Language, & History Britannica"
     }
    ],
-   "fetched_at": "2026-12-17T06:00:14.471Z",
+   "fetched_at": "2026-12-17T13:18:07.056Z",
    "source": "https://news.google.com/rss/search?q=%22Navajo%20Nation%22%20OR%20%22Hopi%20Tribe%22%20OR%20%22Yavapai-Apache%22%20when%3A14d&hl=en-US&gl=US&ceid=US:en"
   }
  }
