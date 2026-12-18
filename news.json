@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T22:11:51.102Z",
+ "updated": "2026-12-18T05:31:02.162Z",
  "feeds": {
   "news-local": {
    "items": [
@@ -36,7 +36,7 @@
    ],
    "fetched_at": "2026-11-30T08:35:27.856Z",
    "source": "https://www.redrocknews.com/feed/",
-   "last_fetch_attempt": "2026-12-17T22:11:51.102Z",
+   "last_fetch_attempt": "2026-12-18T05:31:02.162Z",
    "last_fetch_error": "HTTP 404",
    "stale": true
   },
@@ -195,12 +195,18 @@
    ],
    "fetched_at": "2026-12-16T21:10:01.258Z",
    "source": "https://azdailysun.com/search/?f=rss&t=article&c=news&l=25",
-   "last_fetch_attempt": "2026-12-17T22:11:51.102Z",
+   "last_fetch_attempt": "2026-12-18T05:31:02.162Z",
    "last_fetch_error": "HTTP 429",
    "stale": true
   },
   "news-national": {
    "items": [
+    {
+     "title": "The EU fines TikTok $2 billion over its 'addictive' design",
+     "link": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
+     "date": "Thu, 17 Dec 2026 17:09:22 -0500",
+     "summary": "European Union digital regulators hit TikTok with a record fine of 1.9 billion euros ($2 billion) and demanded changes such as removing infinite scroll and autoplay."
+    },
     {
      "title": "Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law",
      "link": "https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency",
@@ -254,15 +260,9 @@
      "link": "https://www.npr.org/2026/12/17/nx-s1-6003539/china-shock-layoffs-lessons-for-ai",
      "date": "Thu, 17 Dec 2026 05:00:00 -0500",
      "summary": "Offshoring jobs to China led to mass layoffs in the 2000s and helped trigger a decade of political upheaval. How can the U.S. better prepare today's workforce for potential AI job shocks?"
-    },
-    {
-     "title": "Federal prisons are at a breaking point. The head of the system says he has a plan",
-     "link": "https://www.npr.org/2026/12/17/nx-s1-6062490/federal-prison-staff-shortage-crisis-bop-director",
-     "date": "Thu, 17 Dec 2026 05:00:00 -0500",
-     "summary": "Staff shortages at federal prisons are at what the employee union calls \"a catastrophic point.\" NPR toured a prison with the head of the Bureau of Prisons, who laid out plans for improving conditions."
     }
    ],
-   "fetched_at": "2026-12-17T22:11:51.102Z",
+   "fetched_at": "2026-12-18T05:31:02.162Z",
    "source": "https://feeds.npr.org/1001/rss.xml"
   },
   "news-world": {
@@ -270,20 +270,26 @@
     {
      "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
      "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 17 Dec 2026 21:51:52 GMT",
+     "date": "Thu, 17 Dec 2026 23:57:19 GMT",
      "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\"."
     },
     {
-     "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
-     "link": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 17 Dec 2026 11:20:14 GMT",
-     "summary": "The Senate impeachment court convicts the 48-year-old of unexplained wealth."
+     "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+     "link": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 18 Dec 2026 02:02:10 GMT",
+     "summary": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas."
     },
     {
-     "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
-     "link": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 17 Dec 2026 15:55:52 GMT",
-     "summary": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”."
+     "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+     "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 17 Dec 2026 23:22:33 GMT",
+     "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\""
+    },
+    {
+     "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+     "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 18 Dec 2026 00:32:48 GMT",
+     "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike."
     },
     {
      "title": "Five countries first to receive cash from UN loss and damage climate fund",
@@ -292,10 +298,16 @@
      "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund."
     },
     {
-     "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
-     "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 17 Dec 2026 21:20:29 GMT",
-     "summary": "Lutnick said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\""
+     "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
+     "link": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 17 Dec 2026 22:13:02 GMT",
+     "summary": "It comes as Vox continues talks on forming a potential coalition government as a junior partner."
+    },
+    {
+     "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+     "link": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 17 Dec 2026 11:20:14 GMT",
+     "summary": "The Senate impeachment court convicts the 48-year-old of unexplained wealth."
     },
     {
      "title": "At least 13 killed by mudslide in Peruvian Andes",
@@ -370,12 +382,6 @@
      "summary": "Sam Wood, who rose to fame in 2015 on the reality TV show, was charged with two domestic violence offences in October."
     },
     {
-     "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-     "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 17 Dec 2026 06:22:05 GMT",
-     "summary": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars."
-    },
-    {
      "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
      "link": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
      "date": "Thu, 17 Dec 2026 07:52:54 GMT",
@@ -406,19 +412,13 @@
      "summary": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners."
     },
     {
-     "title": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
-     "link": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 17 Dec 2026 18:26:09 GMT",
-     "summary": "The president may want to be done with the Epstein files, but the Epstein files aren't done with him, writes the BBC's Anthony Zurcher."
-    },
-    {
-     "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
-     "link": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 17 Dec 2026 00:30:57 GMT",
-     "summary": "Around 60 Ukrainian soldiers have fallen victim to the tactic, police say, and a number of the suspects were children."
+     "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
+     "link": "https://www.bbc.co.uk/news/articles/cjdx13drg319o?at_medium=RSS&at_campaign=rss",
+     "date": "Fri, 18 Dec 2026 00:34:48 GMT",
+     "summary": "Inés Mendoza's family said she died because of trauma she suffered due to her work as a moderator."
     }
    ],
-   "fetched_at": "2026-12-17T22:11:51.102Z",
+   "fetched_at": "2026-12-18T05:31:02.162Z",
    "source": "https://feeds.bbci.co.uk/news/world/rss.xml"
   },
   "sports-az": {
@@ -440,6 +440,12 @@
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNUJxSHluaXpoQ2JsYUZmUmxLcEI4NmpJZmx1VXVMcTRua3VxSVh0Q2ktbG1IWG9zbmtrbEtLV2V4N1IwUnJrQ1V5ak1BRGg0VmpEWUJTdUdsRENRUDlxYUFKSTNpUUZheWpsWURJSkhCSU95Mmc1M0RaLTA5VkhEM0FyQWtPMDZKblpkblFYNDdMeXF3WDNfcG5lQ0ZJQ0plWkE?oc=5",
      "date": "Mon, 14 Dec 2026 09:24:37 GMT",
      "summary": "Oregon State hosts Arizona State following Gory's 31-point game FOX Sports"
+    },
+    {
+     "title": "Arizona State hires Sean Brophy as offensive coordinator - ESPN",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYzNuMXNEOEQ3em9ZSWhscHFkUjJUZkZPRlRhRGExVDRWMlRWTS1ZUENORjNYb2ZzVDNwUHlERHlRSVRKejJOQnRHNDA0Ym9JZ1VxNUNadUlSUy1IYmlITml5b1BJOU9xdkJSc3I2TjBLYnd5TjZqNVQ4S3l5Y0pyQ3ExQ2JjLWRpNy1QdlNwMkxVQXJsTV84ZE1LNExXTnFmY2RScDBpUWRzX2NJNmRTUg?oc=5",
+     "date": "Tue, 15 Dec 2026 01:48:00 GMT",
+     "summary": "Arizona State hires Sean Brophy as offensive coordinator ESPN"
     },
     {
      "title": "More quarterbacks, more questions for Arizona Cardinals entering bye week - Arizona Daily Sun",
@@ -472,12 +478,6 @@
      "summary": "KPNX-TV Events - 2026 Hall of Fame Series Phoenix: Arizona vs Arkansas, SMU vs UNLV-Men 12News"
     },
     {
-     "title": "Arizona State hires new OC before facing UW Huskies in Independence Bowl - Seattle Sports",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQektEREE0Uk94eFdrbWxNaFR2ME1QcG1Eam8tMXEtX3pIb0NNd1dCZlpkZlg2YVZFRW1POGdLVElaLVZmT1d6c3BTMUFhRTgtZTdaZFk5b2FrS0dFODV1bFBGT3J5ZUhySFNfWEExNUFabWtacl9GM3hhZWpybEI3Qm5FTGVoM2ZXa0thV0otNV9rQ1dPYjJXM3RYZGgtRGNUd0NwSjF6NUM?oc=5",
-     "date": "Tue, 15 Dec 2026 17:53:28 GMT",
-     "summary": "Arizona State hires new OC before facing UW Huskies in Independence Bowl Seattle Sports"
-    },
-    {
      "title": "3-star QB from prestigious high school reportedly flips commitment from ASU to Cal - Arizona Sports",
      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQThncnZ1eld0Z2VDOGRsVXB3NE5CVjZfSzlPdHhKSnBra2FGb185eG95ZlZVbERkOU1CVElPSjM2S0lJN2w4em8ya2t3OG45cS0yTzNtQkxVd2hxRkZQcDJka1RzR3FOdnRNUWl2aFNHMzZlVy1iS2hJLVMyZDUwbVByZDdJaW80aXBLY055elhFUQ?oc=5",
      "date": "Fri, 11 Dec 2026 20:35:00 GMT",
@@ -496,10 +496,10 @@
      "summary": "Oregon State faces Arizona State following Gory's 31-point game FOX Sports"
     },
     {
-     "title": "Arizona State loses close one to Oregon State as Randy Bennett bested by former assistant - Arizona Sports",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOd09FNVJDWUxISUlVTEU1OXl0ZTljYi1SSHJPLV92SVlYMGkxMGd0RGlKVGdpemxoSFNpSzc3c1RpUHltUUo2YXMxMGxLX1Z1c2doMG9KeENYUVRYa0kza0hTakZVZEZQckpITDlkWUxrMGZWOW1nOTBZQ1lnd3Rodi01OFlVWjRSZjVobWRBUjNyVExLeE5R?oc=5",
-     "date": "Tue, 15 Dec 2026 06:26:36 GMT",
-     "summary": "Arizona State loses close one to Oregon State as Randy Bennett bested by former assistant Arizona Sports"
+     "title": "What has ASU done in the transfer portal? - Arizona Sports",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPem90M29VQUFnM1NrVENZY3V1cFVrLVlWT0s0SUlsaHBSaFBLNDZCZkxObmlLVjBkeFBXY05KX0NxZy0tZnhGNHdEeHViRjQ1TWNHY3c3MmgwRXFwc1BfQUdkMzFpVzdsRUw2Rnd1RTY5aEVKRDkxcU9iaVdKMjgxS3FFQlVHejU5?oc=5",
+     "date": "Tue, 15 Dec 2026 00:10:00 GMT",
+     "summary": "What has ASU done in the transfer portal? Arizona Sports"
     },
     {
      "title": "Cardinals Face New QB Dilemma After Major NFL Draft Announcement - Yahoo Sports",
@@ -508,10 +508,10 @@
      "summary": "Cardinals Face New QB Dilemma After Major NFL Draft Announcement Yahoo Sports"
     },
     {
-     "title": "What has ASU done in the transfer portal? - Arizona Sports",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPem90M29VQUFnM1NrVENZY3V1cFVrLVlWT0s0SUlsaHBSaFBLNDZCZkxObmlLVjBkeFBXY05KX0NxZy0tZnhGNHdEeHViRjQ1TWNHY3c3MmgwRXFwc1BfQUdkMzFpVzdsRUw2Rnd1RTY5aEVKRDkxcU9iaVdKMjgxS3FFQlVHejU5?oc=5",
-     "date": "Tue, 15 Dec 2026 00:10:00 GMT",
-     "summary": "What has ASU done in the transfer portal? Arizona Sports"
+     "title": "Arizona State makes Sean Brophy offensive coordinator hiring official - Arizona Sports",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQ3VrLV9FNEZXQkh0RlFXdzZpdVl0RlAyY0tDUlJmMnFDWDVIMnhHdWJmUWhGNkdFaDNra3I5c2hSNGhibF8xc2p0RDl5V0FmOUlSUWMyYkx0dDJWUm5INzk1YjZUM3d5eGJuVjJiMUxWV19LbE1FdC1IY043a2tsVVc3ZkJpME5VUUFXUXg4OXpNbWcwTVJwSTMwYldxUF9aeHFCblkwby1YZHFWbXR3UGk3dWd0Mkc0MzRXS29MWQ?oc=5",
+     "date": "Tue, 15 Dec 2026 00:01:05 GMT",
+     "summary": "Arizona State makes Sean Brophy offensive coordinator hiring official Arizona Sports"
     },
     {
      "title": "Washington State 2026 Spring Opponent Outlook: Arizona Wildcats - Yahoo Sports",
@@ -520,10 +520,10 @@
      "summary": "Washington State 2026 Spring Opponent Outlook: Arizona Wildcats Yahoo Sports"
     },
     {
-     "title": "Owen Long reportedly re-signs with ASU for 2027 - Arizona Sports",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONUl4ZW4tUTJWdHFTbmtzTzZHRGZ1UkJ1R1hGX2VmcGZpVWdtaGdFd05XY1lFRDFmazhFTUJfNEw1anV2ajM2V1plbF9WbVh5cjBQQUNMSzVDbkZuRW5FM1VPZU02Y0x4WHRHb19RNWR5ZzNXZGhEZWhqcERNUm9xOGxRZw?oc=5",
-     "date": "Sun, 13 Dec 2026 23:47:31 GMT",
-     "summary": "Owen Long reportedly re-signs with ASU for 2027 Arizona Sports"
+     "title": "Arizona State loses close one to Oregon State as Randy Bennett bested by former assistant - Arizona Sports",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOd09FNVJDWUxISUlVTEU1OXl0ZTljYi1SSHJPLV92SVlYMGkxMGd0RGlKVGdpemxoSFNpSzc3c1RpUHltUUo2YXMxMGxLX1Z1c2doMG9KeENYUVRYa0kza0hTakZVZEZQckpITDlkWUxrMGZWOW1nOTBZQ1lnd3Rodi01OFlVWjRSZjVobWRBUjNyVExLeE5R?oc=5",
+     "date": "Tue, 15 Dec 2026 06:26:36 GMT",
+     "summary": "Arizona State loses close one to Oregon State as Randy Bennett bested by former assistant Arizona Sports"
     },
     {
      "title": "Football commit flips to Cal days after signing with Arizona State - Yahoo Sports",
@@ -532,16 +532,22 @@
      "summary": "Football commit flips to Cal days after signing with Arizona State Yahoo Sports"
     },
     {
+     "title": "Owen Long reportedly re-signs with ASU for 2027 - Arizona Sports",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONUl4ZW4tUTJWdHFTbmtzTzZHRGZ1UkJ1R1hGX2VmcGZpVWdtaGdFd05XY1lFRDFmazhFTUJfNEw1anV2ajM2V1plbF9WbVh5cjBQQUNMSzVDbkZuRW5FM1VPZU02Y0x4WHRHb19RNWR5ZzNXZGhEZWhqcERNUm9xOGxRZw?oc=5",
+     "date": "Sun, 13 Dec 2026 23:47:31 GMT",
+     "summary": "Owen Long reportedly re-signs with ASU for 2027 Arizona Sports"
+    },
+    {
      "title": "Jake Fette, Cardae Mack explain why decisions to stay at ASU were a ‘no-brainer’ - Arizona Sports",
      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNzluNHBwYmRKVS1QWl9iR19Tekk0VE9hd2dTRTE2aUVXcFNZYlFLVzRwSS1UTWo1eVVfV25ZMEFlLTZLUFBtZUZmdUcxekpxbnVxLXUzeUg3d3ZUWUJkZjR5c3pNRC16QndqZGNzdHlDREVPcHNoWmx3cEpWMzZRU2NPaGxWeTBCX2lfU1VpbmNXUWc?oc=5",
      "date": "Tue, 15 Dec 2026 20:59:03 GMT",
      "summary": "Jake Fette, Cardae Mack explain why decisions to stay at ASU were a ‘no-brainer’ Arizona Sports"
     },
     {
-     "title": "Running It Back: Arizona State Star Outside Hitter Returning for 2026-27 Season - Yahoo Sports",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObW9jQ1VPTWZPWVBUc1V3eFlTdy02U0t3Z1FNV09kVXE3SzBITEN0TEVQbWxzSXZ5bHNwbG5TTHpMRmtTZlBVdFhucmpmMlEyek1OcVVSS0tsMGRkcEVGVHRBR2xQeW14cEF6NU0yMnZGbTlKVUtINk1QVFdBYzZMZmVOUTZ5QU9hUS05RUtibl9XYnl5U0NNZ2xkcw?oc=5",
-     "date": "Thu, 17 Dec 2026 00:23:00 GMT",
-     "summary": "Running It Back: Arizona State Star Outside Hitter Returning for 2026-27 Season Yahoo Sports"
+     "title": "Eagles Can Officially Place Drew Mestemaker on NFL Draft Board - Yahoo Sports",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQODBoemIzem8wRHotdk5ILWlabFZyS2pxUWRlTWRqRzduSE8zdGVuSVV2V3EzX0kyMzRrOWlZTS15V0NnYkNXb000OUx0NmY1OG9jMlc5eGFqOE1iQ1lUem5QOEZmSnYwTXVaMkVMMmp3bVZLZWIzX3NoZ0x5VEVTYXdRbVV5NVMzbkp2dUNmLWMzX0RYaUpz?oc=5",
+     "date": "Sat, 12 Dec 2026 17:36:41 GMT",
+     "summary": "Eagles Can Officially Place Drew Mestemaker on NFL Draft Board Yahoo Sports"
     },
     {
      "title": "Arizona State hires Sean Brophy as offensive coordinator under Kenny Dillingham - www.yourvalley.net",
@@ -550,31 +556,25 @@
      "summary": "Arizona State hires Sean Brophy as offensive coordinator under Kenny Dillingham www.yourvalley.net"
     },
     {
+     "title": "Talented freshman duo said return to ASU football was a 'no-brainer' - azcentral.com and The Arizona Republic",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNV0pXNmhPM29KVDlqNDczWXJHcnBQd1pRQ09zdFBObWVCYjRQcjNFcWJxa3dKLTdyZlVQMng4OFNiSFdNNVE4ZC1xak84SERjajdoc0Y0bnJTLUdjY284S3NZeEhOTmluQ2FORm9pZ2tRajhvc2xEOS1ydWZXT0dzcDFsTnhVUHJqYmFpSGF5OE1pMkVHSzUtTlJmdUx1NG42ZjFUMHZrSWhBaGN5Mlg4aUVNcTdvWU5vNkc2cnJoejlGQXQ5QndNZlN0Y3FiWXdOckE?oc=5",
+     "date": "Tue, 15 Dec 2026 22:52:00 GMT",
+     "summary": "Talented freshman duo said return to ASU football was a 'no-brainer' azcentral.com and The Arizona Republic"
+    },
+    {
      "title": "QB Jaden Jefferson Flips His Commitment from Arizona State to Cal - Yahoo Sports",
      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVDB1czRhWFlWcEZsVnVqdTRkb1Z0QXlrNnZqTGJqOGdlR19iSFduUmZxbVM4ZHVaVVpIcjRyQ21LQ3JjRXVzNGtHdWE1SExjWnhjdVJ0elgzOXFpZ2hLQmdVN3ZkRFpkTk9aUGp2UkRLZkVpc2xwSHhZRXVGWWIwajBMSUZTMmxPbUEzUUdIWFFZOHE5V0s2ZlFwcmlYTjFmRmdV?oc=5",
      "date": "Sat, 12 Dec 2026 01:17:00 GMT",
      "summary": "QB Jaden Jefferson Flips His Commitment from Arizona State to Cal Yahoo Sports"
     },
     {
-     "title": "State Farm Stadium will be a host for Concacaf 2027 Gold Cup games - Arizona Sports",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPemxvempWMV9oVlFwb0FVZXctbVhIVDV0TkJGdV9idUxTMVJaMXdSMnNBYk5YS0pJZnJyM1JGdlhZOVRDU3J2WnE0dGk0enBIUDhCWjhTaklOSkwwOVV3bUFJNTdydHJWaUhnZlBseGNZRF9pSTFBZkZfSUhBRWJKb2kwUUptOXFzMnVHOWpyMkNmaW4z?oc=5",
-     "date": "Thu, 10 Dec 2026 23:16:40 GMT",
-     "summary": "State Farm Stadium will be a host for Concacaf 2027 Gold Cup games Arizona Sports"
-    },
-    {
      "title": "Here's why Arizona State men's basketball needs a win at Oregon State - azcentral.com and The Arizona Republic",
      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSTBVZDdPLWhQWXhWQTJ5MnBJckVBMG5uRXlKeGZodFM0QjRyWWlSR1lBYndvTkZvTEs2RF9MLXhmcG53RWpySVlNTTkxcWFTem1hM0M2SkIxQVJJdVd6aURzVjdmV3JLVjZ5UFByZHh6Z2I0MF9wekgzQ0pRLW5od2lHWGFIUDRPc1BtZEZodGxyZXNsYkNlellEVEtQaEFyeWlpaWF0bUtrSEMzaGhCT1NGWUJTTk1kN2ZzOUZB?oc=5",
      "date": "Fri, 11 Dec 2026 15:51:33 GMT",
      "summary": "Here's why Arizona State men's basketball needs a win at Oregon State azcentral.com and The Arizona Republic"
-    },
-    {
-     "title": "NAU ROUNDUP: Women's tennis announce 2027 spring schedule - Arizona Daily Sun",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSU1GVnR6dTRMcHFRbzNQcWlYdEJjZzd2eEpMU1Vnc01KZThZVDVKYkE4Y2FOamlxamJJNXZDRE5laFVQNnFvMUZMWDJUclJDcHpKbkRRSnVabVRicXExUjZnUVY4bl84YlhRa2dkWTlweGptRkl2WDlBd1c3VUpJQXlHaXRlaWVXdTZSYUtVWC0xZ3lpelVJWlUzTWxaYXVrcTBzZ05aOHY0MlZPOVVuUHEyWXh0cjFKOUJvNzVkdXo0MXdLeF93ajhERG1fM2ZmeW90SnQ3UzA?oc=5",
-     "date": "Mon, 14 Dec 2026 18:30:00 GMT",
-     "summary": "NAU ROUNDUP: Women's tennis announce 2027 spring schedule Arizona Daily Sun"
     }
    ],
-   "fetched_at": "2026-12-17T22:11:51.102Z",
+   "fetched_at": "2026-12-18T05:31:02.162Z",
    "source": "https://news.google.com/rss/search?q=%28Arizona%20Diamondbacks%29%20OR%20%28Arizona%20Cardinals%29%20OR%20%28Phoenix%20Suns%29%20OR%20%28Arizona%20Wildcats%29%20OR%20%28Arizona%20State%20Sun%20Devils%29%20when%3A7d&hl=en-US&gl=US&ceid=US:en"
   },
   "sports-national": {
@@ -731,10 +731,31 @@
     }
    ],
    "fetched_at": "2026-12-17T22:11:51.102Z",
-   "source": "https://news.google.com/rss/headlines/section/topic/SPORTS?hl=en-US&gl=US&ceid=US:en"
+   "source": "https://news.google.com/rss/headlines/section/topic/SPORTS?hl=en-US&gl=US&ceid=US:en",
+   "last_fetch_attempt": "2026-12-18T05:31:02.162Z",
+   "last_fetch_error": "HTTP 429",
+   "stale": true
   },
   "native-ict": {
    "items": [
+    {
+     "title": "Pat Vegas of Redbone dies at 85",
+     "link": "https://ictnews.org/obituaries/pat-vegas-of-redbone-dies-at-85/",
+     "date": "Thu, 17 Dec 2026 23:35:51 +0000",
+     "summary": "Pat Vegas receiving an award at the Hard Rock. (Sandra Hale Schulman/Special to ICT) \" data-large-file=\"https://ictnews.org/wp-content/uploads/2026/12/ICT-Cover-Photos_Art-2-1024x576.png\" /> The pioneering rock band member brought Indigenous music, style and dance to the mainstream The post Pat Vegas of Redbone dies at 85 appeared first on ICT ."
+    },
+    {
+     "title": "Building Canada Strong Act will become law",
+     "link": "https://ictnews.org/news/canada/building-canada-strong-act-will-become-law/",
+     "date": "Thu, 17 Dec 2026 23:21:40 +0000",
+     "summary": "Canadian Prime Minister Mark Carney holds a press conference following the First Ministers Meeting on Friday, March 21, 2025, two days before formally setting a national “snap election” for April 28, 2025. \" data-image-caption=\" Canadian Prime Minister Mark Carney holds a press conference following the First Ministers Meeting on Friday, March 21, 2025, two days before formally setting a national “…"
+    },
+    {
+     "title": "Nevada casinos, regulators bet on SCOTUS in Kalshi, Crypto.com case",
+     "link": "https://ictnews.org/news/nevada-casinos-regulators-bet-on-scotus-in-kalshi-crypto-com-case/",
+     "date": "Thu, 17 Dec 2026 23:00:00 +0000",
+     "summary": "An ad for the prediction market app Kalshi is displayed on a mobile phone Thursday, April 16, 2026, in Chicago. (AP Photo/Erin Hooley) \" data-large-file=\"https://ictnews.org/wp-content/uploads/2026/09/AP26106744682862-1024x683.jpg\" /> Federal appeals courts have weighed in, with the Sixth and Fourth Circuits joining the Ninth in ruling in favor of letting states and tribes enforce their gaming law…"
+    },
     {
      "title": "Late push to make Ocmulgee Mounds Georgia’s first national park gains traction",
      "link": "https://ictnews.org/news/late-push-to-make-ocmulgee-mounds-georgias-first-national-park-gains-traction/",
@@ -776,27 +797,9 @@
      "link": "https://ictnews.org/news/california-urges-colorado-river-settlement-for-arizona-tribes/",
      "date": "Tue, 15 Dec 2026 11:00:00 +0000",
      "summary": "Lake Powell and the surrounding canyons are pictured from Alstrom Point, in southern Utah, on Wednesday, Nov. 11, 2026. (Photo by Spenser Heaps for Utah News Dispatch) \" data-large-file=\"https://ictnews.org/wp-content/uploads/2026/12/Lake-Powell-sunset-1024x683.jpg\" /> Under the deal, more than $1.7 billion would be set aside for a water pipeline from Lake Powell, guaranteeing the three tribes acc…"
-    },
-    {
-     "title": "New Mexico State Land Office enables pueblos to enforce oil and gas prohibitions near Chaco Canyon",
-     "link": "https://ictnews.org/news/new-mexico-state-land-office-enables-pueblos-to-enforce-oil-and-gas-prohibitions-near-chaco-canyon/",
-     "date": "Tue, 15 Dec 2026 01:00:00 +0000",
-     "summary": "Outgoing New Mexico Land Commissioner Stephanie Garcia Richard on Dec. 7, 2026, joined Zuni Pueblo Gov. Arden Kucate to announce an agreement with nine New Mexico pueblos to ensure prohibitions on oil and gas production on state lands near Chaco Canyon remain in effect for years to come. (Photo courtesy State Land Office) \" data-large-file=\"https://ictnews.org/wp-content/uploads/2026/12/statelando…"
-    },
-    {
-     "title": "“In Hawaiʻi, Limu Is More Than Seaweed. It’s a Love Letter to Community”",
-     "link": "https://ictnews.org/news/in-hawai%ca%bbi-limu-is-more-than-seaweed-its-a-love-letter-to-community/",
-     "date": "Mon, 14 Dec 2026 21:15:12 +0000",
-     "summary": "Seaweeds in Maunalua Bay: endemic limu ʻalani (left) and invasive gorilla ogo (right). (Credit: Gaea Cabico) \" data-large-file=\"https://ictnews.org/wp-content/uploads/2026/12/Seaweeds-Hawaii-1024x538.png\" /> Hawaiʻi’s native seaweed once linked island communities to their coasts. A grassroots restoration movement is reweaving those ties and reviving traditional knowledge. The post “In Hawaiʻi, Lim…"
-    },
-    {
-     "title": "Standing up for Native children",
-     "link": "https://ictnews.org/news/standing-up-for-native-children/",
-     "date": "Mon, 14 Dec 2026 11:00:00 +0000",
-     "summary": "Participants of the Memorial March to Honor Lost Children held Nov. 25, 2026, walk walk down a hill in Sioux City, Iowa. The march is meant to honor Native children lost in state foster care systems across the country. (Kevin Abourezk / ICT) \" data-large-file=\"https://ictnews.org/wp-content/uploads/2026/12/Main-photo-1024x683.jpg\" /> Marchers in Iowa, national organizations, lawyers keep spotlight…"
     }
    ],
-   "fetched_at": "2026-12-17T22:11:51.102Z",
+   "fetched_at": "2026-12-18T05:31:02.162Z",
    "source": "https://ictnews.org/feed"
   },
   "native-nations": {
@@ -953,7 +956,10 @@
     }
    ],
    "fetched_at": "2026-12-17T22:11:51.102Z",
-   "source": "https://news.google.com/rss/search?q=%22Navajo%20Nation%22%20OR%20%22Hopi%20Tribe%22%20OR%20%22Yavapai-Apache%22%20when%3A14d&hl=en-US&gl=US&ceid=US:en"
+   "source": "https://news.google.com/rss/search?q=%22Navajo%20Nation%22%20OR%20%22Hopi%20Tribe%22%20OR%20%22Yavapai-Apache%22%20when%3A14d&hl=en-US&gl=US&ceid=US:en",
+   "last_fetch_attempt": "2026-12-18T05:31:02.162Z",
+   "last_fetch_error": "HTTP 429",
+   "stale": true
   }
  }
 }
