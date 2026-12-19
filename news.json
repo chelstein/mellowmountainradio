@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T17:12:33.451Z",
+ "updated": "2026-12-19T21:25:58.027Z",
  "feeds": {
   "news-local": {
    "items": [
@@ -36,7 +36,7 @@
    ],
    "fetched_at": "2026-11-30T08:35:27.856Z",
    "source": "https://www.redrocknews.com/feed/",
-   "last_fetch_attempt": "2026-12-19T17:12:33.451Z",
+   "last_fetch_attempt": "2026-12-19T21:25:58.027Z",
    "last_fetch_error": "HTTP 404",
    "stale": true
   },
@@ -195,12 +195,18 @@
    ],
    "fetched_at": "2026-12-16T21:10:01.258Z",
    "source": "https://azdailysun.com/search/?f=rss&t=article&c=news&l=25",
-   "last_fetch_attempt": "2026-12-19T17:12:33.451Z",
+   "last_fetch_attempt": "2026-12-19T21:25:58.027Z",
    "last_fetch_error": "HTTP 429",
    "stale": true
   },
   "news-national": {
    "items": [
+    {
+     "title": "Rubio says Somali refugees are a 'threat,' moves to deport thousands",
+     "link": "https://www.npr.org/2026/12/19/nx-s1-6086253/rubio-somali-refugees-threat",
+     "date": "Sat, 19 Dec 2026 16:00:36 -0500",
+     "summary": "Secretary of State Marco Rubio issued an order that labeled a cohort of Somali refugees in the U.S. as a foreign policy threat. The move targets more than 4,400 Somali nationals for deportation."
+    },
     {
      "title": "As in-laws take their property, these widows have no time to mourn",
      "link": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
@@ -254,15 +260,9 @@
      "link": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
      "date": "Fri, 18 Dec 2026 09:15:36 -0500",
      "summary": "A longtime air traffic controller alleges the FAA's rushed implementation of a new AI-enhanced software system puts air travelers at risk. The whistleblower went public in a letter to Congress today."
-    },
-    {
-     "title": "'Artificial,' ChatGPT's origin story, is the year's funniest horror or scariest comedy",
-     "link": "https://www.npr.org/2026/12/18/nx-s1-6078300/artificial-review-ai-chatgpt",
-     "date": "Fri, 18 Dec 2026 09:01:47 -0500",
-     "summary": "Luca Guadagnino's film shrewdly packages this AI tale as a tech-bro frat-house comedy — replete with coding, gaming, trash talk and testosterone."
     }
    ],
-   "fetched_at": "2026-12-19T17:12:33.451Z",
+   "fetched_at": "2026-12-19T21:25:58.027Z",
    "source": "https://feeds.npr.org/1001/rss.xml"
   },
   "news-world": {
@@ -270,8 +270,14 @@
     {
      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
      "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-     "date": "Sat, 19 Dec 2026 16:20:25 GMT",
+     "date": "Sat, 19 Dec 2026 17:22:40 GMT",
      "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine."
+    },
+    {
+     "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+     "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+     "date": "Sat, 19 Dec 2026 19:12:38 GMT",
+     "summary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies."
     },
     {
      "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
@@ -280,10 +286,34 @@
      "summary": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences."
     },
     {
-     "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-     "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 18 Dec 2026 23:54:54 GMT",
-     "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing."
+     "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+     "link": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
+     "date": "Sat, 19 Dec 2026 19:07:20 GMT",
+     "summary": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days."
+    },
+    {
+     "title": "US says thousands of Somali refugees could be deported",
+     "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+     "date": "Sat, 19 Dec 2026 07:27:23 GMT",
+     "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US."
+    },
+    {
+     "title": "Fiji extends state of disaster as El Niño fuels severe drought",
+     "link": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
+     "date": "Sat, 19 Dec 2026 04:47:47 GMT",
+     "summary": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels."
+    },
+    {
+     "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
+     "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+     "date": "Sat, 19 Dec 2026 12:37:58 GMT",
+     "summary": "Cinemas in several Chinese cities have also pulled advance screenings."
+    },
+    {
+     "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+     "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+     "date": "Sat, 19 Dec 2026 20:38:17 GMT",
+     "summary": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife."
     },
     {
      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
@@ -298,70 +328,16 @@
      "summary": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\"."
     },
     {
-     "title": "US says thousands of Somali refugees could be deported",
-     "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-     "date": "Sat, 19 Dec 2026 07:27:23 GMT",
-     "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US."
-    },
-    {
-     "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
-     "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-     "date": "Sat, 19 Dec 2026 12:37:58 GMT",
-     "summary": "Cinemas in several Chinese cities have also pulled advance screenings."
-    },
-    {
-     "title": "Fiji extends state of disaster as El Niño fuels severe drought",
-     "link": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
-     "date": "Sat, 19 Dec 2026 04:47:47 GMT",
-     "summary": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels."
-    },
-    {
-     "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-     "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 18 Dec 2026 19:55:02 GMT",
-     "summary": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\"."
-    },
-    {
      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal",
      "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
      "date": "Sat, 19 Dec 2026 00:12:39 GMT",
      "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture."
     },
     {
-     "title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
-     "link": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
-     "date": "Sat, 19 Dec 2026 03:33:24 GMT",
-     "summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case."
-    },
-    {
      "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
      "link": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss",
      "date": "Sat, 19 Dec 2026 01:13:58 GMT",
      "summary": "Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child."
-    },
-    {
-     "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
-     "link": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
-     "date": "Sat, 19 Dec 2026 03:10:23 GMT",
-     "summary": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace."
-    },
-    {
-     "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
-     "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-     "date": "Sat, 19 Dec 2026 00:33:50 GMT",
-     "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack."
-    },
-    {
-     "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
-     "link": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 18 Dec 2026 19:57:35 GMT",
-     "summary": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate."
-    },
-    {
-     "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
-     "link": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
-     "date": "Fri, 18 Dec 2026 21:18:24 GMT",
-     "summary": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024."
     },
     {
      "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
@@ -416,18 +392,24 @@
      "link": "https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_medium=RSS&at_campaign=rss",
      "date": "Sat, 19 Dec 2026 00:01:55 GMT",
      "summary": "The 10-year-old in a strict boarding school in a remote village of Ladakh struggles to write to his Spanish sponsors."
+    },
+    {
+     "title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
+     "link": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
+     "date": "Sat, 19 Dec 2026 03:33:24 GMT",
+     "summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case."
     }
    ],
-   "fetched_at": "2026-12-19T17:12:33.451Z",
+   "fetched_at": "2026-12-19T21:25:58.027Z",
    "source": "https://feeds.bbci.co.uk/news/world/rss.xml"
   },
   "sports-az": {
    "items": [
     {
-     "title": "Steve Nash, Bob Brenly among Arizona Sports Hall of Fame’s newest class - Arizona Sports",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMTdMYlRXREZmb0lLZXdkWE5Od2N0QWQ0THBtY2ItV194RUdNSW95NFFUVVVLVUNfSlhRM29YaldZcHNaY0oxcHFmTFdsVW45WC11ZmNYUFN5RjY3dTgxNERIX2tUeTV5VVRTWnh6WW81cXpBWXNWTmJSdFNwc0E3VXVVaFBDaFpUX1Z2WXVsZ01TNTdSVWFneVJhSQ?oc=5",
-     "date": "Tue, 15 Dec 2026 19:33:38 GMT",
-     "summary": "Steve Nash, Bob Brenly among Arizona Sports Hall of Fame’s newest class Arizona Sports"
+     "title": "State Farm Stadium roof expected to be open for Cardinals’ game vs. Jets - Arizona Sports",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSWJsQ1ZPVmZ1YUJ3U1RmQWpTLThuWVRKUnpaeTQzZWprZE1SMXJEaGVWdm1DcEpKdHhESFRBOWhFdVZxSmdvdkVxU3FLcm5jc3V0TDdPY3d3UW9VcEZBcmMzRHNnZmpQUllvcDBrLW1jUHlfRFI0bEpzWnYyR3RxQ3VpbW5NXzJuRDlQLXdmZWZOb0I4NU9vM082dnNsdVQ4V3kzNWZWS2lHRkFzb1pIMW1hQkJnV3ZtNFE?oc=5",
+     "date": "Sat, 19 Dec 2026 19:51:54 GMT",
+     "summary": "State Farm Stadium roof expected to be open for Cardinals’ game vs. Jets Arizona Sports"
     },
     {
      "title": "Oregon State hosts Arizona State following Gory's 31-point game - FOX Sports",
@@ -436,10 +418,10 @@
      "summary": "Oregon State hosts Arizona State following Gory's 31-point game FOX Sports"
     },
     {
-     "title": "AZ Digest. Phoenix Rising FC signs defender with MLS experience - Yahoo Sports",
+     "title": "AZ Digest. Grand Canyon falls in closing seconds to No. 7 Florida - Yahoo Sports",
      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVHdNWDZaOXFldVV4ZENNX21vWlRCTmVzcUxKa3FmNGktUmh3WDQ2X19ERDlIR3hqTENIV2VNV3pjcHcwelBsY1BwWDVFOVBvRVkzNXY4QnFSX0luWmFUdHZVT0NwRFFzNElWSFZxbWs2U3FNRFgxQnZSQ2oxLVN3OC14ZzZYOWdvQjEtaURvYkQ?oc=5",
      "date": "Mon, 14 Dec 2026 21:24:33 GMT",
-     "summary": "AZ Digest. Phoenix Rising FC signs defender with MLS experience Yahoo Sports"
+     "summary": "AZ Digest. Grand Canyon falls in closing seconds to No. 7 Florida Yahoo Sports"
     },
     {
      "title": "Sun Devils face old Pac-12 rival Washington in Independence Bowl - Axios",
@@ -514,6 +496,12 @@
      "summary": "ASU faces Quad 1 test at Oregon State, a team familiar to both Randy Bennett and Pac-12 fans Arizona Sports"
     },
     {
+     "title": "ASU's Raiden Vines-Bright set for more targets with Reed Harris to NFL - Arizona Sports",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNX1Y3LVZzUy1YV3ZtWUpXcW1OeG5TYnZxYkNwSF9SSHBzSkV0ZUxCYmw1Und6dThRdW1UU0xScmY2YzVLa1NEOVFCcTJVREZ2WnFkRDlJNDBRTzl5dkNJUjRmX3ZaNGV4VUFWTFBYSkplOG9RdFFmSG1DMmZXWkRnRG5uai0xMFFqd19ZaDdMQlpCOC1FdHZ2Wlh3?oc=5",
+     "date": "Sat, 19 Dec 2026 15:56:44 GMT",
+     "summary": "ASU's Raiden Vines-Bright set for more targets with Reed Harris to NFL Arizona Sports"
+    },
+    {
      "title": "Owen Long reportedly re-signs with ASU for 2027 - Arizona Sports",
      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONUl4ZW4tUTJWdHFTbmtzTzZHRGZ1UkJ1R1hGX2VmcGZpVWdtaGdFd05XY1lFRDFmazhFTUJfNEw1anV2ajM2V1plbF9WbVh5cjBQQUNMSzVDbkZuRW5FM1VPZU02Y0x4WHRHb19RNWR5ZzNXZGhEZWhqcERNUm9xOGxRZw?oc=5",
      "date": "Sun, 13 Dec 2026 23:47:31 GMT",
@@ -532,12 +520,6 @@
      "summary": "Jordyn Tyson and Tetairoa McMillan trade touchdowns in Saints-Panthers matchup Arizona Sports"
     },
     {
-     "title": "ASU's Raiden Vines-Bright set for more targets with Reed Harris to NFL - Arizona Sports",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNX1Y3LVZzUy1YV3ZtWUpXcW1OeG5TYnZxYkNwSF9SSHBzSkV0ZUxCYmw1Und6dThRdW1UU0xScmY2YzVLa1NEOVFCcTJVREZ2WnFkRDlJNDBRTzl5dkNJUjRmX3ZaNGV4VUFWTFBYSkplOG9RdFFmSG1DMmZXWkRnRG5uai0xMFFqd19ZaDdMQlpCOC1FdHZ2Wlh3?oc=5",
-     "date": "Sat, 19 Dec 2026 15:56:44 GMT",
-     "summary": "ASU's Raiden Vines-Bright set for more targets with Reed Harris to NFL Arizona Sports"
-    },
-    {
      "title": "Dillon Brooks ruled out due to left knee injury vs. Bucks - Arizona Sports",
      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSUd6dWFjSENPRzVJS0FTRWg2RUJPOFE5UWNYUU1rcFNNX0l3dHZDR0lRSllFLUZRY0xCN0pDZ2FaUDczUmc4RnMwN0ZEb0QxYWQydGJlbkxDdHpMNzRRMzlMc2ptZmx4V2tNSW9XbmtzeGpYX2ZrRzZpWjdSZ2JTdg?oc=5",
      "date": "Sat, 19 Dec 2026 02:25:00 GMT",
@@ -550,16 +532,16 @@
      "summary": "KPNX-TV Events - 2026 Hall of Fame Series Phoenix: Arizona vs Arkansas, SMU vs UNLV-Men 12News"
     },
     {
-     "title": "Mel Kiper Jr. favorite, Arizona State star Reed Harris declares for 2027 NFL Draft - Yahoo Sports",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaGdJQmFMeFdUbEx3N2FUaHNLZFpoc1h6ZThMMkZWSzJQc2U0Yjg3U29nZ1BiajA1NEJPcmprX0NJMzJ4VVpmek9LT000Vkd5U0cyLUhDLVFxUEZGakxFV0R3ak9XT3FtNlVkYUlNa3o3bzlURVhqcTk1cDNUZWxiNVBQV2RxME01UVE?oc=5",
-     "date": "Sat, 19 Dec 2026 00:08:00 GMT",
-     "summary": "Mel Kiper Jr. favorite, Arizona State star Reed Harris declares for 2027 NFL Draft Yahoo Sports"
-    },
-    {
      "title": "Michigan meeting report was a ‘nothing burger,’ but Kenny Dillingham hopes stories like it keep coming - Arizona Sports",
      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMEJSTzk0ejFKVXNScmtCODg1ZlNwck1MUHg5NW1ZVzdnTnhzdTVNTEh2Ym80Q3liWEwxRy1HazBkTGNzaVNMU3N0WmJqRnNmUVRrTEJpb2V2SWJ0aGZZaG81dzVOdFNlYmo0aUNVbFZxZ3MzRm9OcFptYXpJYS1fVkdUWXVTVTB2b0tMVWQ0cXVfUGRsRVdwOUN3NHBoN1k?oc=5",
      "date": "Fri, 18 Dec 2026 21:29:19 GMT",
      "summary": "Michigan meeting report was a ‘nothing burger,’ but Kenny Dillingham hopes stories like it keep coming Arizona Sports"
+    },
+    {
+     "title": "Mel Kiper Jr. favorite, Arizona State star Reed Harris declares for 2027 NFL Draft - Yahoo Sports",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaGdJQmFMeFdUbEx3N2FUaHNLZFpoc1h6ZThMMkZWSzJQc2U0Yjg3U29nZ1BiajA1NEJPcmprX0NJMzJ4VVpmek9LT000Vkd5U0cyLUhDLVFxUEZGakxFV0R3ak9XT3FtNlVkYUlNa3o3bzlURVhqcTk1cDNUZWxiNVBQV2RxME01UVE?oc=5",
+     "date": "Sat, 19 Dec 2026 00:08:00 GMT",
+     "summary": "Mel Kiper Jr. favorite, Arizona State star Reed Harris declares for 2027 NFL Draft Yahoo Sports"
     },
     {
      "title": "Arizona State hires Sean Brophy as offensive coordinator under Kenny Dillingham - www.yourvalley.net",
@@ -568,13 +550,13 @@
      "summary": "Arizona State hires Sean Brophy as offensive coordinator under Kenny Dillingham www.yourvalley.net"
     },
     {
-     "title": "Eagles Can Officially Place Drew Mestemaker on NFL Draft Board - Yahoo Sports",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQODBoemIzem8wRHotdk5ILWlabFZyS2pxUWRlTWRqRzduSE8zdGVuSVV2V3EzX0kyMzRrOWlZTS15V0NnYkNXb000OUx0NmY1OG9jMlc5eGFqOE1iQ1lUem5QOEZmSnYwTXVaMkVMMmp3bVZLZWIzX3NoZ0x5VEVTYXdRbVV5NVMzbkp2dUNmLWMzX0RYaUpz?oc=5",
-     "date": "Sat, 12 Dec 2026 17:36:41 GMT",
-     "summary": "Eagles Can Officially Place Drew Mestemaker on NFL Draft Board Yahoo Sports"
+     "title": "Arizona Cardinals | Football, History, & Notable Players - Britannica",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9zcDdTUWdTZlU5bVRaTEdRMWs5VVBTLU9yODVqR1J1VG9Ra3JhYlo0dGU0Y1k2dk9TZ1o2Y1JJemN1aFVPMUtDZ3Flc2IxMl85RWZ0QmxkTi1GZWJ2WEtr?oc=5",
+     "date": "Wed, 16 Dec 2026 08:00:00 GMT",
+     "summary": "Arizona Cardinals | Football, History, & Notable Players Britannica"
     }
    ],
-   "fetched_at": "2026-12-19T17:12:33.451Z",
+   "fetched_at": "2026-12-19T21:25:58.027Z",
    "source": "https://news.google.com/rss/search?q=%28Arizona%20Diamondbacks%29%20OR%20%28Arizona%20Cardinals%29%20OR%20%28Phoenix%20Suns%29%20OR%20%28Arizona%20Wildcats%29%20OR%20%28Arizona%20State%20Sun%20Devils%29%20when%3A7d&hl=en-US&gl=US&ceid=US:en"
   },
   "sports-national": {
@@ -731,7 +713,10 @@
     }
    ],
    "fetched_at": "2026-12-19T17:12:33.451Z",
-   "source": "https://news.google.com/rss/headlines/section/topic/SPORTS?hl=en-US&gl=US&ceid=US:en"
+   "source": "https://news.google.com/rss/headlines/section/topic/SPORTS?hl=en-US&gl=US&ceid=US:en",
+   "last_fetch_attempt": "2026-12-19T21:25:58.027Z",
+   "last_fetch_error": "HTTP 429",
+   "stale": true
   },
   "native-ict": {
    "items": [
@@ -796,7 +781,7 @@
      "summary": "Nevada Sen. Catherine Cortez Masto is announced as chair of the Senate Committee of Indian Affairs on December 16, 2026. Cortez Masto is pictured here with other congressional members during a Senate Committee of Indian Affairs hearing on December 12, 2018. (Jourdan Bennett-Begaye/ICT, file) \" data-large-file=\"https://ictnews.org/wp-content/uploads/2026/12/IMG_6128-1024x642.jpg\" /> Sen. Catherine …"
     }
    ],
-   "fetched_at": "2026-12-19T17:12:33.451Z",
+   "fetched_at": "2026-12-19T21:25:58.027Z",
    "source": "https://ictnews.org/feed"
   },
   "native-nations": {
@@ -900,14 +885,8 @@
     {
      "title": "25th Navajo Nation Council congratulates Navajo Technical University’s fall 2026 graduates CROWNPOINT, N.M. — The 25th Navajo Nation Council congratulates Navajo Technical University’s (NTU) fall 2026 graduating class on their academic achievements and commitment to higher education. Graduates, family members, faculty, staff and distinguished guests gathered at the NTU Wellness Center for the fall commencement ceremony, recognizing students who earned degrees and certificates across various academic disciplines. Former Navajo Nation President Jonathan Nez delivered the commencement address, emphasizing leadership, perseverance and responsibility to family and community. He encouraged graduates to apply their education in service to others, reminding them that leadership begins at home and is demonstrated through integrity, compassion and service. The 25th Navajo Nation Council also recognizes Roy Rafael, who earned a Master of Science degree in electrical engineering. His achie - Facebook",
      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZ2NzNlg3SFVUbXIwV2lZLU50ZDBuWU92Tnp1Nm04dUd1Vl9MN2EyWHZOSVBIdi16ekhNU3B5MThfNWl2LU0zT0JLcy1ZcFdXdWdnend0Ylpsby1Oa3ZUTmFyRDJaR1RZNGx0a1c4czB5Smt5T05Wa25GX1IyRGwxZjF2S0tHV2tiaUQ3LWlEWEE4R0xKZWNQR2xIXzRpWTRfLVBwVFZBdGt4LTB5NGtKVTBqWkJWYS03M3VPT2J5QmtycEhfNFY2ejg2eE50d0xYNUtvaFNrY2Y0S0w0VGZ1UmNn?oc=5",
-     "date": "Sat, 12 Dec 2026 01:23:14 GMT",
+     "date": "Fri, 11 Dec 2026 08:00:00 GMT",
      "summary": "25th Navajo Nation Council congratulates Navajo Technical University’s fall 2026 graduates CROWNPOINT, N.M. — The 25th Navajo Nation Council congratulates Navajo Technical University’s (NTU) fall 2026 graduating class on their academic achievements and commitment to higher education. Graduates, family members, faculty, staff and distinguished guests gathered at the NTU Wellness Center for the fall…"
-    },
-    {
-     "title": "Autopsy report confirms dogs killed Navajo Nation doctor - Santa Fe New Mexican",
-     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQzVFNV8xR0xtMnBsb0o4QVpzOWpuLTNfaHA5VVIydlJQaTRtZm1saV9RZkVpa1dYOTVxRHlrcjJXMGpaN0REQkthQ2Qza2FkN19Kak5GMGVRSWZiZlA5MUZOS1cwTk02S3lsdTFjaGlrZVVwM2ZQdGhLVW9OVmtoQWU0eTJMRjdyZW5GcC1TbExkSVhuS09vbDJGZ1JZdmlmUFhBVlhBQ0FZNUkzWHJMSkc3OWFDQ0ZSeWdUVEFyVlh6amd1NHZmWHZCYXItbkJxZ3pSQ3FydVNzdm9weWtjQ3ljcHNkUDZ0eFp5Nw?oc=5",
-     "date": "Sat, 19 Dec 2026 02:20:00 GMT",
-     "summary": "Autopsy report confirms dogs killed Navajo Nation doctor Santa Fe New Mexican"
     },
     {
      "title": "25th Navajo Nation Council on Reels - Facebook",
@@ -934,25 +913,31 @@
      "summary": "What is CERT training, and why are Navajo Nation residents taking it? AZ Family"
     },
     {
+     "title": "Autopsy report confirms dogs killed Navajo Nation doctor - Santa Fe New Mexican",
+     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQzVFNV8xR0xtMnBsb0o4QVpzOWpuLTNfaHA5VVIydlJQaTRtZm1saV9RZkVpa1dYOTVxRHlrcjJXMGpaN0REQkthQ2Qza2FkN19Kak5GMGVRSWZiZlA5MUZOS1cwTk02S3lsdTFjaGlrZVVwM2ZQdGhLVW9OVmtoQWU0eTJMRjdyZW5GcC1TbExkSVhuS09vbDJGZ1JZdmlmUFhBVlhBQ0FZNUkzWHJMSkc3OWFDQ0ZSeWdUVEFyVlh6amd1NHZmWHZCYXItbkJxZ3pSQ3FydVNzdm9weWtjQ3ljcHNkUDZ0eFp5Nw?oc=5",
+     "date": "Sat, 19 Dec 2026 02:20:00 GMT",
+     "summary": "Autopsy report confirms dogs killed Navajo Nation doctor Santa Fe New Mexican"
+    },
+    {
      "title": "Navajo Nation president rallies support for Colorado River water settlement, but Utah isn't signing on yet - FOX 13 News Utah",
      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQWlpZLVdTY3JReDBBcERfMHJUQTJyTmRyYXgwNlY2ZV9kWG13a2laQUlFMjZpUjdTa08ya3V1aERDSlFYY0VhUlFFN0JJSlRiYURIOS1yUlpGMnA1X1pCWkRNdVRlTU5mUTIyRkhZMHNNdWxnTDQ2SklXemQ4bkNaWG52Y1BvSzNKR0pPMnBlYlFxaHVjMnJ6Wi1qdWtGZVN2VXJHc3RRTnR3bG1yVTI5QWxjX1RjTkdOTThCTTBoXzd4YnJyRmZsRFBnVW4wZjRsWXlsYkIyRVFSMWIwdTZMM1NVYmR2SFk?oc=5",
      "date": "Fri, 11 Dec 2026 00:10:36 GMT",
      "summary": "Navajo Nation president rallies support for Colorado River water settlement, but Utah isn't signing on yet FOX 13 News Utah"
     },
     {
+     "title": "25th Navajo Nation Council. . Fall 2026 Diné College Commencement - Facebook",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORFBRSXVGWmNKNU9rTE1WLUJrWGJRMGhmVUg1UVZPWXE3bnE4YUZKaTREVS05V2VQRGgyemdOaWpOa3NLVmlmRF8wcUF6SUpWOGxHTWRROXdBTk5iX1RpUW9CMnRuc2NxbnJlV1BZOUxpZTBwNnREMDNnQmFFaFFwVUpTM0RncmhvOUFYYUJaLWFVVW85NXlnR0MzOGdUQzNoRmlRMjFnZWxReTVvUUw0?oc=5",
+     "date": "Fri, 11 Dec 2026 17:30:52 GMT",
+     "summary": "25th Navajo Nation Council. . Fall 2026 Diné College Commencement Facebook"
+    },
+    {
      "title": "Crystalyne Curley’s lead increases in Navajo Nation presidential election after recount - Buffalo’s Fire",
      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbkRLNU1vTDJlc2pVT1ZzUF84TlkyNUl1VmxkaGl2S0p6Uzg0aFk5WVBwSUItWV9aN0dSY3pCa0V1Mk1CWnFQZFRNSDN4R1ZkUkN2NkR5ZW1rdU9vemQ1ZVlHMnU1eUVaOUJrOVZuVUF6NTh5WWE1dENOclViMndyY0RWakFxMmVURjRWLUlfbVhJbE1adGctOUstR1dYNkh3N3VKT3lIdG1vYlFsQzlZYk1xNlpSWTlRM0RyM3Y1RFRvN21Bc0ZlcGFLRQ?oc=5",
      "date": "Tue, 08 Dec 2026 08:00:00 GMT",
      "summary": "Crystalyne Curley’s lead increases in Navajo Nation presidential election after recount Buffalo’s Fire"
-    },
-    {
-     "title": "Flooding cut off Navajo Nation communities. Here’s how residents are preparing - AZ Family",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbGtSWnJhV3B5ZzhHNEJRLXFoZTNXSjdtcGQ1M1FiRk9jM3EyU05jSl84bFJZdUpNRktCNW1kZEttMDJnWVBBNlpRODhFdklCSks0OURGd0FaRnRfUmhzemE3SXRIMjJfallVYTRCclQ0Ui1UOEM5dTc3NDZQQ0FGdldBLWNWamx1LXN2elRPYjMwZWJVSVNFck45RUpCSjhfLXR4emxYVkVBajlTYkgzR1lCONIBxwFBVV95cUxPbFJkMmF1T2UyU09vaDFCZ3NjMDBEWnlHWTZSOFhmM3JydXNaSEJlWUxlRXdJNi1oTldGN1l3LUllM21PSEEwOVk0VVpTQkhkdmlZWlNxOGNDNzVGMWFuTExELXVMTTRJcGpKM1Bxa1BkanZfMGcyb1VQSDNoSTZVWWlwTW8zQURtRjA0WkxqNmpXMWxtRmRXQWJJYUs2a2tLVU1GeUdLRDVZT3BVc2RON0ZSOE12OVFOS2lUZGxhNDl5M3djTDFB?oc=5",
-     "date": "Thu, 10 Dec 2026 23:35:00 GMT",
-     "summary": "Flooding cut off Navajo Nation communities. Here’s how residents are preparing AZ Family"
     }
    ],
-   "fetched_at": "2026-12-19T17:12:33.451Z",
+   "fetched_at": "2026-12-19T21:25:58.027Z",
    "source": "https://news.google.com/rss/search?q=%22Navajo%20Nation%22%20OR%20%22Hopi%20Tribe%22%20OR%20%22Yavapai-Apache%22%20when%3A14d&hl=en-US&gl=US&ceid=US:en"
   }
  }
