@@ -189,9 +189,17 @@ returns things to exactly how they were — including the dropped slots.
 
 ## What this does not fix
 
-- **A runner dying mid-recording.** Separate problem, separate fix: the recorder
-  now measures and uploads whatever audio exists even when the job is cancelled
-  (PR #202). An abrupt kill still loses the tape.
+- **A runner dying mid-recording.** Separate problem, separate fix, and that fix
+  took two goes. PR #202 moved the measure/upload/manifest steps onto `always()`
+  so they would run after a cancellation. They do — but `GITHUB_TOKEN` is
+  revoked when a run is cancelled, so the upload then failed with HTTP 401 and
+  the audio was measured and discarded anyway (run 511, 2026-12-08: 17317s on
+  disk, thrown away). The salvage only actually works with the
+  `TAPE_UPLOAD_TOKEN` secret set — see the comments on those steps in
+  `.github/workflows/kazm-tape-recorder.yml`. And when the runner receives a
+  shutdown signal rather than a cancellation, as in runs 499 and 510, the
+  `always()` steps never execute at all, so an abrupt kill still loses the tape
+  whatever the token situation.
 - **GitHub Actions being unavailable.** The dispatch would fail too. It retries
   five times with increasing backoff and then logs that the block will not be
   recorded.
