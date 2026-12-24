@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T14:00:06.868Z",
+ "updated": "2026-12-24T23:01:00.680Z",
  "feeds": {
   "news-local": {
    "items": [
@@ -36,7 +36,7 @@
    ],
    "fetched_at": "2026-11-30T08:35:27.856Z",
    "source": "https://www.redrocknews.com/feed/",
-   "last_fetch_attempt": "2026-12-24T14:00:06.868Z",
+   "last_fetch_attempt": "2026-12-24T23:01:00.680Z",
    "last_fetch_error": "HTTP 404",
    "stale": true
   },
@@ -195,12 +195,30 @@
    ],
    "fetched_at": "2026-12-16T21:10:01.258Z",
    "source": "https://azdailysun.com/search/?f=rss&t=article&c=news&l=25",
-   "last_fetch_attempt": "2026-12-24T14:00:06.868Z",
+   "last_fetch_attempt": "2026-12-24T23:01:00.680Z",
    "last_fetch_error": "HTTP 429",
    "stale": true
   },
   "news-national": {
    "items": [
+    {
+     "title": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
+     "link": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel",
+     "date": "Thu, 24 Dec 2026 16:27:24 -0500",
+     "summary": "In Nairobi, holiday travel revolves around the organized chaos of Machakos Country Bus Station. There are no planes here, but the station is so busy that it is nicknamed the Machakos \"airport.\""
+    },
+    {
+     "title": "Small fixes helping cities like New York recover faster from heavy rains and floods",
+     "link": "https://www.npr.org/2026/12/24/g-s1-160976/small-fixes-helping-cities-like-new-york-recover-faster-from-heavy-rains-and-floods",
+     "date": "Thu, 24 Dec 2026 14:39:49 -0500",
+     "summary": "Expanding sewer capacity is costly and time consuming. But smaller fixes, like raised steps at subway entrances, sidewalk rain gardens and a rake in the right hands can make a difference."
+    },
+    {
+     "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+     "link": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+     "date": "Thu, 24 Dec 2026 09:40:34 -0500",
+     "summary": "Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. It is the first of three 48-hour holiday pauses planned, with others set for New Year's and Orthodox Christmas."
+    },
     {
      "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
      "link": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
@@ -220,16 +238,16 @@
      "summary": "With 17,000 satellites already in orbit, the streaks they leave in photographs from ground-based telescopes are already having an impact on astronomy. An exponential jump from data centers in space could make the situation much worse."
     },
     {
+     "title": "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
+     "link": "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban",
+     "date": "Thu, 24 Dec 2026 05:00:00 -0500",
+     "summary": "Women who are vaccinators are welcomed into homes when a man might not be. Now the Taliban have decreed that only men can be polio vaccinators. We interviewed one woman to hear her reaction."
+    },
+    {
      "title": "Remembering Frankie Valli, the falsetto-voiced frontman of The Four Seasons",
      "link": "https://www.npr.org/2026/12/24/nx-s1-6088794/remembering-frankie-valli-the-falsetto-voiced-frontman-of-the-four-seasons",
      "date": "Thu, 24 Dec 2026 05:00:00 -0500",
      "summary": "Valli, who died Dec. 20, had dozens of top 40 hits in the 1960s and '70s, including \"Sherry\" and \"Big Girls Don't Cry.\" His life inspired the Broadway hit Jersey Boys . Originally broadcast in 2007."
-    },
-    {
-     "title": "Listen to NPR's favorite student podcasts from fourth graders",
-     "link": "https://www.npr.org/2026/12/24/nx-s1-6068633/student-podcast-challenge-fourth-grade-winners-2026",
-     "date": "Thu, 24 Dec 2026 05:00:00 -0500",
-     "summary": "For the third straight year, we invited 9- and 10-year-olds to be a part of the Student Podcast Challenge. Here are our 2026 winners and honorable mentions."
     },
     {
      "title": "AI threatens security online, but these secret Cold War broadcasts remain uncrackable",
@@ -238,64 +256,82 @@
      "summary": "Number stations, which broadcast coded signals over short wave radio, cannot be broken, experts say."
     },
     {
-     "title": "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
-     "link": "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban",
+     "title": "Listen to NPR's favorite student podcasts from fourth graders",
+     "link": "https://www.npr.org/2026/12/24/nx-s1-6068633/student-podcast-challenge-fourth-grade-winners-2026",
      "date": "Thu, 24 Dec 2026 05:00:00 -0500",
-     "summary": "Women who are vaccinators are welcomed into homes when a man might not be. Now the Taliban have decreed that only men can be polio vaccinators. We interviewed one woman to hear her reaction."
-    },
-    {
-     "title": "Morning news brief",
-     "link": "https://www.npr.org/2026/12/24/nx-s1-6081711/morning-news-brief",
-     "date": "Thu, 24 Dec 2026 04:48:13 -0500",
-     "summary": "Severe weather disrupts holiday travel across parts of the country, how Americans' 2026 spending compares to previous years, Ukraine marks Christmas Eve with brief ceasefire with Russia."
-    },
-    {
-     "title": "A Deaf Santa helps Deaf children feel like part of their families' Christmas traditions",
-     "link": "https://www.npr.org/2026/12/24/nx-s1-6064016/a-deaf-santa-helps-deaf-children-feel-like-part-of-their-families-christmas-traditions",
-     "date": "Thu, 24 Dec 2026 04:47:37 -0500",
-     "summary": "Children who are deaf or hard of hearing are unlikely to go to a mall or any other place to meet Santa. But there are deaf professional Santas who make sure they get a dose of Christmas magic."
-    },
-    {
-     "title": "Nobel Peace Prize laureate discusses Christmas in Ukraine amid ongoing war",
-     "link": "https://www.npr.org/2026/12/24/nx-s1-6089999/nobel-peace-prize-laureate-discusses-christmas-in-ukraine-amid-ongoing-war",
-     "date": "Thu, 24 Dec 2026 04:46:00 -0500",
-     "summary": "NPR's Leila Fadel speaks with Nobel Peace Prize laureate Oleksandra Matviichuk about how Ukrainians are marking another Christmas under Russia's full-scale invasion."
+     "summary": "For the third straight year, we invited 9- and 10-year-olds to be a part of the Student Podcast Challenge. Here are our 2026 winners and honorable mentions."
     }
    ],
-   "fetched_at": "2026-12-24T14:00:06.868Z",
+   "fetched_at": "2026-12-24T23:01:00.680Z",
    "source": "https://feeds.npr.org/1001/rss.xml"
   },
   "news-world": {
    "items": [
     {
-     "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+     "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
      "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 24 Dec 2026 13:27:00 GMT",
-     "summary": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer."
+     "date": "Thu, 24 Dec 2026 17:14:35 GMT",
+     "summary": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\"."
     },
     {
-     "title": "US and China agree to extend trade truce by six months",
-     "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 24 Dec 2026 04:50:47 GMT",
-     "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing."
+     "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+     "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 24 Dec 2026 20:56:02 GMT",
+     "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack."
     },
     {
-     "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-     "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 24 Dec 2026 12:52:12 GMT",
-     "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity."
+     "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+     "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 24 Dec 2026 21:22:33 GMT",
+     "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut."
+    },
+    {
+     "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+     "link": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 24 Dec 2026 15:31:12 GMT",
+     "summary": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further."
+    },
+    {
+     "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+     "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 24 Dec 2026 19:16:27 GMT",
+     "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking."
+    },
+    {
+     "title": "Belgium's king uses Christmas message to call for end to political crisis",
+     "link": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 24 Dec 2026 16:58:08 GMT",
+     "summary": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister."
+    },
+    {
+     "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+     "link": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 24 Dec 2026 20:54:43 GMT",
+     "summary": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump."
     },
     {
      "title": "Sale of Meta smart glasses banned in Netherlands",
      "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 24 Dec 2026 12:32:00 GMT",
+     "date": "Thu, 24 Dec 2026 16:40:54 GMT",
      "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections."
     },
     {
-     "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
-     "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 24 Dec 2026 11:15:33 GMT",
-     "summary": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled."
+     "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
+     "link": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 24 Dec 2026 14:22:48 GMT",
+     "summary": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory."
+    },
+    {
+     "title": "Australian mainland set for first white Christmas in 20 years",
+     "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 24 Dec 2026 11:29:05 GMT",
+     "summary": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas."
+    },
+    {
+     "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
+     "link": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 24 Dec 2026 12:35:23 GMT",
+     "summary": "The 40-year-old campaigned against sanctions though he was more critical of Zimbabwe's president of late."
     },
     {
      "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
@@ -304,10 +340,10 @@
      "summary": "Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries."
     },
     {
-     "title": "Australian mainland set for first white Christmas in 20 years",
-     "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 24 Dec 2026 11:29:05 GMT",
-     "summary": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas."
+     "title": "US and China agree to extend trade truce by six months",
+     "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 24 Dec 2026 14:25:11 GMT",
+     "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing."
     },
     {
      "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
@@ -328,112 +364,82 @@
      "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks."
     },
     {
-     "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
-     "link": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
-     "date": "Wed, 23 Dec 2026 16:54:36 GMT",
-     "summary": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia."
+     "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+     "link": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 24 Dec 2026 19:53:56 GMT",
+     "summary": "A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy."
     },
     {
-     "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-     "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
-     "date": "Wed, 23 Dec 2026 16:02:19 GMT",
-     "summary": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director."
+     "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
+     "link": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 24 Dec 2026 22:55:49 GMT",
+     "summary": "The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa."
     },
     {
-     "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
-     "link": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
-     "date": "Wed, 23 Dec 2026 08:03:46 GMT",
-     "summary": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution."
+     "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
+     "link": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 24 Dec 2026 17:33:06 GMT",
+     "summary": "Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts."
     },
     {
-     "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-     "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-     "date": "Wed, 23 Dec 2026 15:26:37 GMT",
-     "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\"."
-    },
-    {
-     "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-     "link": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
-     "date": "Wed, 23 Dec 2026 16:56:28 GMT",
-     "summary": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify."
-    },
-    {
-     "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
-     "link": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
-     "date": "Wed, 23 Dec 2026 11:09:01 GMT",
-     "summary": "Kenya has had a total of nine cases and two deaths, all linked to the first infection."
-    },
-    {
-     "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-     "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-     "date": "Wed, 23 Dec 2026 10:54:54 GMT",
-     "summary": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law."
-    },
-    {
-     "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
-     "link": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
-     "date": "Wed, 23 Dec 2026 01:18:57 GMT",
-     "summary": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days."
-    },
-    {
-     "title": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
-     "link": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
-     "date": "Wed, 23 Dec 2026 08:04:26 GMT",
-     "summary": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars."
-    },
-    {
-     "title": "Kremlin dismisses calls to extend 48-hour Ukraine truce",
-     "link": "https://www.bbc.co.uk/news/videos/c6800l3d0jxeo?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 24 Dec 2026 13:22:27 GMT",
-     "summary": "It follows calls by Ukrainian President Volodymyr Zelensky, backed by several European countries, for a longer ceasefire lasting until Orthodox Christmas in January."
-    },
-    {
-     "title": "'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
-     "link": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 24 Dec 2026 12:22:55 GMT",
-     "summary": "Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding."
-    },
-    {
-     "title": "Watch: Santa's many faces and festivities around the world",
-     "link": "https://www.bbc.co.uk/news/videos/ck0jj8g2wd86o?at_medium=RSS&at_campaign=rss",
-     "date": "Thu, 24 Dec 2026 02:57:57 GMT",
-     "summary": "Skiing in Maine, surfing in Florida, swimming in Rio – Santas take on the festive season right across the world, reaching communities in their own special way."
-    },
-    {
-     "title": "The complicated politics of Clint Eastwood",
-     "link": "https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o?at_medium=RSS&at_campaign=rss",
-     "date": "Wed, 23 Dec 2026 22:56:45 GMT",
-     "summary": "The BBC's Nada Tawfik examines the actor's political legacy and the split between his on-screen persona and his personal politics."
-    },
-    {
-     "title": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
-     "link": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
-     "date": "Wed, 23 Dec 2026 14:08:12 GMT",
-     "summary": "The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten."
+     "title": "Why talk of US military action against Cuba is growing",
+     "link": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 24 Dec 2026 19:30:36 GMT",
+     "summary": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying."
     },
     {
      "title": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
      "link": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss",
      "date": "Wed, 23 Dec 2026 19:55:03 GMT",
      "summary": "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years."
+    },
+    {
+     "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+     "link": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
+     "date": "Thu, 24 Dec 2026 12:46:02 GMT",
+     "summary": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence."
+    },
+    {
+     "title": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
+     "link": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss",
+     "date": "Wed, 23 Dec 2026 23:00:52 GMT",
+     "summary": "Japan has its version of Christmas - with lights, cake and, often, a date"
+    },
+    {
+     "title": "The doctor taking on India's healthcare giants to save children",
+     "link": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
+     "date": "Wed, 23 Dec 2026 22:54:43 GMT",
+     "summary": "An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies."
+    },
+    {
+     "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+     "link": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
+     "date": "Wed, 23 Dec 2026 00:36:26 GMT",
+     "summary": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy"
     }
    ],
-   "fetched_at": "2026-12-24T14:00:06.868Z",
+   "fetched_at": "2026-12-24T23:01:00.680Z",
    "source": "https://feeds.bbci.co.uk/news/world/rss.xml"
   },
   "sports-az": {
    "items": [
     {
-     "title": "What has ASU done in the transfer portal? - Arizona Sports",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPem90M29VQUFnM1NrVENZY3V1cFVrLVlWT0s0SUlsaHBSaFBLNDZCZkxObmlLVjBkeFBXY05KX0NxZy0tZnhGNHdEeHViRjQ1TWNHY3c3MmgwRXFwc1BfQUdkMzFpVzdsRUw2Rnd1RTY5aEVKRDkxcU9iaVdKMjgxS3FFQlVHejU5?oc=5",
-     "date": "Thu, 24 Dec 2026 02:10:00 GMT",
-     "summary": "What has ASU done in the transfer portal? Arizona Sports"
-    },
-    {
      "title": "Utah Utes vs. Arizona State Sun Devils: Game Highlights - ESPN",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBCQUNpTWlFVms0ekl2MWpmZi1kWGFWNDlVVHowWlZjLVF5SWpVM1Q4VlZzUnNxSWJ1WmI2ZnIxeUZRQkstOEdaLVlydDA0MzVkN3dSZlpCdVVFZlBveWdWeWFQLWIwdUNhUVBsb0pB?oc=5",
      "date": "Mon, 21 Dec 2026 22:00:04 GMT",
      "summary": "Utah Utes vs. Arizona State Sun Devils: Game Highlights ESPN"
+    },
+    {
+     "title": "Omarion Miller moving on from ASU football after 1 season - Arizona Sports",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPenhKRkk1YjJOZVk5YURUaEtneXhPZElhMlhzdE5ld3FuNU1Qa1dMOWx1WDRoZlBSM1R2SzZYd3dGQXFlUWZlSlRMWjdXZG82Wk5wS1c4Q3B0bUwyS3IyUW1MS1ZfaE9ZUVFsV0xxcHF6OHBoMUgyZWdBNHloRWNwYU9BOVF1VGs?oc=5",
+     "date": "Mon, 21 Dec 2026 16:34:58 GMT",
+     "summary": "Omarion Miller moving on from ASU football after 1 season Arizona Sports"
+    },
+    {
+     "title": "Sharpe to the Point: So Resolved - phoenixmag.com",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1YM0VDcl9IbFhwZ2YzZ0VCbDNDRW1Ed2VDQklya2Z0M1NVbS1uaGxGcURfWXFueFVXZjJSU1hwY2dhdGJKYnU3cFVCQUhHZ0FPY3FKUFptZEN4LTB1ZHJEU0ZQeWtSMC1uMzFINFVTMHF5VUEzX01RRE0zcEU?oc=5",
+     "date": "Mon, 21 Dec 2026 22:46:04 GMT",
+     "summary": "Sharpe to the Point: So Resolved phoenixmag.com"
     },
     {
      "title": "Sun Devils face old Pac-12 rival Washington in Independence Bowl - Axios",
@@ -460,28 +466,22 @@
      "summary": "Reed Harris becomes latest Arizona State football star entering NFL Draft Yahoo Sports"
     },
     {
-     "title": "Cardinals revert to old selves in loss coupled with more injuries - Arizona Daily Sun",
-     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZXYwMHF1ZW92aFdGM1JHdk8zX015eTJWTjJaNGpmZkNSOGh0bXN2ZXdWQjNsd29jSG9LSUkyaU9mZEhpV2FCMHpremQtd2RsRTZ6a3RwV3k4ZVFlR0tJNlB5YUcyTnJYbUlmZ1E3Ty1fSmRIWEMyVWZrU2hST1IzS3BBZjYydU81V0U5ZlpSYzA4OVZHTENsTWVJSnhfdHl1bDBSWTE5S3Y5R18yd2ViWTlOeWE2U0Fab1Q0V0FJQUdJd2NJT0k0N3pYNm8wS0dmYzYzLWQwSnpkeDU0eUhyTXl4YWJkS2NjZWc?oc=5",
-     "date": "Mon, 21 Dec 2026 21:00:00 GMT",
-     "summary": "Cardinals revert to old selves in loss coupled with more injuries Arizona Daily Sun"
-    },
-    {
-     "title": "Omarion Miller moving on from ASU football after 1 season - Arizona Sports",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPenhKRkk1YjJOZVk5YURUaEtneXhPZElhMlhzdE5ld3FuNU1Qa1dMOWx1WDRoZlBSM1R2SzZYd3dGQXFlUWZlSlRMWjdXZG82Wk5wS1c4Q3B0bUwyS3IyUW1MS1ZfaE9ZUVFsV0xxcHF6OHBoMUgyZWdBNHloRWNwYU9BOVF1VGs?oc=5",
-     "date": "Mon, 21 Dec 2026 16:34:58 GMT",
-     "summary": "Omarion Miller moving on from ASU football after 1 season Arizona Sports"
-    },
-    {
      "title": "Rylee Little hits the shot vs. Arizona State Sun Devils - ESPN",
      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWXFVTFFBQmxFV0VWV2tSRk5Ka0ZKSEFQeVZZeDFfNWRMQk9IbFRRYUdaTFFpdTRQQWZqNmdkSXdQVnRYZ1BZSzFHSFZWUXFaZUYwclBjUWlMMVI0TlRzbzFramwySDJRaklKZ0tYZmN0STZPT3pSaVNGUUhrTmQtWnJIZ040TUV5VDhjRjhiQWdvM01lRmJQMkczaUg?oc=5",
      "date": "Mon, 21 Dec 2026 20:37:40 GMT",
      "summary": "Rylee Little hits the shot vs. Arizona State Sun Devils ESPN"
     },
     {
-     "title": "The Prediction & Game Thread: Independence Bowl - Yahoo Sports",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdGduLVpKeFpmNjFYOWd2NmpIM2ZJeTNVWmJFdFFERHBDSEpFMEVvSGxtRURSNW5Gd3BxVHNkZUNKclI3RkF4clFJSTlwVnBGTWR0RDZKR19Ndl81eWFzZWQtNTEzaHFnbzVOeHhHQlpvNHd0SDJ0aDlDemhRVVhyUzBTc2k1am16NXlaVjB6Zi14RFh3S3ZMUDdn?oc=5",
-     "date": "Wed, 23 Dec 2026 00:47:00 GMT",
-     "summary": "The Prediction & Game Thread: Independence Bowl Yahoo Sports"
+     "title": "What has ASU done in the transfer portal? - Arizona Sports",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPem90M29VQUFnM1NrVENZY3V1cFVrLVlWT0s0SUlsaHBSaFBLNDZCZkxObmlLVjBkeFBXY05KX0NxZy0tZnhGNHdEeHViRjQ1TWNHY3c3MmgwRXFwc1BfQUdkMzFpVzdsRUw2Rnd1RTY5aEVKRDkxcU9iaVdKMjgxS3FFQlVHejU5?oc=5",
+     "date": "Thu, 24 Dec 2026 19:05:00 GMT",
+     "summary": "What has ASU done in the transfer portal? Arizona Sports"
+    },
+    {
+     "title": "Arizona State hosts Idaho following Kennison's 20-point showing - Yahoo Sports",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZXRKeFZXLU83QzdHTk5lX1BUMnhiamNKQ1ZWdmRpcXJ2amxZZlVXYUZyWlRwVVdwNnRRWkxYeE84SThVNkpYc1M0d3dWelkxeEJkbXhSVW1WU1lCQ0h3eHRxT1BGN1dNcHlFSkRENHB5clFiTzRoelh4VmhDREFQZzd0MktGTVNLTnhhX1RONEdWSmlCOGtVVlJLdjg3emRNc05qM2pzanNKV0lP?oc=5",
+     "date": "Tue, 22 Dec 2026 09:28:51 GMT",
+     "summary": "Arizona State hosts Idaho following Kennison's 20-point showing Yahoo Sports"
     },
     {
      "title": "ASU men’s basketball finds 3-point jumper in win over San Diego - Arizona Sports",
@@ -490,22 +490,16 @@
      "summary": "ASU men’s basketball finds 3-point jumper in win over San Diego Arizona Sports"
     },
     {
-     "title": "ASU's Reed Harris declares for 2027 NFL Draft - Arizona Sports",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMUtmOW1LMEs0ZmczTHVjNk8xd1EyVFpqakxwOTVBRHFNcF9HTlJvZnZSQzV2aXUzem5pQjZPV3hCWWdLc3BmVzlLZWpESWhQRDh4SEwyV0xwWFNmSXZiVmxEay0tS25JcjRZbW5rV3M4U1BRRm41eGNjVUQxS05FSmZTY3EwNjNibENPQzZ5QU1GOEt6VU5LZw?oc=5",
-     "date": "Fri, 18 Dec 2026 22:17:04 GMT",
-     "summary": "ASU's Reed Harris declares for 2027 NFL Draft Arizona Sports"
+     "title": "Jalen Thompson to return to ASU for 2027 season, per report - Arizona Sports",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRHJsa2ZiNXZKLTBYemxqQWJLUTBZeTNsbzBSSW50SkJjWmNGZFZkdXkxeDI4U2Q1emJMa0lhMlBsWEpjb0JZaFJVbTBzZDdxV1k3aGJyU213V19xUDI3UHZXVEdSVS16eHBfbDY2REdXMEdWQ0RiV0RZTU0yM0JwdVZUd3dBMDZvOEFRdTFfMmlHbTg?oc=5",
+     "date": "Thu, 24 Dec 2026 18:38:14 GMT",
+     "summary": "Jalen Thompson to return to ASU for 2027 season, per report Arizona Sports"
     },
     {
-     "title": "San Diego Toreros vs. Arizona State Sun Devils: Game Highlights - ESPN",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5WZlJEOXIwbjg3eU04TnNnclozYXlXeEI0ME8yN3c5YktERFVpRzZsSWtnZnAwM2hqMjRzcVBpRHlQejB6bzU5M3JnN0NHUzUwUGwyYkpiLTNoQkpnNHI0UFZGcmo5aFJaWlFPQg?oc=5",
-     "date": "Mon, 21 Dec 2026 02:16:09 GMT",
-     "summary": "San Diego Toreros vs. Arizona State Sun Devils: Game Highlights ESPN"
-    },
-    {
-     "title": "Kenny Dillingham wants ASU to be more aggressive in 2 key ways in 2027 - Arizona Sports",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNLWJNanAySG03ZlcyZnRhbTI5WjRIazg1cDZhS1JmVGpISVN6UUU2QUdoSWh3dVphS3g2VFY4U2U3OExWWHE1T0hZSkVTSzhjWWtpd29ZQ1lCN1lfbmx5dzJLaWtYdjZtWTVmTTVJRVRjUWpRX2JkWENraDJoc1pjaTU5OHlJakVZaDV2X3EtY2w4aHU1T0NQMUZQRQ?oc=5",
-     "date": "Wed, 23 Dec 2026 22:57:33 GMT",
-     "summary": "Kenny Dillingham wants ASU to be more aggressive in 2 key ways in 2027 Arizona Sports"
+     "title": "Arizona State Sun Devils vs. Stanford Cardinal: Game Highlights - ESPN",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9hUE9UUVl3WU9JRFpNY3hlOTNwMnV4LXJSWWRDcTZXQnNqb2cydi0yMVhjeGRQZlpuLVh4Wklvd0VseThRcWRib280OVNaZjhzbTYtWEtvQ056Wk5UNTRwQWRhbGkzVG9VRzdqeA?oc=5",
+     "date": "Fri, 18 Dec 2026 05:14:59 GMT",
+     "summary": "Arizona State Sun Devils vs. Stanford Cardinal: Game Highlights ESPN"
     },
     {
      "title": "ASU shrugs off slow start to beat Idaho, Paulius Murauskas keeps 20-point game streak alive - Arizona Sports",
@@ -520,6 +514,18 @@
      "summary": "ASU miscues set up 2 Washington scores in Independence Bowl loss Arizona Sports"
     },
     {
+     "title": "Kenny Dillingham wants ASU to be more aggressive in 2 key ways in 2027 - Arizona Sports",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNLWJNanAySG03ZlcyZnRhbTI5WjRIazg1cDZhS1JmVGpISVN6UUU2QUdoSWh3dVphS3g2VFY4U2U3OExWWHE1T0hZSkVTSzhjWWtpd29ZQ1lCN1lfbmx5dzJLaWtYdjZtWTVmTTVJRVRjUWpRX2JkWENraDJoc1pjaTU5OHlJakVZaDV2X3EtY2w4aHU1T0NQMUZQRQ?oc=5",
+     "date": "Wed, 23 Dec 2026 22:57:33 GMT",
+     "summary": "Kenny Dillingham wants ASU to be more aggressive in 2 key ways in 2027 Arizona Sports"
+    },
+    {
+     "title": "Full Show: The Arizona Cardinals lose to the New York Jets - Arizona Sports",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSjJUQnlmRUZwMUpSMUdETjBPSDdSVEVfUmVPejJHVEI1TXdOeW5GS0NGdUxlZ0Q2UzVMMjV2R3dvV2RZTEpBRVNSTXEzMnIzZmd6SkRGdVd6Vk9JS2FpZmpjOXB0M2p0b2ViUnpzLTYxUUw1ZUdJSldRX3lRZ29JUTJrb1NGWmlCY3h1NmRSMDBWd3ROUy1pWDdZaWdtZmJzWHZkWHJjcGNJMnl5akI4LXhtUmVMNHV1aDVuMzBnejZzMDhp?oc=5",
+     "date": "Tue, 22 Dec 2026 00:04:49 GMT",
+     "summary": "Full Show: The Arizona Cardinals lose to the New York Jets Arizona Sports"
+    },
+    {
      "title": "Mike LaFleur, Arizona Cardinals head coach - Arizona Sports",
      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNnRYdW9Cam9nejlmM0VSYmh3N2xEdG0yZ01kVkE2RWpPNnBrRkZYeFJEWUFmSjNUS0RjV0hXLXhSSHd0MVB4NktHZEtKRXFJT3NlYVAwdDBpYzZldUxpVDRNcWExX0poZXo4RVhMc1U3VWx0dmh5czNPeFRTbmRqMlpCZW9rM3dwdnFHVXR3YjlOZmVwRkFNOGdCWllNRHJJMVNqSjh6VWtJNmR3VkpV?oc=5",
      "date": "Mon, 21 Dec 2026 22:07:11 GMT",
@@ -532,28 +538,22 @@
      "summary": "NAU football coach Brian Wright leaves to become Montana State head coach Arizona Sports"
     },
     {
-     "title": "Full Show: Was that the best win of the season for the Phoenix Suns, does it matter if Carson Beck starts for the Arizona Cardinals this season and SunDevilSource publisher Chris Karpman joins the show - Arizona Sports",
-     "link": "https://news.google.com/rss/articles/CBMiggNBVV95cUxNVEdlWk5XWHV4SWpVMkFoczdmZFNIU0FpNjZycHJoal8wT2VEdGhyc09qMjR0Y1BRREhCQnFSYUo5QUU3dGVWWkUzYUxDWTk0LUZZLTZ6cHdITVQ1SjkxUzN2N1R5LUg4N2Q2SUg5RHJlRS1wOC1kdkVxQ0piXzFvZGgwNTZydDRwTFNtSWxOVnZDLTBBd2tQQWdEUVkyUDB2d0FFajFQWUo0d18ySFRwX1JZZmtuZTZteTlQTEhBR29YQ0M2cU1fTVFTbGY4YVVjOUp4VUlUczZyZlhfc1lqbUl4ZGkza21qRDYyd3psY25ZSWcxODUtVDFrallDWERIeWRwTTVmY2VOeEI3czAwdmh0Y2l5ZUZNVmk4VHc1d05CVE9PMEFvS2d6MzRMYktYMkZ1VU5EUTVrMjUyRVF2RFRDVUxLdmRDdmduQ29RV0w0czViQ3NER1FjdVBnT0RLTVBod2RJV2RXMUdYeVg0M2RwTGRBa2o5ZGpHR25iTFRJdw?oc=5",
-     "date": "Tue, 22 Dec 2026 21:03:03 GMT",
-     "summary": "Full Show: Was that the best win of the season for the Phoenix Suns, does it matter if Carson Beck starts for the Arizona Cardinals this season and SunDevilSource publisher Chris Karpman joins the show Arizona Sports"
+     "title": "The Prediction & Game Thread: Independence Bowl - Yahoo Sports",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdGduLVpKeFpmNjFYOWd2NmpIM2ZJeTNVWmJFdFFERHBDSEpFMEVvSGxtRURSNW5Gd3BxVHNkZUNKclI3RkF4clFJSTlwVnBGTWR0RDZKR19Ndl81eWFzZWQtNTEzaHFnbzVOeHhHQlpvNHd0SDJ0aDlDemhRVVhyUzBTc2k1am16NXlaVjB6Zi14RFh3S3ZMUDdn?oc=5",
+     "date": "Wed, 23 Dec 2026 00:47:00 GMT",
+     "summary": "The Prediction & Game Thread: Independence Bowl Yahoo Sports"
     },
     {
-     "title": "Jamaree Bouyea, Phoenix Suns guard - Arizona Sports",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRGpLRlRwelVtVURNeXNDNmhETlBDOV8xTFd5a3hEa1ByNE8xbEh1cUctMzAtNzhuQzhZb20xenItVlVvNUNfNWJ5WHBOeU1sTGlGT1ZsSTJ0VERsZTJ6T2c1YmJNR19HZzlQR2tJdzNwVnpYcG9WR01JTjV1Z29xMGJsR2thbTdPTmM0bzM3eEwwb2hiaF83SDJFLXkwcnpQRlFfYw?oc=5",
-     "date": "Tue, 22 Dec 2026 22:11:41 GMT",
-     "summary": "Jamaree Bouyea, Phoenix Suns guard Arizona Sports"
+     "title": "Devin Booker debuted Book 2 Red Wings vs. Pistons, paying homage to hometown - Arizona Sports",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQTBvQjRxakdlMnpJOG1HMnR1ZHBpR3NpYTRXaUtWZGtNN01qdGZSVXdiLXdrbGdEWUFMbGgxT2pMRDU5OEtSWjhWSlJCYWxFZ2lvTktqWmltZ0tyVE9qWXAyV08wN2NYQnRYV3hqdlhxdFJ3SENUZ3VHWmFYRWFXblA3X2F5YlF2SWJRUHoxVHlQdTRhTjRXZTdaQUdJdFpab2JVMlNtNXhrZ2VrNWJ5ekZmS042aTNk?oc=5",
+     "date": "Sat, 19 Dec 2026 17:52:32 GMT",
+     "summary": "Devin Booker debuted Book 2 Red Wings vs. Pistons, paying homage to hometown Arizona Sports"
     },
     {
-     "title": "KPNX-TV Events - 2026 Hall of Fame Series Phoenix: Arizona vs Arkansas, SMU vs UNLV-Men - 12News",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNUdJVnZPdGJUbW5xMUxpNHo5Rm1salpWRjZlRExGa1lKVTgwb1BjMVd2VzQ3QTduajN0SHRsZzQxWFVxeDNQVnJJNk1SWVVMYm5zYWZjYjk2MXdOM1lpLWwyUU83NHRXN25jMGVIRkhGMzJvWjVEY2dFSVBkRHN6eUJNY0VWaFhxZ0w4QmlqbHo0XzNiX3poQ0ZPTDFtbmpTSGQ2U2hyaFhRZDVaZ2Y2WkRWWDN1TzJQZzJnUFRuM0dWVFh4R3R6SWxWMWFMNUREdWlGQkxYNEw?oc=5",
-     "date": "Thu, 17 Dec 2026 12:52:43 GMT",
-     "summary": "KPNX-TV Events - 2026 Hall of Fame Series Phoenix: Arizona vs Arkansas, SMU vs UNLV-Men 12News"
-    },
-    {
-     "title": "ASU basketball remains undefeated at home, Murauskas extends streak - Yahoo Sports",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTkp2ejF2MEwzZHpDbXoyaTZNVUJTZXVEVzNWQlJsTUlBRlNwTDVlWXc2ZFozQ0xLdEpBME1pb0xRaXE4RmtwQnNmWUtoRzQtdWlwOURwYVFIZ3VUV2c4emM3ZklEaUVzY1F4bWo2S0UzVDFZQ2tKQi1PczBPcXdGN1FzTS1LcjZfWTFiSjRWRjdUdTlHNzJhaTQyR1B2Vmt1NUVUT2R0N0o5dw?oc=5",
-     "date": "Fri, 18 Dec 2026 11:02:41 GMT",
-     "summary": "ASU basketball remains undefeated at home, Murauskas extends streak Yahoo Sports"
+     "title": "Arizona State vs Washington | Who wins Independence Bowl and why - azcentral.com and The Arizona Republic",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQc3hWbE81NTBwc2dkbFpOYjZ3T1U0SG1Yak1kT01ZcGp4c05mMUVJSk9LTmtYdHB4cGdCMjZtQTAzTkxVekdpQUZtLXhrRHpmRmN2ZUNGREtKMW55YWg3RHBZT1VxNzdDa1pOSERUMGNXR0ZhQzlPWW1LUFlMaG5OS0huckxvZVRxYnVlQzFIUGNIdl82cDJQQkt5Unl3dG9PYS1vRE5Rd0pQelN1d2puXzR4XzlRTl9KVlVJRVRNNzVSLUJDZ3ZyVXEtek8?oc=5",
+     "date": "Sun, 20 Dec 2026 16:35:08 GMT",
+     "summary": "Arizona State vs Washington | Who wins Independence Bowl and why azcentral.com and The Arizona Republic"
     },
     {
      "title": "Arizona Coach Tommy Lloyd Devastated by Latest NCAA Eligibility Ruling - Yahoo Sports",
@@ -562,182 +562,185 @@
      "summary": "Arizona Coach Tommy Lloyd Devastated by Latest NCAA Eligibility Ruling Yahoo Sports"
     },
     {
-     "title": "Kenny Dillingham Wants Donors, but Arizona State Makes Giving Hard - 12News",
-     "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNaGlLZjZNSkk3R3pXU29iQkltcF84SWpyTUtLV2lfLWt6UlAxUmhTYnloUTJPN0VydV9reUJVaTdqRW1SeFBreHJlSi12RFBRUEhSOWRvWXlLdlVFMFJ1YmZwZV9MMjNmcVBXSnhlNU9ScTJDWkVqeDJLMFh6eDZVOEJOQ1JVNmtHWmlVeWdYdm8wOXIxUng0N05YZmgxSTNtODJyUlFwY1YwTkJSNVRvQWRualBwU1ZKeVUzckk1MVc0eU5sX3dYUVkxNnlCWFZkLUVGQ0RMa2pBZjZGY21IRU1XUi1SZ3pxSkRSZFpoUUFneVYxa2ZtT2pKcy0xTU1XdHRycW1PNU1hLWc?oc=5",
-     "date": "Thu, 17 Dec 2026 18:15:00 GMT",
-     "summary": "Kenny Dillingham Wants Donors, but Arizona State Makes Giving Hard 12News"
+     "title": "ASU basketball remains undefeated at home, Murauskas extends streak - Yahoo Sports",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTkp2ejF2MEwzZHpDbXoyaTZNVUJTZXVEVzNWQlJsTUlBRlNwTDVlWXc2ZFozQ0xLdEpBME1pb0xRaXE4RmtwQnNmWUtoRzQtdWlwOURwYVFIZ3VUV2c4emM3ZklEaUVzY1F4bWo2S0UzVDFZQ2tKQi1PczBPcXdGN1FzTS1LcjZfWTFiSjRWRjdUdTlHNzJhaTQyR1B2Vmt1NUVUT2R0N0o5dw?oc=5",
+     "date": "Fri, 18 Dec 2026 11:02:41 GMT",
+     "summary": "ASU basketball remains undefeated at home, Murauskas extends streak Yahoo Sports"
     },
     {
-     "title": "Arizona State University | Sun Devils, Tempe, Research - Britannica",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBESVNKdXZBckVZOVlrTE1femtzZ1owMG9qMDN1YzI4aTQ3OFBnS1h1VGFsVkdWSlFUYVg5a29YQTlxZy1rNGptSG8zWnNmOW5tSG1JRUVoTFUxZUFuc1ZrN05FcW1zLTRK?oc=5",
-     "date": "Thu, 17 Dec 2026 08:00:00 GMT",
-     "summary": "Arizona State University | Sun Devils, Tempe, Research Britannica"
+     "title": "Cardinals revert to old selves in loss coupled with more injuries - Arizona Daily Sun",
+     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZXYwMHF1ZW92aFdGM1JHdk8zX015eTJWTjJaNGpmZkNSOGh0bXN2ZXdWQjNsd29jSG9LSUkyaU9mZEhpV2FCMHpremQtd2RsRTZ6a3RwV3k4ZVFlR0tJNlB5YUcyTnJYbUlmZ1E3Ty1fSmRIWEMyVWZrU2hST1IzS3BBZjYydU81V0U5ZlpSYzA4OVZHTENsTWVJSnhfdHl1bDBSWTE5S3Y5R18yd2ViWTlOeWE2U0Fab1Q0V0FJQUdJd2NJT0k0N3pYNm8wS0dmYzYzLWQwSnpkeDU0eUhyTXl4YWJkS2NjZWc?oc=5",
+     "date": "Mon, 21 Dec 2026 21:00:00 GMT",
+     "summary": "Cardinals revert to old selves in loss coupled with more injuries Arizona Daily Sun"
     }
    ],
-   "fetched_at": "2026-12-24T06:16:29.120Z",
-   "source": "https://news.google.com/rss/search?q=%28Arizona%20Diamondbacks%29%20OR%20%28Arizona%20Cardinals%29%20OR%20%28Phoenix%20Suns%29%20OR%20%28Arizona%20Wildcats%29%20OR%20%28Arizona%20State%20Sun%20Devils%29%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-   "last_fetch_attempt": "2026-12-24T14:00:06.868Z",
-   "last_fetch_error": "HTTP 429",
-   "stale": true
+   "fetched_at": "2026-12-24T23:01:00.680Z",
+   "source": "https://news.google.com/rss/search?q=%28Arizona%20Diamondbacks%29%20OR%20%28Arizona%20Cardinals%29%20OR%20%28Phoenix%20Suns%29%20OR%20%28Arizona%20Wildcats%29%20OR%20%28Arizona%20State%20Sun%20Devils%29%20when%3A7d&hl=en-US&gl=US&ceid=US:en"
   },
   "sports-national": {
    "items": [
     {
-     "title": "NFL Week 16, Christmas games preview: Picks, predictions, schedule, betting odds - ESPN",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQTM1ZEdxRUw5bm5fNEJKTWUwMFF0ak8zeHhnel9QOXRaT1pFTDR1YlFEMHBsdEJSVFZ2WndVaC1FWFc5dXFqVkQ1ODNnVzR0eDhZeU5RVHlxbjNjUmU3cmQ4TE96Z0lzamEzYURuUTRpbXYyTUhjOUwxTHBRUjZoS2hUXzRCenN3ZjdkM2RyTmo3bnRxaE9OSGpGRUxOdw?oc=5",
-     "date": "Thu, 24 Dec 2026 11:20:00 GMT",
-     "summary": "NFL Week 16, Christmas games preview: Picks, predictions, schedule, betting odds ESPN NFL Week 16 latest intel, buzz questions, news, fantasy tips: What we're hearing ESPN NFL staff picks for Week 16: Packers-Bears, Bills-Broncos, Rams-Seahawks, more The New York Times NFL Week 16 MEGA-preview: Caleb vs. Jordan Love, are Panthers contenders? Rams & Seahawks battle for 7-seed Yahoo Sports Gerry Dul…"
+     "title": "Jake Paul vs. Cedric Doumbe live updates, results and analysis - ESPN",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNkJqa2lfTEZVejM5U2dxdGlncWNDUVQzMGNYUnVoWlBLWUJSQ0ZkaVNYczBPVXlBTEotcUk1dWZVMUpfZVp1MmZjSFpoNU5GSm1IeURuenlTZ3RXVU83enJaZ2E3S3BNcEdMbmd3bEhoWHFwRUp2cU5QdGV1ZWF3ZkpXTzM3STZ5dTh0ZVZrc05ETDlLOC1IZ1FPN1pDaWZzeHBr?oc=5",
+     "date": "Thu, 24 Dec 2026 21:36:00 GMT",
+     "summary": "Jake Paul vs. Cedric Doumbe live updates, results and analysis ESPN Jake Paul takes on Cedric Doumbe in Dubai boxing showdown USA Today Live Now! Boxing: Jake Paul vs. Cedric Doumbe play-by-play, results & round scoring Sherdog Paul vs. Doumbe Results: LIVE updates of the undercard and main event MMA Fighting Jake Paul vs Cedric Doumbe results: Full list of winners & highlights Yahoo Sports"
     },
     {
-     "title": "Jake Paul sends Cedric Doumbe into a frenzy as final faceoff descends into chaos day before holiday fight - Yahoo Sports",
-     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNb0llWUtJZnNsZEM1aXl4MU1heFM3NDE2c29ZaHYwYktrUWpTaENxeS1ySWVBVnFDTDY0dnNpeV9lemlVQmV6VDRPV3JzSlpOelRrdUdfY3BUTTJSY2NvNm5sUUZjTExxbWVCOE5sQ1B1YzVEZ19fZ0xpR0FWLUhXR1czNml3T0R0dnd1aDFCX1VVVUZ1WmU5emUzaEltTXVqOEREeU0xZnJWa1FmM3FGUEJLLUp1LWQzY1NUWFkyTktlQm81Nk54dTVaSjE0WnNKLU9vaDlNMG9JcTRKQl9feG9kRkhpZEVxYWZUUC1Ya29JUQ?oc=5",
-     "date": "Wed, 23 Dec 2026 17:05:17 GMT",
-     "summary": "Jake Paul sends Cedric Doumbe into a frenzy as final faceoff descends into chaos day before holiday fight Yahoo Sports Doumbe charges Paul at chaotic weigh-in BBC Paul vs. Doumbe Start Time, Full Fight Card Details! Yahoo Sports Jake Paul returns to boxing after broken jaw. Is he ready? USA Today Paul vs. Doumbe Results: Live updates of the undercard and main event MMA Fighting"
+     "title": "Week 16 Fantasy Football RB Rankings: Top running backs from Justin Boone - Yahoo Sports",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNemUxTXpvRURTNnp2c0p5SWI4Z2R4dl9jZFdUWkNKbUZ5TGdRYkM0TEMyb19KMDR4RGtGT0tpSXJpMWQyV1A5VnNWSDlqQmZIRzQxaGhZcWltM2EzN28yTWN6aFZITXlybjI0UTdOdmtvOWh6Z29SbjFzdk9QUVpFUngtQlcxM3FmZGIyemJKVHEwUnNsN3pydDdtYUgybEViN3pqc1dycEVpbHdVQnJYeFNZdExmYUtJZzBVLVotWUg?oc=5",
+     "date": "Thu, 24 Dec 2026 18:12:20 GMT",
+     "summary": "Week 16 Fantasy Football RB Rankings: Top running backs from Justin Boone Yahoo Sports Fantasy playbook: Week 16's lineup locks and projected scores for each game ESPN Week 16 Fantasy Football Full PPR WR Rankings: Justin Boone's top wide receivers Yahoo Sports NFL Week 16 fantasy football rankings: Naughty and nice playoff insights, plus best Christmas shows - The Athletic The New York Times Bigg…"
     },
     {
-     "title": "Week 16 Start ’Em, Sit ’Em Team Defenses and Kickers - Sports Illustrated",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9NU2ZRZ2toV1pQRl9vamRWRmpoZWtfR0ZOUEZjTTZZRm1CMzdURUJhSlY3S05ZTnlseHl0bFRsempyTlZOTUh3blh6QnJPd0d3Ykw1eXN6Rjgtb1NmN3hiUFhCNlRKWVVNbjFGTHFKYUpUdVpxdkg4RklicFc?oc=5",
-     "date": "Thu, 24 Dec 2026 01:24:22 GMT",
-     "summary": "Week 16 Start ’Em, Sit ’Em Team Defenses and Kickers Sports Illustrated NFL Fantasy 2026 Start 'Em, Sit 'Em: Quarterbacks for Week 16 NFL.com 6 Fantasy Football Smash Starts: Week 16 (2026) FantasyPros Knockout league pickups for Week 16-17: Ranking the best players for the final weeks ESPN NFL Week 16 fantasy football rankings: Naughty and nice playoff insights, plus best Christmas shows The New …"
+     "title": "Trending Topics: Christmas Day storylines - NBA.com",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBOYV8tOXJ2ekFsNHo5N2F1bXh1em9IUDVuRkZLd1RDeENJSEJtRHFhYnE0bXgzY1pobENSTGFyNjJnOUYtNlFGWjg3SzRLTkd3SlJpeDJscm0xT1AxVGRlMzlpM1p2TVJFOUdmUG1UeVNNcjBSYzlKSA?oc=5",
+     "date": "Thu, 24 Dec 2026 14:40:37 GMT",
+     "summary": "Trending Topics: Christmas Day storylines NBA.com NBA on Christmas Day: Key storylines, bold predictions, fantasy stats and more ESPN 2026 NBA Christmas Day games, ranked: LeBron vs. Lakers, Spurs-Knicks Finals rematch and renewed rivalries Yahoo Sports The NBA’s Christmas Day lineup is here. Here’s what to watch - The Athletic The New York Times Ranking the NBA Christmas Day slate by watchability…"
     },
     {
-     "title": "LeBron stays with Nike, divests interest in youth league; Durant says relationship isn’t over - AP News",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMXVJbXVfYk8yTnJ5U2tNRDI4NnFTOHJlUzVRaUd3T0c0ZDdGT0g2WThSNFpXQ1NTN0hMY0lTc1JqYVhLV3pWSUZTVUtfNjBrRjY3TXY2ZFhUMjF3STNKb1EtS3kxTFpDZFllQzQ3YVlBVkFhRlRrdUNra25BdXJoTkIyaWRvZjBaUlV6Sm9TRXQ4bDFLeEF2ZFRGaWtqR0hfa3pwdA?oc=5",
-     "date": "Thu, 24 Dec 2026 04:22:00 GMT",
-     "summary": "LeBron stays with Nike, divests interest in youth league; Durant says relationship isn’t over AP News LeBron James dissolving interest in competitor to Nike youth programs ESPN Nike’s Grasp on Elite Youth Basketball Is Starting to Slip WSJ LeBron stays with Nike, divests interest in youth league; Durant says relationship isn't over ABC News - Breaking News, Latest News and Videos Could Kevin Duran…"
+     "title": "Patriots’ Tommy DeVito Has Remarkable Monday Night Football Coincidence - NESN",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMS14eUhvSjFsUnVTZVkwOHhxUG9fRVlTZE5hOFVOZnNkZWQtQzFmb0RrYTNoNS1aQWlHODlKUllZTnFieVNjakRzcTJRdUVZUHlXMVU3QkpaNUJNUmZNNkpMdmNPd1BQMGRlYXBMNWM5LUZJeGktdkdpQ25rSXNBZldQRlJmcnZ5TGVIVFhuZTVxQ05DaUZmdUtndlVjZ2RpTFlwREg4TzNVVzZ3WFB3UHZ1Y3k3SXRjRlBmWV9yMzFlOGZxV0xXZ2dXVE5SMGZvdmlpNA?oc=5",
+     "date": "Thu, 24 Dec 2026 02:26:27 GMT",
+     "summary": "Patriots’ Tommy DeVito Has Remarkable Monday Night Football Coincidence NESN Patriots QB Tommy DeVito, the AFC Offensive Player of the Week, cooking up something good with Josh McDaniels The Boston Globe Patriots QB Tommy DeVito, Panthers QB Bryce Young highlight Players of the Week NFL.com Tommy DeVito named the AFC offensive player of the week NBC Sports AFC playoff picture: Ranking wild card co…"
     },
     {
-     "title": "Liberty vs New Mexico Prediction, Odds, Time: 2026 Frisco Bowl Picks - Action Network",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWlBNaURQTkNoMEVUeHBBZ3dhYmFZcEx0dUZFYi1CaGtKVTF5OUEwNkxsSExIaTVKSVJfSDBGdFFvdGJIX3c2RmNFaFBrQzFEdVluY29BZlk1SlpPdzcxTER0dFZkaGJiSno2SndjQllfUWV5LUc1M3J5enlmMDFqUVhyeTdXRkpFNy15Y3hVdFpKTTE2bzhRR3NCTXVYWGFVQXBBdjYtUE1iVXBKZkNZVGgzWG1Uc1pkQnQ1YUtuMkpWYjg?oc=5",
-     "date": "Wed, 23 Dec 2026 23:49:00 GMT",
-     "summary": "Liberty vs New Mexico Prediction, Odds, Time: 2026 Frisco Bowl Picks Action Network New Mexico 34-20 Liberty (Dec 23, 2026) Game Recap ESPN New Mexico, Liberty will play at facility smaller than (nearly) every college football stadium USA Today Liberty vs. New Mexico Prediction, Odds and Key Players for College Football Frisco Bowl Sports Illustrated One More for History: Lobos prepare for Frisco …"
+     "title": "NFL Christmas predictions for all 3 games, plus playoff clinching scenarios and Week 16 picks - CBS Sports",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWVRrQnFQOHowdjd4ZmRJVnc1VVYzMEhFR0M2Yl9FVGVrYjZKeklDQW13dWdPOEQ1R04tcmRldWpMYjl3X21UQk42ZzBrZThSUnNKYzFSZzFmelRnd0Jsd1QtSDNibnZEODczS3RIcnJaWUVGaVM0NHNXb3NmRGVVdEh5czBmVDgxYzRjT1l5SDNyU25FbjBhZXhOaDY5QQ?oc=5",
+     "date": "Thu, 24 Dec 2026 18:56:29 GMT",
+     "summary": "NFL Christmas predictions for all 3 games, plus playoff clinching scenarios and Week 16 picks CBS Sports NFL Christmas slate: Two must-know storylines for each holiday game NFL.com Is there a 'Thursday Night Football' game tonight? NFL Christmas week schedule Yahoo Sports The best way to spread Christmas cheer is previewing high-stakes NFL games for all to hear The New York Times NFL Holiday TV Sc…"
     },
     {
-     "title": "NBA awards expansion franchise to Las Vegas, which will join for 2029-30 season - NBA.com",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYXZya3dNOUpDUXlMMVhCcFdxd1k0QTBOZXJMb1M0ZjlIN1RqdFlDWDFNbmhZNXp2WGlXYTZVb1M0UWFmbk4ybVpnblRIbndQTXo3SDJpRFZZWjQxUUROWXpHMDBaNHpNeDRNaFlUZWZYS1hyLXIwNGx0N3MwaTNXSHhadGxKSzFBbVlndlM1WnNxd0dzbEFzd3gtQ2VnT3ZXXzVQUGJB?oc=5",
-     "date": "Tue, 22 Dec 2026 23:50:37 GMT",
-     "summary": "NBA awards expansion franchise to Las Vegas, which will join for 2029-30 season NBA.com NBA owners unanimously approve Las Vegas expansion team ESPN Adam Silver explains why the NBA approved Vegas' expansion before Seattle, 'confident' Sonics deal gets done CBS Sports NBA commissioner 'pretty confident' in Sonics' return to Seattle The Seattle Times Developers propose NBA arena in 26-acre Las Vega…"
+     "title": "Bucky Irving deletes retirement post, says things are improving - NBC Sports",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTFFPNEVJY1htemNCd2R6X0RMUVQwTnhzRjZNOF9pRWxWSGF6ZDVxTmt5ZkVOZ3RnZWthczVxbE9Kc2wxOUttX0tPY3V3QWtQYlkwbGQ1eldCejIxTm9ULXhjd2NWcl9FX21xNFFVRmRzeXY5N3NaUVFoUTVVS0J4RXFhS2FaNTgwS2FhM3pJWDVmYXhGYUNEemo4VjlzRFBUeW4zakdKNDlndHFGZWx0bUt6akRBb2hGNDllUy0td3FLUQ?oc=5",
+     "date": "Thu, 24 Dec 2026 15:50:35 GMT",
+     "summary": "Bucky Irving deletes retirement post, says things are improving NBC Sports Bucky Irving update: Bucs RB hints at possible return on Instagram after deleting several posts CBS Sports Bucs' Bucky Irving shares social media update amid retirement talk USA Today Buccaneers-Falcons Injury Report Dec.23: Anzalone and Irving Did Not Participate Tampa Bay Buccaneers Bucky Irving Says 'Rainy Days Don't Las…"
     },
     {
-     "title": "Josh Allen's Epic Christmas Gifts to Bills OL Revealed in Trending Videos and Photo - Bleacher Report",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNVNfMUo4c2xhYlJiVWpvQTdsU2tkbmNXMUdyS1RzdldhcHpvQWZHelhnRUpZeUpmVFJQU1ZFSGIxQjRFMG5EbFdBLXd6eWNCSVBvYlNQMGFsZURyTVFoWWVXeFFQLUpnYkJnZlhPR3MwdkdsUWk0Ym5KT1VzWEhocU1Va25BQWNzOExxZmFudFE1MVhJZkFVNzNTeFkyWm1hbTBEVnVzY19VYTZkUWZVSExUa3RJbFZuNDlib2FR?oc=5",
-     "date": "Thu, 24 Dec 2026 00:04:59 GMT",
-     "summary": "Josh Allen's Epic Christmas Gifts to Bills OL Revealed in Trending Videos and Photo Bleacher Report Josh Allen gifts Bills offensive linemen Can-Am Defenders for Christmas AGDAILY “Can He Gift James Cook a Touchdown,” “So Performative”: Fans React as Josh Allen Surprises Bills Teammates With Off-Road Vehicles for Christmas Yahoo Sports Why Josh Allen Wanted to Get His Buffalo Bills Teammates a Chr…"
+     "title": "5 things to watch in the Chicago Bears-Green Bay Packers game on Christmas Day — plus our Week 16 predictions - Chicago Tribune",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcHFlN1FZa2pBdDBIRDlwZHNYZms4ZU1udm9sSURWbFYzWDJTLXJSTF8zRVZVS0U5OUROUzFrc3dNTlVLbjhfMUhEa0JyOERYblptZEhEVVlsQ0dWb0ZRc2xhNEg2Qmp2eWhTNmNVZnRFMTd5blBqbVk0Q1YwU1F0QnFnSW1KOEVQQTF1XzhNSC1FRFJfS3pJTDFiVUs?oc=5",
+     "date": "Thu, 24 Dec 2026 21:17:34 GMT",
+     "summary": "5 things to watch in the Chicago Bears-Green Bay Packers game on Christmas Day — plus our Week 16 predictions Chicago Tribune Best bets and top prop plays for Packers-Bears on Christmas Day ESPN Game Preview: Packers vs. Bears | 2026 Week 16 Chicago Bears Mike's Mid-Week Chat: Will the weather affect Packers-Bears on Christmas? Green Bay Packers – packers.com Chicago Bears vs. Green Bay Packers: K…"
     },
     {
-     "title": "UCLA Basketball: What the Protect College Sports Act’s International Cap Means for the Bruins - 247Sports",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPU3RTZ2hTNlF5T241QUt6VjJPZm9wZkMtdWppYTN0MnlXcDk5cUZva2lBSmxxcGlZQmtOQkdsSDBCTXZxS1M4MXBUaWxnU3k0OEl4c1JKbE10RHZpUC1ucFMyaV9xWm9tYVBBOHZyOUg1MlhVZ0pYVTNDQWJtOTJpZ2ljMDVnb0Y3cGZMYUYzNkdoZGh0SWtPRXYyU1RHSzRZWjEzZTZubjBxNWtyRkRQdmhFN1ZxX0cwdnRlMlJYVFJuZV83RU83RWl3MzBBWVRkVlJz?oc=5",
-     "date": "Wed, 23 Dec 2026 19:13:49 GMT",
-     "summary": "UCLA Basketball: What the Protect College Sports Act’s International Cap Means for the Bruins 247Sports Choose wisely: Protect College Sports Act raises the stakes for athletes chasing transfer portal paydays | OutKick Fox News New federal rule could force Minnesota colleges to rethink hockey rosters Star Tribune PCSA’s international cap leaves Michigan college hockey teams bracing for impact The …"
+     "title": "NFL news roundup: Jaguars QB Trevor Lawrence clears concussion protocol; Broncos LB Alex Singleton (ankle) to miss rest of regular season - NFL.com",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSXE5TnZYS29uUHU0dHZnVWZoUlVKbjZ4Z1ZtOV9melBZWkFraklCMG9zc1pqU09JY0lfc3ppWnFGZ1l4bmhTY3hQRGMxNnUzTEVQakFmYU5nb2t3N3p6bFZma0txU3ZwOEs0dlRIc1Rxck1ZbEJYTmNHR2gtcE40d3M3c1laU25RamRMZA?oc=5",
+     "date": "Thu, 24 Dec 2026 20:36:00 GMT",
+     "summary": "NFL news roundup: Jaguars QB Trevor Lawrence clears concussion protocol; Broncos LB Alex Singleton (ankle) to miss rest of regular season NFL.com Sources: Broncos' Alex Singleton has ankle procedure, targets playoff return ESPN Broncos OT Mike McGlinchey is questionable NBC Sports Alex Singleton injury: Broncos LB, NFL's leading tackler out until playoffs after ankle surgery, per report CBS Sports…"
     },
     {
-     "title": "Can Packers avoid another embarrassing loss to Bears at Soldier Field? - ESPN",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNHA5dDZTeVl3bXhUSlI3SzN6Yzk0eTlsNk5rdHg0MnVyOTY3SnFCMHdjM3Z5d01zZXBqZ2RCY0ZQMnExblE5dFpOemxTMFpKMm9jWmM0cFVaWU04MUR4VkNUUGYxZndQSElBdkFBbjVVMkRwLWtIVlIzVnhmVlM3VE1VVW5ZU3ZCQl9rYm5RVjJ2WFVKT3VGVEVuWGc?oc=5",
-     "date": "Wed, 23 Dec 2026 11:00:00 GMT",
-     "summary": "Can Packers avoid another embarrassing loss to Bears at Soldier Field? ESPN Packers QB Jordan Love Singles Out Bears DT Jeffery Simmons Yahoo Sports Bears embracing fierce rivalry with Packers Chicago Bears Mike's Mid-Week Chat: Will the weather affect Packers-Bears on Christmas? Green Bay Packers – packers.com Packers Wire staff predictions: Week 16 vs. Bears Yahoo Sports"
+     "title": "A 2 a.m. call to Trump, a few Busch Lights and the college sports bill that wouldn't die - USA Today",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOc3AwVTVQYlRZSnhWSUY2bDBTMHNGSVNjWmZUSkNlQjl3MFVzeHVZWE53Q1VNbm13Y2JiaWhUV0c0MlBsNGM1dG40cHljalNzSmtmVTlnNVgybXJXZ2RmT29WdFozRDNZVkVoVUpPLXZBV3QxTUtTTFBQZXgwR08xeTVzTWZ2bWpDZ2JiemtMUWNwOUNHMnZyOUlIYzJaeUZtaXhOUFpWV1oyOWVYaVctaFJ2cTBEOEoydTI0Y0FVbkJtT1NyOWZXQ01odUZuWm8?oc=5",
+     "date": "Thu, 24 Dec 2026 14:10:00 GMT",
+     "summary": "A 2 a.m. call to Trump, a few Busch Lights and the college sports bill that wouldn't die USA Today Connelly: Pros and cons of the Protect College Sports Act ESPN A new restriction on international athletes is sending shock waves through college sports. Its effects could crush some teams CNN UCLA basketball coach Mick Cronin rips PCSA's international player cap as 'clearly discriminatory' Yahoo Spo…"
+    },
+    {
+     "title": "Fantasy Football Start 'Em, Sit 'Em Thursday Texans vs. Eagles Week 16 (2026) - RotoBaller",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUXc5Q1hrS0Z2TENwWC1hMm5DU0o5WFZDOTlIVVZYdFJiaHl6NTFBOHRMN0h1SkRRVmMwT0VGZlRSNkRFQ2hSUTlURWIxc1pid1ptYnBGbFdScUFjQ3dSXzZoeS1Fcm15ZVlCUEdhMlluTGN1aVk5UVpHcl9tTFBSQmx4ZlVGVjdCS3FTMVRIdGdtVDB1T3NRZmlPZTRaN3VxVG1TNTBfQWZ3QQ?oc=5",
+     "date": "Thu, 24 Dec 2026 16:45:00 GMT",
+     "summary": "Fantasy Football Start 'Em, Sit 'Em Thursday Texans vs. Eagles Week 16 (2026) RotoBaller Best bets for Texans-Eagles on Christmas Eve: Tips, analysis and prop plays ESPN Texans try for first ever win over Eagles NBC Sports Texans vs. Eagles By the Numbers: Is a Christmas Eve First Coming in Philly? Houston Texans Texans vs. Eagles Injury Report Philadelphia Eagles"
+    },
+    {
+     "title": "San Diego State vs UNLV Prediction, Odds, Start Time, Picks: 2026 Hawaii Bowl - Action Network",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTmhMR2V3VnZ1M2prSHR4aTl4Y0JUc3hHLWlUMjVXOTlyYm9KM3otbnk5UkRINEc5UHBxMUxtY0RYSmFiZ0JreWYyWHJLY2N2cFcwcTRfbHpWdnZlME5zV1pTVWZLeXZ5LWRoWFJUMTNVN2JqVXRoZW56Vllqby1vVGZrbV8yUmNFUkFMV05OaVhFVkpCM3VyajZhWFJKVnRmbzVmS3RtSmFXWDVJSGNWVlhET25ZemE3NkU3cGZiT2dEWVdkeXc?oc=5",
+     "date": "Thu, 24 Dec 2026 17:43:00 GMT",
+     "summary": "San Diego State vs UNLV Prediction, Odds, Start Time, Picks: 2026 Hawaii Bowl Action Network 5 Things to Watch in the Hawaii Bowl: Depleted Aztecs meet UNLV to close out season San Diego Union-Tribune 2026-27 College football bowl schedule, odds, betting, picks: Best bets for UNLV-San Diego State Yahoo Sports San Diego State vs. UNLV odds, prediction, time: 2026 Hawai'i Bowl picks from proven mode…"
+    },
+    {
+     "title": "Paul vs. Doumbe results: Alistair Overeem makes boxing debut with demolition of Errol Zimmerman - Yahoo Sports",
+     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNbkxhdXIxTDBVSERLY1otMVZWMVhhQTl0elpiRGo2T3R6b1Zza2tjREViY1pkclAxUjE0UGVzcjhKOWNXR0hsOE1WRVgxSGhnWjVqbjhCMjdOOTBNNVlqT0FMQzhhdndEZmF5dWd3OFg3all1T3N4Y3otS0o5THphdm9paDFMell0Rlg4UWtLeU11U0tleC1lWjNFREp5aWNXSm41R2dBYzFDbi1hbWo2NXV0eHVHS1l5R1ItM2FtS2xzaThRYkpsNW0tM0FObWQ5d0otNHEtY01LRlpfX0trTnFiNllBRE5Xb3E2MWNSY21PS1Fo?oc=5",
+     "date": "Thu, 24 Dec 2026 20:56:11 GMT",
+     "summary": "Paul vs. Doumbe results: Alistair Overeem makes boxing debut with demolition of Errol Zimmerman Yahoo Sports Alistair Overeem wins boxing debut by TKO, calls out Rico Verhoeven MMA Junkie Alistair Overeem KOs Zimmerman in Brutal Video to Win Boxing Debut on Jake Paul-Cedric Doumbe Card Bleacher Report Paul vs. Doumbe video: Alistair Overeem demolishes Errol Zimmerman with brutal 5th round knockout…"
+    },
+    {
+     "title": "Bleacher Report's Expert Week 16 2026 NFL Picks - Bleacher Report",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNS1xX1ZCT0xSa0FadDdCTHJDUzdudk83VE0ybnQxZ05UcFU5NUtjWXlvd0RaaE5WUzdIRUFTekZjckg3dmpWdU1sUnhvS2dBYW9QTjlQMHA5LW9xSVY0NG9YcVoyVXRQVGd6dlpxLXJzWmc0X0MwNzNSU1duVEgxZ2RPRWZWT3pBaG5vczlCSkY5aDNJLXc?oc=5",
+     "date": "Thu, 24 Dec 2026 12:53:24 GMT",
+     "summary": "Bleacher Report's Expert Week 16 2026 NFL Picks Bleacher Report NFL Week 16 latest intel, buzz questions, news, fantasy tips: What we're hearing ESPN NFL odds, picks, predictions: Week 16 parlays for favorites, underdogs includes Jaguars, Chiefs CBS Sports Week 16 Naughty or Nice List: Start Jordan Love and Emanuel Wilson on Christmas NBC Sports NFL Week 16 MEGA-preview: Caleb vs. Jordan Love, are…"
+    },
+    {
+     "title": "Josh Allen and Bills face one of the NFL's toughest red-zone tests - Democrat and Chronicle",
+     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQdmJ1eWNDZ1d2amUyMW1lQnhMSmNiUUZLbjY2SUVJRDlLYTRSeWNpbTI5U0RTU2Vfbmp6TXcyaXBObjZvRGFPS3FnYkoxSURyMWk5WmpLQk03WHJrbTllUllpdDJFeFViY0RBdVpTZnMzLXhHRlZBX1VIWHJOUW1KTnJoQkN2RkhLLWVmOVI1YUdQR3c5eHB5QkdFdTh3bU8wRHltNW0yWFNROW1UdTQ3M0R5VGlwZlRLOVFEMDFrZUc3TEZhOWpLQ1NXTmNhOE52Q3FPWFo1N0tVRmdocFJPakJBcDJ0RDdEcGc?oc=5",
+     "date": "Thu, 24 Dec 2026 08:00:00 GMT",
+     "summary": "Josh Allen and Bills face one of the NFL's toughest red-zone tests Democrat and Chronicle Revenge game? No. 1 seed? Bills aren't feeding into Broncos hype ESPN Why Buffalo Can Win the Battle in the Trenches Yahoo Sports Bo Nix’s last game vs. Bills had euphoria and heartbreak. The rematch is part of his climb back - The Athletic The New York Times Renck: Bo, Humbug! Hey, Bills Mafia, Broncos with …"
+    },
+    {
+     "title": "LeBron James Divests From Futures Basketball League After Nike Drops Kevin Durant - Forbes",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVGVHMjNzeTQ3a25XT2JyR0FyNVpOVWpPSENnS2NIcXFsNE1JMHpQTDZLTDNxampSVEFNX0lsTzdiaTBMdWxhSzZPclBXTENvQjdsSkV1M3I1ejh3RHpNVmUtSXNGZ0xkWEFRTjBHUFNnd1o3TXJGTWJfZ0FIc0RLbEhUY1Z1eVQ1S20zWTZMSjBBdXRBTV9PcVByM2UyWm42c2xZQ00xOURSRVNFaE5tRHR5bzU2MUFIMlZDMzRnNVQ3RGVzYVAxUEZhTmMwN0c2?oc=5",
+     "date": "Thu, 24 Dec 2026 06:03:08 GMT",
+     "summary": "LeBron James Divests From Futures Basketball League After Nike Drops Kevin Durant Forbes LeBron James dissolving interest in competitor to Nike youth programs ESPN Could Kevin Durant sue Nike? How lifetime contracts work, why the shoe company might want out - The Athletic The New York Times Sixers Notes: LeBron, Slump, Maxey, Brown, More Hoops Rumors LeBron stays with Nike, divests interest in you…"
+    },
+    {
+     "title": "Week 16 Injury Report (Panthers) - Steelers.com",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8ySlBVYlRFM2NGNlNGSlp6NFQyNHRvX2lGX0FBemxLN3NDbF9Kc1BSSUE4VEpPYTFnck5ENFJuc3RkakNRb0ExbE02eVlLUFlBSGFHLXJ3ZU5wenZPUWRFRTItVFJCWUszbVpXeQ?oc=5",
+     "date": "Thu, 24 Dec 2026 20:53:56 GMT",
+     "summary": "Week 16 Injury Report (Panthers) Steelers.com Pat Freiermuth misses second straight Steelers practice NBC Sports Chris Boswell remains on Steelers’ injury report; Nick Herbig, Pat Freiermuth added to it TribLIVE.com Mike McCarthy ended his press conference by walking out of the media room, then walking back in ahead of Will Howard and announced: \"I want to introduce you to our quarterback, his nam…"
+    },
+    {
+     "title": "Cowboys' CeeDee Lamb upset he has been fined 'well over' $200K - ESPN",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTlhjTFBrOThveEk1WndxdE5XQjZsSm9TOFV0OEtEVUlFQ21WVUhmMUJSYWFhdG0wbnBPNDNiakEyZXhNTGlkSGQyeWJpczJsOGtZSkJGWU1pR0lOS0thR09SUW1ZWmNnVGtKSm9WNUhZMU5HeUlyRnR6WHJjenpUVE5hTGxSbHlUbWxqZkVsQQ?oc=5",
+     "date": "Thu, 24 Dec 2026 15:25:00 GMT",
+     "summary": "Cowboys' CeeDee Lamb upset he has been fined 'well over' $200K ESPN Cowboys’ CeeDee Lamb vents about NFL fines: ‘If you don’t want me here just say dat’ The Guardian This Really Grinds My Gears Bleeding Green Nation CeeDee Lamb on recent NFL fines & putting ‘best film out there’ Dallas Cowboys | Official Site of the Dallas Cowboys Cowboys receivers go off on social media with frustrating season ta…"
+    },
+    {
+     "title": "Schrager: Seahawks can ‘put an end’ to Rams’ narrative with a win - Seattle Sports",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOHFQZnZnVjlfNjMzZC1jank1dzdyWnhqYWFIaFl3WDBPa05kQTFsRFBiN1V0QTVrdlExLVM2UFYzZ2tMZ280RWViaFFqZVRPeGs0dXZBVUZMbE5uMGwyTWcxN3p2RUYwelNOdU1lZllnbXFfb0YyUC1xYlhvdHRkdlVIRFNGdlpnNXRlY2lNVjhWeWFWR1Z6WVdmcGU5N2k4UnhEM2pZOVRDbDVZY0xpZlRnNHRzZGc?oc=5",
+     "date": "Thu, 24 Dec 2026 03:13:52 GMT",
+     "summary": "Schrager: Seahawks can ‘put an end’ to Rams’ narrative with a win Seattle Sports What To Watch In Seahawks' Christmas Night Game vs. Rams Seahawks.com Rams vs. Seahawks: How to watch, start time, odds and prediction Yahoo Sports Best bets and top prop plays for Rams-Seahawks on Christmas Day ESPN From the Podium: Matthew Stafford, Sean McVay and Myles Garrett preview Week 16 Christmas night matchu…"
+    },
+    {
+     "title": "Bijan Robinson remains out of practice Thursday - NBC Sports",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSzN1MkFwcWhFcU5ILW1RX0VHbHJnMTdlZDBtODNad0dVOFA5QUUtZzRPNlpwQWtraVZWcENVbUFaaEtCUml1S01mYS1DXzBtd1dibi1qTnBsdTRqWENUNHplMnRLWVp5V2JIOHY3T0E5TDNkWmZ0ZE15dE5qZ1J4Yk1sZDdfT3FmNHU2Ynh6SHJBa01wMEE3b2NuOUlzdXF2Q05uRFhxTFVpNERyYWc?oc=5",
+     "date": "Thu, 24 Dec 2026 21:27:37 GMT",
+     "summary": "Bijan Robinson remains out of practice Thursday NBC Sports Falcons injury report: Bijan Robinson does not practice for second consecutive day Atlanta Falcons Bijan Robinson Not at Practice Again on Thursday - NFL News | Fantasy Football RotoBaller Notable injuries, news from Sunday's Week 15 games: Bijan Robinson exits with knee injury NFL.com Bijan Robinson injury update puts Falcons RB one step …"
+    },
+    {
+     "title": "MLB says it has lost money 7 straight seasons in letter to Congress defending salary cap push - PBS",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTUJlWmJzTlVxNDRBNkRGUnV6SVItLXZkWlduUTA2ZURnekcyblFVWTU2YWp6VVZjcHNuTjM0c1BjZTNnVTkyWWlFVElrNTRiZk5RWWRObEJLZ1dxLWNDY19jZS1icmtLQ0U3cTdNZmNoYWdqWnVVT2ZTR205LVZhTVZwNmV2QVB2VnFycDRJb3pSVDl5NmJNeHRRamY2c3EzYUFGMUtBTWxqVS1YN25uc0JsNlJpYjF3VjV3Zk1vZzdhZk9LN1dfag?oc=5",
+     "date": "Wed, 23 Dec 2026 19:36:15 GMT",
+     "summary": "MLB says it has lost money 7 straight seasons in letter to Congress defending salary cap push PBS See more headlines & perspectives on Google News"
+    },
+    {
+     "title": "Lakers’ TV contract reveals what announcers can and can’t say on the air - Awful Announcing",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNXJsVHAyMzk4RGlOSHpGcS1Mb3BodzBrUnJMQjV3eTBGZFlpSE9RenFKNGNYcGZVNUU1bWlZc1BKRk1qZWUzSWZMM1duanRYY2szcks0MTRuanZOdlNqWHdoRFBYeTRhN2w5bHQ2eFVWd0htcFprbVRpTVluc3BsNF92b0NxM2phZ0R3VXBzQQ?oc=5",
+     "date": "Thu, 24 Dec 2026 16:50:22 GMT",
+     "summary": "Lakers’ TV contract reveals what announcers can and can’t say on the air Awful Announcing Lawsuit asks judge to rule Charter has 'no obligation or liability' under Lakers' TV deal ESPN Spectrum SportsNet reportedly sues Lakers over ending $200M-per-year TV deal Yahoo Sports How the Lakers-Spectrum rift could impact your favorite NBA team - The Athletic The New York Times Spectrum files lawsuit aga…"
     },
     {
      "title": "Stanford vs Oregon State Prediction, NCAAF Odds, Expert Picks: Best Bet for Cardinal-Beavers - Action Network",
      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdVFxYlRMZE1JTFJUZkNybFdJWlBXVjN0SmtKQkx0MXhyNzBHVzFqRGlpVldJdmJ4WTRjYkJFQ0lmNHItb2NWajdBSEIxZVN3alBkRzdLelNqdXJ6OHZDdFdOWWhJbzNQRDRDaEVXUVVCUVJxblRIX2l6LWhneEY0cDlUeXlTRDJxMHo0WHpzM1hsZjJhX21qa3hJbHZ6N0l6TmZrUEY0aG5sbzQtVXhEMEUxUmtVYzBGaE5ma2drU2ZMeERfM1lVTEVubGRXa2o4dHc?oc=5",
      "date": "Wed, 23 Dec 2026 22:47:00 GMT",
-     "summary": "Stanford vs Oregon State Prediction, NCAAF Odds, Expert Picks: Best Bet for Cardinal-Beavers Action Network 2026-27 College football bowl schedule, odds, betting, picks: Best bets for Stanford-Oregon State Yahoo Sports Stanford 50-35 Oregon State (Dec 23, 2026) Game Recap ESPN The sounds of college football are back in San Diego FOX 5 San Diego & KUSI News What time, TV channel is Oregon State vs.…"
+     "summary": "Stanford vs Oregon State Prediction, NCAAF Odds, Expert Picks: Best Bet for Cardinal-Beavers Action Network Stanford 50-35 Oregon State (Dec 23, 2026) Game Recap ESPN Stanford hands Oregon State a lopsided Poinsettia Bowl loss OregonLive.com Stanford caps breakthrough season with Poinsettia Bowl rout of Oregon State The Mercury News Poinsettia Bowl Livestream 2026: Where to Watch Oregon State vs. …"
     },
     {
-     "title": "MLB commissioner Rob Manfred responds to congressional letter — and uses the Pirates as proof a salary cap is needed - Pittsburgh Post-Gazette",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaE5ia0J3UEkyd012bFk0dFJ3RTZ0ajdhTm9NazJvb2hvbjdpRFVPa0JoUFgzc1hKeGJDU3ZLWlNPRzhCSklrSmY3UGRNYTRBM0RMNkUwNDVVeEp6UTNYc1hNZGVHZzFFdzVCVmNhUmlvMzh5QW5DOHhTeTB4amd1ODVJQ0VxM3pkeEtxdzlYOU1EWnBNSzRvMXNnclNRY3FJT1k1VVlXRUVqQ25zVmhaTks5VTM?oc=5",
-     "date": "Wed, 23 Dec 2026 20:09:00 GMT",
-     "summary": "MLB commissioner Rob Manfred responds to congressional letter — and uses the Pirates as proof a salary cap is needed Pittsburgh Post-Gazette Manfred, in letter to Congress, says MLB has lost money for seven years ESPN MLB commissioner tells Congress: Tarik Skubal should still be a Tiger The Detroit News MLB doubles down on salary cap push in letter to House Democrats - Live Updates Politico Atlant…"
+     "title": "Donte DiVincenzo and one of the fastest Achilles recoveries in NBA history - ESPN",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQkdwdExjQ1E2QTRqc3VCY3Qxb3V5T2ZaUzhlLWRxRXhkOWoyN1poWTZHbEdUdjZ3NHdpTlAyX09HZUhBc3RPM2h1RXI0bHRfU0NJWmR5NWxYTWJ1ZUxodWtjXzdpRWoySndFWEFQbUVFLU1EX2h1SThFTEl0WV92c1BiVm9JZWItWlVCVVVnT0xBZVdobkZ4eE5oSVBxdw?oc=5",
+     "date": "Thu, 24 Dec 2026 12:00:00 GMT",
+     "summary": "Donte DiVincenzo and one of the fastest Achilles recoveries in NBA history ESPN DiVincenzo to make season debut on Christmas NBC Sports Wolves get Donte DiVincenzo back for Christmas, giving team needed boost Star Tribune Donte DiVincenzo to return from Achilles injury on Christmas vs. Thunder, marking one of the quickest comebacks in NBA history Yahoo Sports Timberwolves’ Donte DiVincenzo to retu…"
     },
     {
-     "title": "Week 16 Injury Report (Panthers) - Steelers.com",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8ySlBVYlRFM2NGNlNGSlp6NFQyNHRvX2lGX0FBemxLN3NDbF9Kc1BSSUE4VEpPYTFnck5ENFJuc3RkakNRb0ExbE02eVlLUFlBSGFHLXJ3ZU5wenZPUWRFRTItVFJCWUszbVpXeQ?oc=5",
-     "date": "Wed, 23 Dec 2026 22:18:59 GMT",
-     "summary": "Week 16 Injury Report (Panthers) Steelers.com Steelers QB Will Howard brushes aside 'auditioning' narrative, focused on winning ESPN Is Week 16 an audition for Will Howard? Not if you ask Steelers' latest starting quarterback. NFL.com It’s not how they envisioned it, but the future is now for the Steelers’ QBs Pittsburgh Post-Gazette Will Howard's girlfriend Skyler Skoglund shares her NFL highligh…"
-    },
-    {
-     "title": "Rams only have two paths remaining to reach NFL postseason - New York Post",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZW1neU4xZ0lwb3BDQlh1d2dvYnlka3pPZnp2X0M0SFZBSjRXZnMxb25WVU02WFJiRm1NdllfZXpwNURIbE1EWnJNWk1UVmJFc2s1bXBuNFJjWmp5czZqN0haRmxHQWxuUWZWdmg0Vi14M2EwTG5Fa3RoLU1LYVNfcmVfSnktOUFhajlTMHZYTGRoUGhmalRBNlIwWlViQQ?oc=5",
-     "date": "Wed, 23 Dec 2026 13:00:00 GMT",
-     "summary": "Rams only have two paths remaining to reach NFL postseason New York Post Seahawks Embrace Playing On Christmas: ‘We’re In The Entertainment Business’ Seattle Seahawks NFL Christmas Day preview: Rams facing last call on their playoff hopes in showdown vs. Seahawks Yahoo Sports From the Podium: Matthew Stafford, Sean McVay and Myles Garrett preview Week 16 Christmas night matchup in Seattle Rams Sea…"
+     "title": "What does a possible win over the Chiefs do for the 49ers? - Niners Nation",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOanp0clRYYzVLRW9RZ0tZQUt1aFhnRm5JRC03d05uakttZjV5MUVKOG5Fck1rSXVkX05BNDNlNWgzVEh5cUdJSEF2SmJaSXA3T2RLVUxmYmpOVk1SNEVXc0xWNlA0Z00zNnUtZld3TXFNWVpuY0RmdFlMd29jOXNIV0JKRWYxdHNvUUpJMTVkMVV6ckVrSEVydlhlcTZ4SVN2Tlp0N2RFMXQxR0tHSVBEMklkMXRVWHhlZ3dqTzJkNA?oc=5",
+     "date": "Wed, 23 Dec 2026 21:03:14 GMT",
+     "summary": "What does a possible win over the Chiefs do for the 49ers? Niners Nation Week 16 NFL picks against the spread, predictions for every game: Can Chiefs keep up with the 49ers? Yahoo Sports 49ers seek to end skid against Chiefs with No. 1 seed in sight CBS Sports Morning Report: Shanahan Previews Matchup Against Chiefs, Roster Moves 🗞️ San Francisco 49ers Andy Reid & Patrick Mahomes talk ahead of Su…"
     },
     {
      "title": "Eagles place RB Saquon Barkley, QB Joe Milton, and iDL Byron Young on injured reserve - PhillyVoice",
      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYjZ4c09wbVp1Mk9aQkd4TzZxMXBSTlo4M1FaNEVxeElVZkQ0Umd4MVc2em9yVlUwRVN0VUlZVk1JWVdxZW5vYmVnWEJNOTBzSUpFck9rTGwtazdTQUJIWTI3LTBpZEhldGZXdXdpa3AzVnFnMkZyMGFsekVhYVFrdU9yQ18xUWM0THhETXZqSnZuVnllaXl5RGllMA?oc=5",
      "date": "Wed, 23 Dec 2026 21:21:30 GMT",
-     "summary": "Eagles place RB Saquon Barkley, QB Joe Milton, and iDL Byron Young on injured reserve PhillyVoice Eagles place Saquon Barkley on IR, ending RB's injury-plagued season ESPN Eagles pull plug on Saquon Barkley amid recurring injuries as team's disappointing years winds down Fox News Eagles place Saquon Barkley on IR, ending RB's injury-riddled season NFL.com Tight end Dallas Goedert slated to return …"
-    },
-    {
-     "title": "Bills vs. Broncos prediction, key matchups in high-stakes Christmas game - Democrat and Chronicle",
-     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWkJtVmkyeDRVMVlkc0gxek54YjNCU0hDdkZGbTByQzVrRHVzd2NteVU1SzBSVi1aY3R5NUJWNGZLTU1OZHVZR09BcEl1dXFxVklTOW9xMmhCOE1iMzN4eXFlS0VWTkZYWEhCdTVaejJoclVpcVpIOXVqQ043YXBMb0tMcU82c2JJX0JaaWM1YXo4cTBmY1h0cVV1azZDNjEtcEZhdGZjRVlmcGhWekZZSloyM0JGX2R0SWd2WmMzU29nWnBVTWN3SnBsZVlFNm5jSXdrUkI1TzctNDdPTlE?oc=5",
-     "date": "Wed, 23 Dec 2026 08:00:00 GMT",
-     "summary": "Bills vs. Broncos prediction, key matchups in high-stakes Christmas game Democrat and Chronicle Revenge game? No. 1 seed? Bills aren't feeding into Broncos hype ESPN Bills-Broncos preview: Why James Cook could be the key to avenging Buffalo’s playoff loss The New York Times Sean Payton Makes Josh Allen Claim Ahead of Broncos-Bills Christmas Showdown Yahoo Sports How to watch, stream and listen to …"
-    },
-    {
-     "title": "Tommy DeVito named the AFC offensive player of the week - NBC Sports",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQXl5NlpsRWJYSXk4a1E5TWQtb3dDT0ozQzU0d0ZpeVFDbXNfRFJsc3lqdjBuUGh4RlpnM0V3SjktRnh4dGdnMGhwczdiTXVOTHMwWTBBNzBCMlM2eGo1Xy1CSVdLZEg5ODB6bzJyZ2JTa3lWYVU0RE00amFSN0hVcHpxY2VOdENPdFdvMDJON0ZPcEh1a2xZT2Eya0tKdFV1N0VTUzB5NHhSUWNRY0VRNWY1Z1Bkd1k5?oc=5",
-     "date": "Wed, 23 Dec 2026 17:08:56 GMT",
-     "summary": "Tommy DeVito named the AFC offensive player of the week NBC Sports Patriots control playoff hopes after Tommy DeVito wins 'street fight' on MNF ESPN ‘These passes he throws look horrific’: Dave Portnoy questions if Patrick Mahomes is ‘not good anymore’ Yahoo Sports Patriots QB Tommy DeVito, Panthers QB Bryce Young highlight Players of the Week NFL.com AFC playoff picture: Ranking wild card contend…"
-    },
-    {
-     "title": "Rams WR Davante Adams out for Christmas showdown with Seahawks - The Athletic - The New York Times",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbklYbEhlY0JmZHY3U3VjRFRQUTFHOFAxUmlIOVBNdlVwVEQ3RzZZdjFTZnJwdEk1czBEQjRqX2VrSFJsVEpEbUw3SHI2V2ZWT1lRemU2bENldi01bzVuSXdycE5HYWRIdFdKaWliV01qTzgyWDZnT2tJOXVPSER5YTNjLUo0cnJhYTAwLVluRzNVdmpraFRFdEZB?oc=5",
-     "date": "Wed, 23 Dec 2026 23:47:36 GMT",
-     "summary": "Rams WR Davante Adams out for Christmas showdown with Seahawks - The Athletic The New York Times Rams rule star WR Davante Adams out for Christmas showdown vs. Seahawks ESPN NFL news roundup: Rams rule out Davante Adams vs. Seahawks; Trevor Lawrence full participant in practice NFL.com Fantasy football Week 16 WR preview: Davante Adams' return presents a high-stakes dilemma for playoff managers CB…"
-    },
-    {
-     "title": "2027 NHL Draft Rankings: DuPont holds strong in pre-World Juniors top 50 - Daily Faceoff",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNOGpodFlQajJjS3BPeTUzMDM1UExxNVM0Vm5acENVV1hkTnUtWTczWUxFUnVXMjJBZVFoc05tTHBCM05nWnVPYWFqMmhNSzJEUXM0OFZaZFloYWtxR1J6aF9felMyeUNnd1J0VlY0c1lsMTJfT2U3VUFraEtBR0FfeWotSUhlb201eTYxR0ZUUEZUTmxDcVBaTkVaRVV4RDdhWnA0R3RTSXlYZDgzN2t4RUNONHBxQ19uU2FkOG02eVhzdHlpTUl0M1pMeGVSQVpwWjRhVA?oc=5",
-     "date": "Wed, 23 Dec 2026 21:21:00 GMT",
-     "summary": "2027 NHL Draft Rankings: DuPont holds strong in pre-World Juniors top 50 Daily Faceoff World Juniors 2027 rankings: Canada boasts the tournament’s five best NHL prospects - The Athletic The New York Times World Junior Championship preview: Top contenders, key players to watch ESPN NHL Draft prospects to watch at world junior championship Sportsnet.ca World Juniors 2027: One Prospect To Watch From …"
-    },
-    {
-     "title": "Eagles-Texans tickets are VERY cheap - Bleeding Green Nation",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSkZNZnQwNVN6WVY3VW13N0xYY0FDZzlJRGdWNExPVGI4dU9BUEE1MkRnVjJOUWcxNjVUbnl0VWhyODVXdUNJZ2JSRUVXMi1tNk9DRmRnVjJaZTBtUXVFMnVBYnhWajFnbEEzZDM4dkowLUUtSlpScmNjYm1SRGVJSHpoaEtWUlJwLVlwLQ?oc=5",
-     "date": "Wed, 23 Dec 2026 20:01:36 GMT",
-     "summary": "Eagles-Texans tickets are VERY cheap Bleeding Green Nation Game Preview vs. Texans: Six storylines to follow Philadelphia Eagles Eagles vs. Texans predictions for Week 16 of 2026 NFL season NBC Sports Philadelphia 'Thursday Night Football' prediction, odds, time: Eagles vs. Texans picks by expert on 31-19 roll CBS Sports Houston Texans vs. Philadelphia Eagles: How to watch Thursday Night Football …"
-    },
-    {
-     "title": "Luka Doncic Injured, Latest on Lakers Star After Collision with Rui Hachimura - Bleacher Report",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSkhWTGYwdXVhbEl4b1M0bFl5djczRHFxbjE5SFVUc3BwS0hPWVM5dkZOM1NxU09tLUE4TVJOYWhSYTRoN3A2bzgzbjhKNktRc3lZejFqR2lmSXk5ZFdibGxGQUg1c2FrZ3B0SHdROFBneDZjeGo5ZDdHMmFyR19VLWwyUEZVODl6QmRqcnVmcUJTeWhyMDJyaEQxQWFxM05wcTBDd00zVGdrRVRkWFkxeDNFUQ?oc=5",
-     "date": "Thu, 24 Dec 2026 05:14:00 GMT",
-     "summary": "Luka Doncic Injured, Latest on Lakers Star After Collision with Rui Hachimura Bleacher Report Lakers' Luka Doncic injures right quad against Nuggets ESPN Lakers' Luka Doncic injures quad vs. Nuggets, Christmas status in limbo Yahoo Sports Luka Dončić (quad contusion) leaves game vs. Nuggets NBA.com Lakers vs. Nuggets Player Grades: The mighty fall sometimes Silver Screen and Roll"
-    },
-    {
-     "title": "USWNT star Wilson leaving Portland after 7 years: Time to say goodbye - ESPN",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcDJ0R2VHQ3ZqR1hRNnlRVkl3YWs4OW5pblNkaFpOcGw5RWJCTV9fUWlCTVp3TGE3MngtLUNMWVB4NnVPTnhOMGtqZ09IM2FUbkFBZFpDck5QeWpWSDJtLVI4SGNKbDBxa205NmoxWkJMOEJmU1ctTmxUVUl1enNMNTd5cF9uRjRpLUF6Zll3?oc=5",
-     "date": "Thu, 24 Dec 2026 01:03:00 GMT",
-     "summary": "USWNT star Wilson leaving Portland after 7 years: Time to say goodbye ESPN USWNT star Sophia Wilson to leave Portland Thorns after seven NWSL seasons The Guardian Forward Sophia Wilson Departs Portland Thorns as Free Agent Portland Thorns Thorns announce Sophia Wilson will not return for 2027 after 7 years with club Yahoo Sports NWSL free agent Sophia Wilson will not return to the Portland Thorns …"
-    },
-    {
-     "title": "Cardinals make several moves, but none involve Jeremiyah Love - NBC Sports",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaUlmSjE2R3h2S0t1aTRSUk1HV3lZWDh4Q3dTOUlZSXJmUGdxSTdpdUhOQmFTaC11eDQtR25raDV4QmRvWk5TV3U1a2FUV1NiQXNYQi1vYTlQc2Z5Q3JQQTZQSnJTSkRqdVFOSGZ3bVlTSkFfS0drS2lVMTZvMjU0VW4weWVGeHEzMmRKYnpQN1dvUU5EQnA5WkxCSW50SjFOaXZUbHNFSEZZZUlZUmQtVno4SDR6SE11QzRMOVowaw?oc=5",
-     "date": "Wed, 23 Dec 2026 22:18:51 GMT",
-     "summary": "Cardinals make several moves, but none involve Jeremiyah Love NBC Sports Cardinals confident RB Jeremiyah Love will be activated Thursday ESPN Cardinals designate Andrew Wingard to return from IR among slew of roster moves Arizona Sports Arizona Cardinals make roster moves ahead of matchup with Saints Revenge of the Birds Will Jeremiyah Love return this season? Cardinals must decide this week NFL.…"
-    },
-    {
-     "title": "Your 2026 NFL Week 16 announcing schedule - Awful Announcing",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5IckFaNzJDLWQzTF9NbHVtVTc0Uk03bGl0ZjRyS0JldWFva0xuVnI3NF8yN2xaRzJycURMWGdua3dFNm5aZkpRSkw1Tm1wZHRMaWJfVVpONkpOWC1mS1A3T2E0Y01tOWd2Y2ZKODN5LXZnSU1qaldIbDJrQTI?oc=5",
-     "date": "Wed, 23 Dec 2026 13:39:43 GMT",
-     "summary": "Your 2026 NFL Week 16 announcing schedule Awful Announcing The best way to spread Christmas cheer is previewing high-stakes NFL games for all to hear The New York Times NFL Christmas games 2026 schedule highlighted by Bills vs. Broncos showdown Yahoo Sports NFL Christmas slate: Two must-know storylines for each holiday game NFL.com NFL Christmas betting guide: Best bets, player props, anytime TD s…"
-    },
-    {
-     "title": "Daniel Jones: Don’t know what future holds, but playing well Sunday helps everybody - NBC Sports",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUXVnLVk5LTdrUFVwMUtxN25pWUZXS05rVmZKcV9MQ19QeV8zRGpyQ2huVTJBUURmUXVRQXY3QmkxNEk0aVJLRVNyWW8wRTU0ZE5OSHJsTGVITzlJTUVza01qVWhDdDhYV2gtdTVzbno3NzVJOE1wc0V0YnVXR09ZdGxXS0hxcDFELUFlVmdoY3dPTlBDY0puclpQb3ZDNEN0QUp0TEx6Y3NUV3dPWmptRUQ2WlpjNmwtRS1RVTd3TG9sa1J6cjFuTm5fTjVBcExSQVFDTnptS2Fvdw?oc=5",
-     "date": "Wed, 23 Dec 2026 23:32:51 GMT",
-     "summary": "Daniel Jones: Don’t know what future holds, but playing well Sunday helps everybody NBC Sports Daniel Jones takes reins as Falcons' QB1 with focus on Sunday vs. Bucs, future ESPN Ken Sugiura: In quarterback change, Falcons’ season takes one more odd turn The Atlanta Journal-Constitution Atlanta Falcons' Week 16 depth chart vs. Tampa Bay Buccaneers Atlanta Falcons Kevin Stefanski feels ‘really conf…"
-    },
-    {
-     "title": "Five defensive eye-catchers from Notre Dame’s Cotton Bowl practice - On3",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWkc4ajFfRENaNWhnMzBjTnpHNWE5cWhvbFQtLTVZYXNGUzFPVHRJTURfNVdpLWF0eHA2Q3pYTmxtSHdCbzk4TlFkT044dW5vTG04MFFnZnJQWWFtQ0E5VUpQU0JfS0g5dDd5YU83VzhxejdxbzZTWmI0MWlHQlhJUTVDaGxFaV9QNzdVN1U3d2lIY1B0bGpnR05NOWNrV2p4SnNsanMwSnJReWQzb2V3c2RzWXhudlJMRjRvUGNTRTA?oc=5",
-     "date": "Wed, 23 Dec 2026 14:00:37 GMT",
-     "summary": "Five defensive eye-catchers from Notre Dame’s Cotton Bowl practice On3 Everything Notre Dame Coach Marcus Freeman Said About Facing Iowa in Cotton Bowl 247Sports Notre Dame's Marcus Freeman shares first thoughts on Iowa Yahoo Sports Notre Dame gets defensive starters Bowen, McKinney back for CFP vs. Iowa ESPN KIRK SPEAKS: Notre Dame Black Heart Gold Pants"
+     "summary": "Eagles place RB Saquon Barkley, QB Joe Milton, and iDL Byron Young on injured reserve PhillyVoice Eagles place Saquon Barkley on IR, ending RB's injury-plagued season ESPN Eagles place Saquon Barkley, Joe Milton, and Byron Young on Injured Reserve Philadelphia Eagles Eagles' Saquon Barkley out for season as injury-plagued year comes to disappointing end CBS Sports Tight end Dallas Goedert slated t…"
     }
    ],
-   "fetched_at": "2026-12-24T14:00:06.868Z",
+   "fetched_at": "2026-12-24T23:01:00.680Z",
    "source": "https://news.google.com/rss/headlines/section/topic/SPORTS?hl=en-US&gl=US&ceid=US:en"
   },
   "native-ict": {
    "items": [
+    {
+     "title": "How Indigenous Santa spreads Christmas joy through representation",
+     "link": "https://ictnews.org/news/how-indigenous-santa-spreads-christmas-joy-through-representation/",
+     "date": "Thu, 24 Dec 2026 22:00:00 +0000",
+     "summary": "Indigenous Santa poses for a photo at the First American Museum Winter Holiday Art Market on December 5, 2026. While he goes by Santa, some might also know him as Chickasaw Nation citizen Ace Greenwood. (Sarah Liese / KOSU) \" data-large-file=\"https://ictnews.org/wp-content/uploads/2026/12/Inigenous-Santa-1024x683.webp\" /> First Americans Museum has celebrated Christmas by bringing Indigenous Santa…"
+    },
     {
      "title": "LEST WE FORGET: Susette La Flesche Tibbles",
      "link": "https://ictnews.org/news/lest-we-forget-susette-la-flesche-tibbles/",
@@ -791,15 +794,9 @@
      "link": "https://ictnews.org/arts-entertainment/icts-playlist-of-indigenous-christmas-songs-for-2026/",
      "date": "Mon, 21 Dec 2026 12:00:00 +0000",
      "summary": "A mix of old and new, with round dancing, heartwarming classics, in-the-language and a little-heard song from one of America’s greatest bands The post ICT’s Playlist of Indigenous Christmas songs for 2026 appeared first on ICT ."
-    },
-    {
-     "title": "Michigan Department of Natural Resources and Saginaw Tribe sign historic natural resources agreement",
-     "link": "https://ictnews.org/news/michigan-department-of-natural-resources-and-saginaw-tribe-sign-historic-natural-resources-agreement/",
-     "date": "Sun, 20 Dec 2026 22:00:00 +0000",
-     "summary": "Michigan DNR Director Scott Bowen and Saginaw Chippewa Tribal Chief Luke Sprague sign a natural resources agreement in Mt. Pleasant on Dec. 11. 2026. (Michigan DNR photo) \" data-large-file=\"https://ictnews.org/wp-content/uploads/2026/12/Saginaw-1024x731.png\" /> The pact, which went into effect immediately, recognizes the tribe’s reserved rights to hunt, trap, fish and gather under the 1819 Treaty …"
     }
    ],
-   "fetched_at": "2026-12-24T14:00:06.868Z",
+   "fetched_at": "2026-12-24T23:01:00.680Z",
    "source": "https://ictnews.org/feed"
   },
   "native-nations": {
@@ -956,7 +953,10 @@
     }
    ],
    "fetched_at": "2026-12-24T14:00:06.868Z",
-   "source": "https://news.google.com/rss/search?q=%22Navajo%20Nation%22%20OR%20%22Hopi%20Tribe%22%20OR%20%22Yavapai-Apache%22%20when%3A14d&hl=en-US&gl=US&ceid=US:en"
+   "source": "https://news.google.com/rss/search?q=%22Navajo%20Nation%22%20OR%20%22Hopi%20Tribe%22%20OR%20%22Yavapai-Apache%22%20when%3A14d&hl=en-US&gl=US&ceid=US:en",
+   "last_fetch_attempt": "2026-12-24T23:01:00.680Z",
+   "last_fetch_error": "HTTP 429",
+   "stale": true
   }
  }
 }
