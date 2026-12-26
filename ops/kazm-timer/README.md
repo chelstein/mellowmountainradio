@@ -189,11 +189,52 @@ returns things to exactly how they were — including the dropped slots.
 
 ## What this does not fix
 
-- **A runner dying mid-recording.** Separate problem, separate fix: the recorder
-  now measures and uploads whatever audio exists even when the job is cancelled
-  (PR #202). An abrupt kill still loses the tape.
+- **A runner dying mid-recording.** Separate problem, separate fix, and that fix
+  took three goes, because there are two different kill modes and the first two
+  attempts each only answered one of them.
+
+  *Cancellation delivered to a live runner.* PR #202 moved the
+  measure/upload/manifest steps onto `always()` so they would run afterwards.
+  They do — but `GITHUB_TOKEN` is revoked when a run is cancelled, so the upload
+  then failed with HTTP 401 and the audio was measured and discarded anyway (run
+  511, 2026-12-08: 17317s on disk, thrown away). PR #204 put that right by
+  authenticating the upload with `TAPE_UPLOAD_TOKEN`, a repository secret, which
+  cancellation does not revoke. **That salvage does nothing until the secret is
+  actually set** — see the comments on those steps in
+  `.github/workflows/kazm-tape-recorder.yml`.
+
+  *Runner shutdown signal.* Nothing above helps here: the runner process is
+  going away, so the `always()` steps are skipped outright rather than run with
+  a dead token, and no token fixes a step that never executes. Runs 499, 510,
+  517 and 539 all died this way. The recorder now writes the block as 15-minute
+  segments and uploads each one to the block's release while the recording is
+  still running, so the audio is off the box before anything can kill it, and a
+  kill costs the segment in flight instead of the whole block. The next run
+  stitches orphaned segments into a tape and indexes it (the "Salvage segments
+  from a killed run" step), marked `truncated` with `recStart` taken from the
+  release's creation time.
+
+  What is still lost: up to 15 minutes at the point of the kill, and everything
+  if the box dies before its first segment lands.
 - **GitHub Actions being unavailable.** The dispatch would fail too. It retries
   five times with increasing backoff and then logs that the block will not be
   recorded.
-- **Whatever stopped the runner service on `mmr-ci-03` at 06:15Z on 2026-12-01.**
-  Still unexplained and still worth a look on the box itself.
+- **Whatever stops the runner service inside the 06:00–07:00Z hour.** Still
+  unexplained, and still a question for the box rather than for this repository.
+  Four recordings have been killed by a shutdown signal in that hour, and never
+  outside it:
+
+  | run | date       | registration | killed at   |
+  |-----|------------|--------------|-------------|
+  | 499 | 2026-12-01 | `mmr-ci-03`  | 06:15:36Z   |
+  | 510 | 2026-12-08 | `mmr-ci-03`  | 06:04:33Z   |
+  | 517 | 2026-12-13 | `mmr-ci-02`  | 06:27:36Z   |
+  | 539 | 2026-12-22 | `mmr-ci-02`  | 06:33:19Z   |
+
+  It is not one bad registration — two of them have been hit — and it is not
+  every day, since recordings have also run straight through that hour
+  untouched. A 6:00 `OnCalendar` with up to an hour of `RandomizedDelaySec`,
+  which is the default shape of `apt-daily-upgrade.timer`, brackets all four
+  times and would fire only on days with something to install.
+  `systemctl list-timers --all` and `journalctl -u unattended-upgrades` around
+  that window on the runner host are where to look.
