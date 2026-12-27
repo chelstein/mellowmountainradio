@@ -31,7 +31,7 @@ jobs:
     name: Workflows parse
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
 
       - name: YAML and shell syntax
         run: |
@@ -101,7 +101,7 @@ jobs:
     # dropping back to one tape a day. Check it for the same reason the job
     # above exists.
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
 
       - name: Shell syntax
         run: |
