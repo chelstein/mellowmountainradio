@@ -125,6 +125,29 @@ jobs:
           done
           exit $fail
 
+      - name: Python helpers
+        run: |
+          shopt -s nullglob globstar
+          files=(ops/**/*.py)
+          if [ ${#files[@]} -eq 0 ]; then
+            echo "no ops python helpers found"
+            exit 0
+          fi
+          # Same reasoning as the shell check above: ops/tape/manifest-upsert.py
+          # is called by the recorder on every tape, and a syntax error there
+          # fails the run after the recording and the upload have already
+          # happened — the expensive work done and only the index entry lost.
+          fail=0
+          for f in "${files[@]}"; do
+            if python3 -m py_compile "$f"; then
+              echo "  ok   $f — python parses"
+            else
+              echo "::error file=$f::python syntax error"
+              fail=1
+            fi
+          done
+          exit $fail
+
       - name: systemd units
         run: |
           shopt -s nullglob globstar
