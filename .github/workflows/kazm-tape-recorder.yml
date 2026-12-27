@@ -237,9 +237,36 @@ jobs:
           tags = sorted((r["tagName"] for r in releases
                          if r["tagName"].startswith("tape-kazm-")), reverse=True)
 
+          # recStart is an offset in seconds from midnight of the block's OWN
+          # date, which is not the same thing as a second-of-day. The two part
+          # company whenever the audio starts after midnight: a block-18 tape
+          # whose recording began at 23:50 and which was recovered from segment
+          # 0002 onwards starts at 00:20 the NEXT morning, and filing that as
+          # 1200 would place it 23 and a half hours before it aired. The index
+          # already carries offsets past 86400 on the other side of the sum —
+          # the live manifest is full of entries where recStart + durationSec is
+          # over 105000 — so the day carry is the existing convention and not a
+          # departure from it. main.js matches playlog entries against this and
+          # the transcriber fetches broadcast history by it, so both read the
+          # wrong day if it wraps.
+          def offset_from_block_midnight(created, date_str, start_h):
+              try:
+                  dt = datetime.strptime(created, "%Y-%m-%dT%H:%M:%SZ")
+                  az = dt - timedelta(hours=7)
+                  midnight = datetime.strptime(date_str, "%Y-%m-%d")
+                  secs = int((az - midnight).total_seconds())
+              except ValueError:
+                  return start_h * 3600, False
+              # A negative or wildly large offset means createdAt and the tag
+              # disagree about which day this is; fall back rather than file
+              # something absurd.
+              if secs < 0 or secs > 2 * 86400:
+                  return start_h * 3600, False
+              return secs, True
+
           salvaged = []
           for tag in tags:
-              view = gh("release", "view", tag, "--json", "assets,createdAt")
+              view = gh("release", "view", tag, "--json", "assets,createdAt,body")
               if view.returncode != 0:
                   continue
               info = json.loads(view.stdout or "{}")
@@ -295,12 +322,26 @@ jobs:
                   if actual < 60:
                       print(f"::warning::{tag}: published tape measures {actual}s; not indexing it.")
                       continue
-                  created = info.get("createdAt", "")
-                  try:
-                      dt = datetime.strptime(created, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
-                      rec_start = int((dt - timedelta(hours=7)).timestamp()) % 86400
-                  except ValueError:
-                      rec_start = start_h * 3600
+
+                  # Prefer the offset the salvage recorded when it built this
+                  # tape, over recomputing one. A tape recovered from segment
+                  # 0002 onwards does not start when the release was created, and
+                  # this branch is reached on exactly that retry — salvage
+                  # published, indexing failed, segments were kept. Recomputing
+                  # from createdAt would quietly drop the leading-segment
+                  # adjustment and file the tape half an hour early, differently
+                  # on every attempt. Reading it back from the leftover segments
+                  # is not a substitute: a cleanup that stopped half way through
+                  # leaves a subset whose lowest number says nothing true about
+                  # where the audio began.
+                  stamped = re.search(r"rec-start-seconds:\s*(\d+)",
+                                      info.get("body") or "")
+                  if stamped:
+                      rec_start = int(stamped.group(1))
+                      print(f"[salvage] {tag}: reusing the recorded start offset {rec_start}")
+                  else:
+                      rec_start, _ = offset_from_block_midnight(
+                          info.get("createdAt", ""), date_str, start_h)
                   complete = "true" if actual >= FULL_BLOCK * 90 // 100 else "false"
                   url = f"https://github.com/{REPO}/releases/download/{tag}/{name}.mp3"
                   with open(out_path, "a") as f:
@@ -385,21 +426,6 @@ jobs:
                   print(f"::warning::{tag} stitched to only {actual}s; not worth publishing.")
                   continue
 
-              up = gh("release", "upload", tag, mp3, "--clobber")
-              if up.returncode != 0:
-                  print(f"::warning::Upload failed for {tag}: {up.stderr.strip()}")
-                  continue
-
-              # The segments stay where they are. They are this block's only
-              # retry state: if the indexing step below fails, or the runner
-              # dies before it runs, the next pass has to be able to find this
-              # block again — and it finds it BY its segments. Clearing them
-              # here would publish a tape that no manifest entry points at and
-              # that no later run would ever look at again: audio saved and
-              # permanently invisible to the player, which is a worse place to
-              # end up than a clean failure. The indexing step clears them once
-              # the entry is actually pushed.
-
               # recStart has to come from somewhere, and the release's creation
               # time is the closest honest answer available after the fact: the
               # record step opens the release immediately before ffmpeg starts.
@@ -411,17 +437,47 @@ jobs:
               # onwards means the audio begins half an hour after ffmpeg did,
               # and filing it at the release's creation time would put the whole
               # tape half an hour early.
-              created = info.get("createdAt", "")
-              try:
-                  dt = datetime.strptime(created, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
-                  rec_start = int((dt - timedelta(hours=7)).timestamp()) % 86400
-              except ValueError:
-                  rec_start = start_h * 3600
+              rec_start, ok = offset_from_block_midnight(
+                  info.get("createdAt", ""), date_str, start_h)
+              if not ok:
                   print(f"[salvage] {tag}: no usable createdAt, filing recStart as {rec_start}")
-              if first:
-                  rec_start = (rec_start + first * SEG_SECONDS) % 86400
+              elif first:
+                  # No modulo: see offset_from_block_midnight. If the leading
+                  # segments push the start past midnight, the offset belongs
+                  # past 86400, because the block date does not move with it.
+                  rec_start = rec_start + first * SEG_SECONDS
                   print(f"[salvage] {tag}: starts at segment {first}, so recStart "
                         f"moves {first * SEG_SECONDS}s later to {rec_start}")
+
+              up = gh("release", "upload", tag, mp3, "--clobber")
+              if up.returncode != 0:
+                  print(f"::warning::Upload failed for {tag}: {up.stderr.strip()}")
+                  continue
+
+              # Stamp the offset onto the release before anything can go wrong
+              # with the indexing, so the re-index branch above can read back
+              # where this audio actually starts instead of guessing. Written
+              # after the upload and before the worklist entry: the worst case
+              # is a stamp on a tape that never gets indexed, which the next run
+              # simply reuses.
+              body = info.get("body") or ""
+              body = re.sub(r"\n*rec-start-seconds:\s*\d+", "", body).rstrip()
+              edit = gh("release", "edit", tag, "--notes",
+                        f"{body}\n\nrec-start-seconds: {rec_start}")
+              if edit.returncode != 0:
+                  print(f"::warning::Could not stamp the start offset on {tag}: "
+                        f"{edit.stderr.strip()} — a later re-index would fall back "
+                        f"to the release creation time.")
+
+              # The segments stay where they are. They are this block's only
+              # retry state: if the indexing step below fails, or the runner
+              # dies before it runs, the next pass has to be able to find this
+              # block again — and it finds it BY its segments. Clearing them
+              # here would publish a tape that no manifest entry points at and
+              # that no later run would ever look at again: audio saved and
+              # permanently invisible to the player, which is a worse place to
+              # end up than a clean failure. The indexing step clears them once
+              # the entry is actually pushed.
 
               complete = "true" if actual >= FULL_BLOCK * 90 // 100 else "false"
               url = f"https://github.com/{REPO}/releases/download/{tag}/{name}.mp3"
