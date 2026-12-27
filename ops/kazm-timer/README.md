@@ -209,10 +209,16 @@ returns things to exactly how they were — including the dropped slots.
   517 and 539 all died this way. The recorder now writes the block as 15-minute
   segments and uploads each one to the block's release while the recording is
   still running, so the audio is off the box before anything can kill it, and a
-  kill costs the segment in flight instead of the whole block. The next run
-  stitches orphaned segments into a tape and indexes it (the "Salvage segments
-  from a killed run" step), marked `truncated` with `recStart` taken from the
-  release's creation time.
+  kill costs the segment in flight instead of the whole block.
+
+  Reassembling them is deliberately a manual job — the recipe is in the comment
+  on the record step in `.github/workflows/kazm-tape-recorder.yml`. An automatic
+  version of it was written and then removed: four review rounds found eight
+  real defects in it, two of which could have overwritten a finished recording
+  with a fragment, against none in the segmented recording itself. The recovery
+  is rare, the segments keep for a fortnight, and the scheduled watch reports a
+  killed run within hours, so a person deciding with the specifics in front of
+  them is worth more here than unattended code running on every recording.
 
   What is still lost: up to 15 minutes at the point of the kill, and everything
   if the box dies before its first segment lands.
