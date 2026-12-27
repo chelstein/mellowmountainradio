@@ -384,8 +384,12 @@ function buildServer() {
             }
           }
           result.sources.push(`Coconino National Forest (${result.closures.length} alerts)`);
+        } else {
+          result.coconino_note = `Forest closures unavailable — fs.usda.gov returned ${res.status}.`;
         }
-      } catch (_) {}
+      } catch (e) {
+        result.coconino_note = `Forest closures unavailable — fs.usda.gov request failed (${e.name === "TimeoutError" ? "timed out" : String(e.message).slice(0, 80)}).`;
+      }
 
       // Road511 highway incidents — requires ROAD511_KEY env var (free account at road511.com)
       const ROAD511_KEY = process.env.ROAD511_KEY || "";
@@ -415,10 +419,36 @@ function buildServer() {
               };
             });
             result.sources.push(`Road511 (${result.incidents.length} highway incidents)`);
+          } else {
+            result.road511_note = `AZ highway incidents unavailable — Road511 returned ${res.status}.` +
+              (res.status === 403 || res.status === 401
+                ? " The key is being rejected; renew it at road511.com and update ROAD511_KEY."
+                : "");
           }
-        } catch (_) {}
+        } catch (e) {
+          result.road511_note = `AZ highway incidents unavailable — Road511 request failed (${e.name === "TimeoutError" ? "timed out" : String(e.message).slice(0, 80)}).`;
+        }
       } else {
         result.road511_note = "AZ highway incidents unavailable — set ROAD511_KEY env var. Free key at road511.com.";
+      }
+
+      // Nothing answered. Say that, loudly, instead of returning bare empty
+      // arrays: a caller reading {closures: [], incidents: []} with no error
+      // concludes the roads are clear, and this tool is asked that question by
+      // people deciding whether to drive Oak Creek Canyon. "No source could be
+      // reached" and "nothing is closed" are different answers and they used to
+      // look identical. Same distinction the tape manifest draws with its
+      // truncated flag: absence of data is not evidence of absence.
+      if (!result.sources.length) {
+        result.ok = false;
+        result.error = "No road source could be reached — this is NOT an all-clear. " +
+          "Closures or incidents may exist that this tool cannot see. " +
+          "Check az511.com and the Coconino National Forest alerts page directly.";
+      } else {
+        result.ok = true;
+        if (!result.closures.length && !result.incidents.length) {
+          result.note = "Sources answered and reported nothing active.";
+        }
       }
 
       return { content: [{ type: "text", text: JSON.stringify(result) }] };
@@ -3993,19 +4023,77 @@ function miFromSedona(lat, lon) {
   return Math.round(2 * R * Math.asin(Math.sqrt(a)));
 }
 
+// Forest closures, same free keyless source the get_road_conditions tool uses.
+// This endpoint was single-sourced on Road511 and hard-failed with a 502 the
+// moment that key was rejected, which took roads.html's whole incident board
+// down with it — while a working second source sat three hundred lines up in
+// this same file, used only by the MCP tool. One dead highway key should cost
+// the highway incidents, not the forest closures as well.
+async function forestClosureEvents() {
+  const r = await fetch("https://www.fs.usda.gov/r03/coconino/alerts", {
+    headers: { "User-Agent": "KAZM-MCP/1.0 (mellowmountainradio.com)" },
+    signal: AbortSignal.timeout(8000),
+  });
+  if (!r.ok) throw new Error(`fs.usda.gov ${r.status}`);
+  const html = await r.text();
+  const out = [];
+  for (const m of html.matchAll(/<li[^>]+usa-card[^>]*>([\s\S]*?)<\/li>/g)) {
+    const card   = m[1];
+    const titleM = card.match(/<span>([^<]+)<\/span>/);
+    const bodyM  = card.match(/usa-card__body[^>]*>\s*([\s\S]*?)\s*<\/div>/);
+    const dateM  = card.match(/Alert Start Date[^:]*:\s*([A-Za-z]+ \d+, \d{4})/);
+    if (!titleM || !bodyM) continue;
+    const desc = bodyM[1].replace(/<[^>]+>/g, "").trim().slice(0, 250);
+    out.push({
+      road:    titleM[1].trim(),
+      dir:     null,
+      desc:    desc || titleM[1].trim(),
+      type:    "forest",
+      sub:     "closure",
+      // Deliberately not flagged `full`: these are forest road and trail
+      // alerts, not highway closures, and the red banner on roads.html is for
+      // a highway being shut.
+      full:    false,
+      mi:      null,
+      updated: dateM ? dateM[1] : null,
+      lat:     null,
+      lon:     null,
+    });
+  }
+  return out;
+}
+
 app.get("/roads", async (_req, res) => {
   setCors(res);
   const ROAD511_KEY = process.env.ROAD511_KEY || "";
-  if (!ROAD511_KEY) return res.status(503).json({ ok: false, error: "ROAD511_KEY not configured" });
+  const sources = [];
+  const notes   = [];
+  let events    = [];
+
+  // Forest closures first: no key, so it keeps answering when the highway key
+  // does not.
   try {
+    const forest = await forestClosureEvents();
+    events = events.concat(forest);
+    sources.push(`Coconino National Forest (${forest.length})`);
+  } catch (e) {
+    notes.push(`Forest closures unavailable: ${String(e.message).slice(0, 80)}`);
+  }
+
+  if (!ROAD511_KEY) {
+    notes.push("AZ highway incidents unavailable: ROAD511_KEY not configured");
+  } else try {
     const bbox = "-112.2,34.5,-111.5,35.35";
     const r = await fetch(
       `https://api.road511.com/api/v1/events/geojson?bbox=${bbox}&status=active`,
       { headers: { "X-API-Key": ROAD511_KEY }, signal: AbortSignal.timeout(8000) }
     );
-    if (!r.ok) return res.status(502).json({ ok: false, error: `Road511 ${r.status}` });
+    if (!r.ok) {
+      notes.push(`AZ highway incidents unavailable: Road511 ${r.status}` +
+        (r.status === 401 || r.status === 403 ? " (key rejected — renew at road511.com)" : ""));
+    } else {
     const data   = await r.json();
-    const events = (data.features || []).map(f => {
+    const highway = (data.features || []).map(f => {
       const p      = f.properties || {};
       const coords = f.geometry?.coordinates;
       const lat    = coords ? coords[1] : null;
@@ -4024,10 +4112,27 @@ app.get("/roads", async (_req, res) => {
         lon,
       };
     }).filter(e => e.desc);
-    res.json({ ok: true, events });
+      events = events.concat(highway);
+      sources.push(`Road511 (${highway.length})`);
+    }
   } catch (e) {
-    res.status(502).json({ ok: false, error: String(e.message) });
+    notes.push(`AZ highway incidents unavailable: ${String(e.message).slice(0, 80)}`);
   }
+
+  // ok means "at least one source answered", which is what the site keys its
+  // all-clear copy off. With nothing answering it stays false and roads.html
+  // shows its "this is not an all-clear" state rather than an empty board.
+  if (!sources.length) {
+    return res.status(502).json({
+      ok: false,
+      error: "No road source could be reached",
+      notes,
+    });
+  }
+  // Highway incidents sort first and nearest-first; forest alerts have no
+  // distance and follow.
+  events.sort((a, b) => (a.mi == null) - (b.mi == null) || (a.mi ?? 0) - (b.mi ?? 0));
+  res.json({ ok: true, events, sources, notes, partial: notes.length > 0 });
 });
 
 // GET /aircraft — adsb.lol CORS proxy for the Living Scene aircraft layer

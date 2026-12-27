@@ -2375,9 +2375,30 @@
     // incidents + closures via the roads relay
     var wrap = root.querySelector("[data-road-events-wrap]"), board = root.querySelector("[data-road-events]"),
         note = root.querySelector("[data-road-events-note]"), alertEl = root.querySelector("[data-roads-alert]");
+    // Relay down: say so, rather than leaving the board hidden. A hidden board
+    // and a quiet board look identical to someone about to drive 89A, and the
+    // quiet one says in as many words that AZ511 reports nothing anywhere in
+    // the Verde Valley. Silence must not be able to read as an all-clear on a
+    // page people check for closures before going over the switchbacks.
+    function eventsUnavailable() {
+      if (!wrap) return;
+      wrap.hidden = false;
+      if (alertEl) alertEl.hidden = true;
+      if (board) board.innerHTML = '<p class="roadev-quiet">⚠️ Road incident data is unavailable right now — the AZ511 feed is not answering. <b>This is not an all-clear:</b> there may be closures or incidents this page cannot see. Check <a href="https://az511.com" rel="noopener">az511.com</a> or ADOT before you travel.</p>';
+      if (note) note.textContent = "Source: AZ511 (ADOT) · feed unavailable · last checked " + new Date().toLocaleTimeString([], { hour: "numeric", minute: "2-digit" });
+      // Corridor cards must not sit blank either: an empty status line next to a
+      // corridor name invites the same wrong reading.
+      root.querySelectorAll("[data-corridor]").forEach(function (card) {
+        var st = card.querySelector("[data-corridor-status]"); if (!st) return;
+        st.hidden = false;
+        st.className = "corridor-status corridor-status--warn";
+        st.textContent = "⚠️ Incident data unavailable for this corridor";
+      });
+    }
     function drawEvents() {
       fetch(ROADS_RELAY, { cache: "no-store" }).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
-        if (!d || d.ok !== true || !wrap) return; // relay offline — board stays hidden
+        if (!wrap) return;
+        if (!d || d.ok !== true) return eventsUnavailable();
         var evs = d.events || [];
         wrap.hidden = false;
         // full closures get the red banner up top
@@ -2389,27 +2410,45 @@
           } else alertEl.hidden = true;
         }
         if (!evs.length) {
-          board.innerHTML = '<p class="roadev-quiet">🟢 Quiet out there — AZ511 reports no incidents, closures, or work zones anywhere in the Verde Valley right now. Enjoy it.</p>';
+          // Only claim the all-clear when every source actually answered. With
+          // one of them missing, "AZ511 reports nothing anywhere" is a sentence
+          // the page has no standing to write.
+          board.innerHTML = d.partial
+            ? '<p class="roadev-quiet">⚠️ Nothing to report from the sources that answered, but <b>this is not a full all-clear</b> — ' + esc((d.notes || []).join("; ")) + '. Check <a href="https://az511.com" rel="noopener">az511.com</a> before you travel.</p>'
+            : '<p class="roadev-quiet">🟢 Quiet out there — AZ511 reports no incidents, closures, or work zones anywhere in the Verde Valley right now. Enjoy it.</p>';
         } else {
           board.innerHTML = evs.map(function (e) {
             var ic = e.full ? "🚧" : (/closure|restriction/i.test(e.type + e.sub) ? "🚧" : (/construction|roadwork|maintenance/i.test(e.type + e.sub) ? "🦺" : "⚠️"));
-            return '<div class="roadev-row' + (e.full ? " roadev-row--full" : "") + '"><span class="roadev-ic">' + ic + '</span><span class="roadev-body"><b>' + esc(e.road || "Local road") + (e.dir ? " " + esc(e.dir) : "") + '</b> <i>' + e.mi + ' mi from Sedona</i><span>' + esc(e.desc) + '</span><em>' + (e.updated ? "updated " + roadsAgo(e.updated) : "") + '</em></span></div>';
+            return '<div class="roadev-row' + (e.full ? " roadev-row--full" : "") + '"><span class="roadev-ic">' + ic + '</span><span class="roadev-body"><b>' + esc(e.road || "Local road") + (e.dir ? " " + esc(e.dir) : "") + '</b> <i>' + (e.mi == null ? "" : e.mi + ' mi from Sedona') + '</i><span>' + esc(e.desc) + '</span><em>' + (e.updated ? "updated " + roadsAgo(e.updated) : "") + '</em></span></div>';
           }).join("");
         }
-        if (note) note.textContent = "Source: AZ511 (ADOT) · refreshed " + new Date().toLocaleTimeString([], { hour: "numeric", minute: "2-digit" }) + " · re-checks every 2 minutes.";
+        if (note) {
+          note.textContent = "Source: " + ((d.sources && d.sources.length ? d.sources.join(" + ") : "AZ511 (ADOT)")) +
+            " · refreshed " + new Date().toLocaleTimeString([], { hour: "numeric", minute: "2-digit" }) +
+            " · re-checks every 2 minutes." +
+            (d.partial ? "  ⚠️ Partial: " + (d.notes || []).join("; ") : "");
+        }
         // corridor status lines
         root.querySelectorAll("[data-corridor]").forEach(function (card) {
           var key = card.getAttribute("data-corridor"), st = card.querySelector("[data-corridor-status]"); if (!st) return;
           var mine = evs.filter(function (e) { return roadCorridorOf(e) === key; });
           st.hidden = false;
-          if (!mine.length) { st.className = "corridor-status corridor-status--ok"; st.textContent = "🟢 No incidents reported on this corridor"; }
+          // These corridors are highways — 89A, 179, I-17 — so their status comes
+          // from the highway feed. When that feed is the missing one, "no
+          // incidents reported" would be a claim the page cannot support, even
+          // though forest alerts came through and the board has rows on it.
+          if (d.partial && !mine.length) {
+            st.className = "corridor-status corridor-status--warn";
+            st.textContent = "⚠️ Highway incident data unavailable for this corridor";
+          }
+          else if (!mine.length) { st.className = "corridor-status corridor-status--ok"; st.textContent = "🟢 No incidents reported on this corridor"; }
           else {
             var worst = mine.find(function (e) { return e.full; }) || mine[0];
             st.className = "corridor-status " + (worst.full ? "corridor-status--full" : "corridor-status--warn");
             st.textContent = (worst.full ? "🚧 " : "⚠️ ") + mine.length + " report" + (mine.length > 1 ? "s" : "") + " — " + worst.desc.slice(0, 110);
           }
         });
-      }).catch(function () {});
+      }).catch(eventsUnavailable);
     }
     drawEvents();
     var evTimer = setInterval(function () { if (!root.isConnected) { clearInterval(evTimer); return; } drawEvents(); }, 120000);
