@@ -255,22 +255,61 @@ jobs:
                   continue
               date_str, start_h = m.group(1), int(m.group(2))
 
-              # A finished block that simply did not get tidied up: the tape is
-              # published AND the index points at it, so the segments really are
-              # just litter.
+              # Published AND indexed: there is nothing to recover. The segments
+              # are left alone on purpose. Some of them may be audio the
+              # contiguous-run rule below deliberately held back from a stitch,
+              # and nothing here can tell that apart from a cleanup that did not
+              # finish — so the safe reading of an ambiguous leftover is "keep
+              # it". They go when the release does, at 14 days.
               if f"{name}.mp3" in names and (date_str, start_h) in indexed:
-                  for s in segs:
-                      gh("release", "delete-asset", tag, s, "--yes")
-                  print(f"[salvage] {tag}: tape published and indexed, cleared {len(segs)} stale segment(s)")
+                  print(f"[salvage] {tag}: published and indexed; leaving {len(segs)} segment(s) in place")
                   continue
 
-              # Published but NOT indexed. Re-stitching from the segments below
-              # costs nothing we care about and is the only way to recover the
-              # duration honestly, so fall through and let the upload clobber
-              # the existing asset. The point of coming back here is the
-              # manifest entry, not the audio.
+              # Published but NOT indexed: index the tape that is already there,
+              # and do NOT rebuild it.
+              #
+              # Re-stitching and clobbering would be a way to destroy a finished
+              # recording. The uploader never ships the segment it is in the
+              # middle of writing, and a cleanup that died part-way leaves an
+              # arbitrary subset, so the segments in a release can hold strictly
+              # less audio than the canonical tape beside them — and
+              # `gh release upload --clobber` deletes the existing asset before
+              # it writes the new one. The only thing missing in this state is
+              # the index entry, so measure the published tape and write that.
               if f"{name}.mp3" in names:
-                  print(f"[salvage] {tag}: tape published but missing from the index — re-indexing")
+                  print(f"[salvage] {tag}: tape published but missing from the index — measuring it to re-index")
+                  work = os.path.join(tmp, f"reindex-{name}")
+                  subprocess.run(["rm", "-rf", work], check=False)
+                  os.makedirs(work, exist_ok=True)
+                  dl = gh("release", "download", tag, "--pattern", f"{name}.mp3", "--dir", work)
+                  mp3 = os.path.join(work, f"{name}.mp3")
+                  if dl.returncode != 0 or not os.path.exists(mp3):
+                      print(f"::warning::Could not download the published tape for {tag}: "
+                            f"{dl.stderr.strip()} — leaving it unindexed for the next run.")
+                      continue
+                  probe = subprocess.run(
+                      ["ffprobe", "-v", "error", "-show_entries", "format=duration",
+                       "-of", "csv=p=0", mp3], capture_output=True, text=True).stdout
+                  actual = int(float(probe)) if probe.strip() else 0
+                  subprocess.run(["rm", "-rf", work], check=False)
+                  if actual < 60:
+                      print(f"::warning::{tag}: published tape measures {actual}s; not indexing it.")
+                      continue
+                  created = info.get("createdAt", "")
+                  try:
+                      dt = datetime.strptime(created, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
+                      rec_start = int((dt - timedelta(hours=7)).timestamp()) % 86400
+                  except ValueError:
+                      rec_start = start_h * 3600
+                  complete = "true" if actual >= FULL_BLOCK * 90 // 100 else "false"
+                  url = f"https://github.com/{REPO}/releases/download/{tag}/{name}.mp3"
+                  with open(out_path, "a") as f:
+                      # No segment names: this block's audio was not rebuilt from
+                      # them, so none of them are this run's to clear.
+                      f.write(f"{url}\t{date_str}\t{start_h}\t{rec_start}\t{actual}\t{complete}\t{name}\t\n")
+                  salvaged.append((tag, actual))
+                  print(f"::warning::Re-indexing {tag}: {actual}s already published but absent from the index.")
+                  continue
 
               print(f"[salvage] {tag}: {len(segs)} segment(s) to stitch")
               work = os.path.join(tmp, f"salvage-{name}")
@@ -386,8 +425,15 @@ jobs:
 
               complete = "true" if actual >= FULL_BLOCK * 90 // 100 else "false"
               url = f"https://github.com/{REPO}/releases/download/{tag}/{name}.mp3"
+              # Name the segments that actually went INTO this tape, and only
+              # those. The indexing step clears exactly this list once the entry
+              # is pushed. Globbing every .mp3part there would delete the audio
+              # the contiguous-run rule above deliberately held back — the run
+              # would report that segment 0002 is still in the release for
+              # someone to look at, and then destroy it on the way out.
+              used = ",".join(f"seg-{i:04d}.mp3part" for i in run_idx)
               with open(out_path, "a") as f:
-                  f.write(f"{url}\t{date_str}\t{start_h}\t{rec_start}\t{actual}\t{complete}\t{name}\n")
+                  f.write(f"{url}\t{date_str}\t{start_h}\t{rec_start}\t{actual}\t{complete}\t{name}\t{used}\n")
               salvaged.append((tag, actual))
               print(f"::warning::Salvaged {tag} from segments: {actual}s recovered from a killed run.")
               subprocess.run(["rm", "-rf", work], check=False)
@@ -425,7 +471,7 @@ jobs:
           # healthy run, so the credentials actions/checkout stored are alive;
           # the manifest step needs the PAT only because it may be running after
           # a cancellation has killed GITHUB_TOKEN.
-          while IFS=$'\t' read -r URL DATE_STR START_H REC_START ACTUAL COMPLETE NAME; do
+          while IFS=$'\t' read -r URL DATE_STR START_H REC_START ACTUAL COMPLETE NAME USED; do
             [ -n "$URL" ] || continue
             INDEXED=no
             for attempt in 1 2 3 4 5; do
@@ -449,16 +495,23 @@ jobs:
               sleep $((attempt * 5))
             done
 
-            # Only now. The segments are this block's retry state, so they are
-            # cleared when — and only when — the index actually points at the
-            # tape. Leaving them costs 14 days of storage and one redundant
-            # re-stitch next run; clearing them early costs the entry forever,
-            # because the next pass finds the block by its segments.
+            # Only now, and only the segments this tape was actually built from.
+            #
+            # They are the block's retry state, so they are cleared when — and
+            # only when — the index points at the tape. Clearing them early
+            # costs the entry forever, because the next pass finds the block by
+            # its segments.
+            #
+            # The list is named rather than globbed: a release can also hold
+            # segments the contiguous-run rule deliberately left out, and
+            # deleting every .mp3part here would destroy exactly the audio the
+            # salvage step just told someone was still available. USED is empty
+            # for a tape that was only re-indexed, which clears nothing — right,
+            # because that tape was not rebuilt from any of them.
             if [ "$INDEXED" = yes ]; then
-              for asset in $(gh release view "tape-$NAME" \
-                               --repo chelstein/mellowmountainradio \
-                               --json assets --jq '.assets[].name' 2>/dev/null \
-                             | grep '\.mp3part$' || true); do
+              IFS=',' read -ra ASSETS <<< "${USED:-}"
+              for asset in "${ASSETS[@]}"; do
+                [ -n "$asset" ] || continue
                 gh release delete-asset "tape-$NAME" "$asset" \
                   --repo chelstein/mellowmountainradio --yes 2>/dev/null \
                   && echo "[salvage] cleared segment $asset" || true
