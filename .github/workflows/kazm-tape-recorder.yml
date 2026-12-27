@@ -272,8 +272,6 @@ jobs:
               info = json.loads(view.stdout or "{}")
               names = [a["name"] for a in info.get("assets", [])]
               segs = sorted(n for n in names if n.endswith(".mp3part"))
-              if not segs:
-                  continue
 
               name = tag[len("tape-"):]            # kazm-YYYY-MM-DD-HH00
               m = re.match(r"kazm-(\d{4}-\d{2}-\d{2})-(\d{2})00$", name)
@@ -282,6 +280,17 @@ jobs:
                   continue
               date_str, start_h = m.group(1), int(m.group(2))
 
+              # Deliberately NOT gated on segments being present. The commonest
+              # way for a tape to end up published and unindexed has no segments
+              # left at all: the upload step clears them as soon as the canonical
+              # asset is up, and the manifest push is the NEXT step, so a push
+              # that exhausts its retries leaves a complete, playable 5h30m
+              # recording with nothing in the index pointing at it — invisible to
+              # the player until retention deletes it. An earlier version of this
+              # step skipped those releases before it ever looked for a canonical
+              # tape, and both the commit message and the PR body claimed it
+              # covered that case. It did not.
+
               # Published AND indexed: there is nothing to recover. The segments
               # are left alone on purpose. Some of them may be audio the
               # contiguous-run rule below deliberately held back from a stitch,
@@ -289,7 +298,8 @@ jobs:
               # finish — so the safe reading of an ambiguous leftover is "keep
               # it". They go when the release does, at 14 days.
               if f"{name}.mp3" in names and (date_str, start_h) in indexed:
-                  print(f"[salvage] {tag}: published and indexed; leaving {len(segs)} segment(s) in place")
+                  if segs:
+                      print(f"[salvage] {tag}: published and indexed; leaving {len(segs)} segment(s) in place")
                   continue
 
               # Published but NOT indexed: index the tape that is already there,
@@ -350,6 +360,11 @@ jobs:
                       f.write(f"{url}\t{date_str}\t{start_h}\t{rec_start}\t{actual}\t{complete}\t{name}\t\n")
                   salvaged.append((tag, actual))
                   print(f"::warning::Re-indexing {tag}: {actual}s already published but absent from the index.")
+                  continue
+
+              # No canonical tape. From here on the segments ARE the recording,
+              # so without them there is nothing this step can do for the block.
+              if not segs:
                   continue
 
               print(f"[salvage] {tag}: {len(segs)} segment(s) to stitch")
