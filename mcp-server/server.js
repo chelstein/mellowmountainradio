@@ -348,7 +348,7 @@ function buildServer() {
   // 6. Road Conditions ──────────────────────────────────────────────────────────
   mcp.tool(
     "get_road_conditions",
-    "Returns active road and trail closures for the Sedona / Oak Creek area from the Coconino National Forest alerts page. Also includes highway incidents for SR-89A, SR-179, and I-17 via Road511 when ROAD511_KEY is set.",
+    "Returns active road and trail closures for the Sedona / Oak Creek area from the Coconino National Forest alerts page, plus highway work zones on SR-89A, SR-179 and I-17 from the keyless AZTech WZDx feed, plus highway incidents from Road511 when ROAD511_KEY is set. Work zones are planned lane restrictions and are reported separately from incidents. If no source answers, ok is false and an explicit note says so — empty arrays are never an all-clear.",
     {},
     { readOnlyHint: true,  destructiveHint: false, idempotentHint: true,  openWorldHint: true },
     async () => {
@@ -430,6 +430,21 @@ function buildServer() {
         }
       } else {
         result.road511_note = "AZ highway incidents unavailable — set ROAD511_KEY env var. Free key at road511.com.";
+      }
+
+      // Highway work zones from the keyless AZTech WZDx feed. Separate array
+      // because a work zone is not an incident: it is planned, it has an end
+      // date, and nothing here should let a lane closure for paving read as a
+      // crash — or the reverse.
+      try {
+        const wz = await workZoneEvents();
+        result.work_zones = wz.map(e => ({
+          road: e.road, direction: e.dir, description: e.desc,
+          miles_from_sedona: e.mi, start: e.updated,
+        }));
+        result.sources.push(`AZTech work zones (${wz.length})`);
+      } catch (e) {
+        result.workzone_note = `Highway work zones unavailable — ${String(e.message).slice(0, 80)}.`;
       }
 
       // Nothing answered. Say that, loudly, instead of returning bare empty
@@ -4023,6 +4038,83 @@ function miFromSedona(lat, lon) {
   return Math.round(2 * R * Math.asin(Math.sqrt(a)));
 }
 
+// AZTech / Maricopa County DOT work-zone feed, from the USDOT Work Zone Data
+// Exchange registry. No API key, GeoJSON, registry says it refreshes every
+// minute, and this is the one Arizona entry in that registry.
+//
+// It is listed as a Maricopa County feed and it is NOT only Maricopa County:
+// the published feed carries ADOT work zones statewide, latitudes 31.35 to
+// 35.61, which reaches well north of Flagstaff. At the time of writing it holds
+// seven active SR-89A zones inside the Sedona bbox, including the lane
+// alternation at MP 378-379. We are therefore relying on it serving more than
+// its name claims, and that could change without notice — so it is an extra
+// source, never the only one, and its absence is reported like any other.
+//
+// WZDx is WORK ZONES. It does not carry crashes, rockfall or weather closures,
+// so it narrows what a dead Road511 key costs rather than replacing it.
+const WZDX_URL = "https://wzdxapi.aztech.org/construction";
+const wzdxCache = { at: 0, events: null };
+
+async function workZoneEvents() {
+  // The feed is ~2.3 MB and the page re-checks every two minutes, so it is
+  // cached briefly here rather than pulled per visitor.
+  if (wzdxCache.events && Date.now() - wzdxCache.at < 120000) return wzdxCache.events;
+
+  const r = await fetch(WZDX_URL, {
+    headers: { "User-Agent": "KAZM-MCP/1.0 (mellowmountainradio.com)" },
+    signal: AbortSignal.timeout(12000),
+  });
+  if (!r.ok) throw new Error(`AZTech WZDx ${r.status}`);
+  const data = await r.json();
+
+  const firstPoint = (g) => {
+    let c = (g || {}).coordinates || [];
+    while (Array.isArray(c[0])) c = c[0];
+    return c.length === 2 ? c : null;
+  };
+  const now = Date.now();
+  const out = [];
+  for (const ft of data.features || []) {
+    const pt = firstPoint(ft.geometry);
+    if (!pt) continue;
+    const [lon, lat] = pt;
+    if (lon < -112.2 || lon > -111.5 || lat < 34.5 || lat > 35.35) continue;
+
+    const props = ft.properties || {};
+    const core  = props.core_details || props;
+    const roads = (core.road_names || [core.road_name]).filter(Boolean).map(String);
+    // Highways only. In-bbox the feed also carries Flagstaff residential
+    // streets — Blackhawk Ln, Mesquite Ave — which are not what a page about
+    // 89A, 179 and I-17 is for.
+    if (!roads.some(n => /^(SR|I|US)[- ]?\d|state route|interstate|highway/i.test(n))) continue;
+
+    // Skip anything already finished; the feed keeps past zones.
+    const end = Date.parse(props.end_date || "");
+    if (end && end < now) continue;
+
+    out.push({
+      road:    roads.join(", "),
+      dir:     core.direction || null,
+      desc:    String(core.description || core.event_type || "Work zone").trim().slice(0, 250),
+      type:    "workzone",
+      sub:     "construction",
+      full:    false,
+      mi:      miFromSedona(lat, lon),
+      // Only a real update timestamp. This feed usually leaves update_date
+      // null, and falling back to start_date made the page print "updated 40
+      // days ago" for a zone that is simply long-running — which reads as stale
+      // data about a live restriction. The feed's own description text already
+      // carries the start and end dates.
+      updated: core.update_date || null,
+      lat,
+      lon,
+    });
+  }
+  wzdxCache.at = Date.now();
+  wzdxCache.events = out;
+  return out;
+}
+
 // Forest closures, same free keyless source the get_road_conditions tool uses.
 // This endpoint was single-sourced on Road511 and hard-failed with a 502 the
 // moment that key was rejected, which took roads.html's whole incident board
@@ -4070,14 +4162,23 @@ app.get("/roads", async (_req, res) => {
   const notes   = [];
   let events    = [];
 
-  // Forest closures first: no key, so it keeps answering when the highway key
-  // does not.
-  try {
-    const forest = await forestClosureEvents();
-    events = events.concat(forest);
-    sources.push(`Coconino National Forest (${forest.length})`);
-  } catch (e) {
-    notes.push(`Forest closures unavailable: ${String(e.message).slice(0, 80)}`);
+  // The two keyless sources first, so they keep answering when the highway key
+  // does not. Fetched together: neither depends on the other.
+  const [forestRes, wzRes] = await Promise.allSettled([
+    forestClosureEvents(),
+    workZoneEvents(),
+  ]);
+  if (forestRes.status === "fulfilled") {
+    events = events.concat(forestRes.value);
+    sources.push(`Coconino National Forest (${forestRes.value.length})`);
+  } else {
+    notes.push(`Forest closures unavailable: ${String(forestRes.reason?.message).slice(0, 80)}`);
+  }
+  if (wzRes.status === "fulfilled") {
+    events = events.concat(wzRes.value);
+    sources.push(`AZTech work zones (${wzRes.value.length})`);
+  } else {
+    notes.push(`Highway work zones unavailable: ${String(wzRes.reason?.message).slice(0, 80)}`);
   }
 
   if (!ROAD511_KEY) {
