@@ -31,6 +31,14 @@ concurrency:
 jobs:
   record:
     runs-on: [self-hosted, Linux, X64, mmr-ci]
+    env:
+      # 15 minutes. The ceiling on what a sudden kill can cost, traded against
+      # 22 uploads per block: short enough that a lost segment is a footnote,
+      # long enough that the upload loop is not hammering the API.
+      #
+      # Job-level so that anyone reassembling segments by hand has one place to
+      # read the segment length from, rather than inferring it from the files.
+      SEG_SECONDS: "900"
     # A full tape (19800s = 330 min) plus the prune, upload and manifest push.
     # No run waits any more, so the 450 that covered a 90-minute wait is gone.
     timeout-minutes: 380
@@ -170,182 +178,6 @@ jobs:
           print(f"[tape] pruned {deleted} old release(s)")
           PYEOF
 
-      # Segments uploaded by a run that was then killed are audio that is safe
-      # but unplayable: in a release, under names the player never looks at, with
-      # no manifest entry. This step is what finishes the job for them. It runs
-      # at the top of the NEXT recording, on a live runner with a live token,
-      # which is the whole reason it can do work the killed run could not.
-      #
-      # It is deliberately not limited to this run's block: the block that died
-      # is by definition a different one from the block about to be recorded.
-      - name: Salvage segments from a killed run
-        id: salvage
-        continue-on-error: true
-        env:
-          GH_TOKEN: ${{ secrets.TAPE_UPLOAD_TOKEN || secrets.GITHUB_TOKEN }}
-        run: |
-          SALVAGED="${RUNNER_TEMP:-/tmp}/salvaged.txt"
-          : > "$SALVAGED"
-          echo "list=$SALVAGED" >> "$GITHUB_OUTPUT"
-
-          python3 - "$SALVAGED" "${RUNNER_TEMP:-/tmp}" <<'PYEOF'
-          import subprocess, json, os, sys, re
-          from datetime import datetime, timezone, timedelta
-
-          REPO = "chelstein/mellowmountainradio"
-          out_path, tmp = sys.argv[1], sys.argv[2]
-          FULL_BLOCK = 19800
-
-          def gh(*args):
-              return subprocess.run(["gh", *args, "--repo", REPO],
-                                    capture_output=True, text=True)
-
-          releases = json.loads(gh("release", "list", "--json", "tagName",
-                                   "--limit", "100").stdout or "[]")
-          tags = sorted((r["tagName"] for r in releases
-                         if r["tagName"].startswith("tape-kazm-")), reverse=True)
-
-          salvaged = []
-          for tag in tags:
-              view = gh("release", "view", tag, "--json", "assets,createdAt")
-              if view.returncode != 0:
-                  continue
-              info = json.loads(view.stdout or "{}")
-              names = [a["name"] for a in info.get("assets", [])]
-              segs = sorted(n for n in names if n.endswith(".mp3part"))
-              if not segs:
-                  continue
-
-              name = tag[len("tape-"):]            # kazm-YYYY-MM-DD-HH00
-              m = re.match(r"kazm-(\d{4}-\d{2}-\d{2})-(\d{2})00$", name)
-              if not m:
-                  print(f"[salvage] {tag}: unrecognised tag shape, leaving alone")
-                  continue
-              date_str, start_h = m.group(1), int(m.group(2))
-
-              # A finished block that simply did not get tidied up. The tape is
-              # already published and indexed; the segments are just litter.
-              if f"{name}.mp3" in names:
-                  for s in segs:
-                      gh("release", "delete-asset", tag, s, "--yes")
-                  print(f"[salvage] {tag}: tape already published, cleared {len(segs)} stale segment(s)")
-                  continue
-
-              print(f"[salvage] {tag}: {len(segs)} segment(s), no tape — stitching")
-              work = os.path.join(tmp, f"salvage-{name}")
-              subprocess.run(["rm", "-rf", work], check=False)
-              os.makedirs(work, exist_ok=True)
-              dl = gh("release", "download", tag, "--pattern", "*.mp3part",
-                      "--dir", work)
-              if dl.returncode != 0:
-                  print(f"::warning::Could not download segments for {tag}: {dl.stderr.strip()}")
-                  continue
-
-              # Same selection rule as the stitch in the measure step: keep
-              # whatever probes, which drops ffmpeg's end-of-run stub and keeps a
-              # segment that was part-written when the runner went down.
-              files = sorted(os.path.join(work, f) for f in os.listdir(work)
-                             if f.endswith(".mp3part"))
-              good = [f for f in files if subprocess.run(
-                  ["ffprobe", "-v", "error", "-show_entries", "format=duration",
-                   "-of", "csv=p=0", f],
-                  capture_output=True).returncode == 0]
-              if not good:
-                  print(f"::warning::No readable segments in {tag}; leaving them in place.")
-                  continue
-
-              listing = os.path.join(work, "concat.txt")
-              with open(listing, "w") as f:
-                  for g in good:
-                      f.write(f"file '{g}'\n")
-              mp3 = os.path.join(work, f"{name}.mp3")
-              if subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error",
-                                 "-f", "concat", "-safe", "0", "-i", listing,
-                                 "-c", "copy", "-y", mp3]).returncode != 0 \
-                 or not os.path.exists(mp3):
-                  print(f"::warning::Stitch failed for {tag}; leaving segments in place.")
-                  continue
-
-              probe = subprocess.run(
-                  ["ffprobe", "-v", "error", "-show_entries", "format=duration",
-                   "-of", "csv=p=0", mp3], capture_output=True, text=True).stdout
-              actual = int(float(probe)) if probe.strip() else 0
-              if actual < 60:
-                  print(f"::warning::{tag} stitched to only {actual}s; not worth publishing.")
-                  continue
-
-              up = gh("release", "upload", tag, mp3, "--clobber")
-              if up.returncode != 0:
-                  print(f"::warning::Upload failed for {tag}: {up.stderr.strip()}")
-                  continue
-              for s in segs:
-                  gh("release", "delete-asset", tag, s, "--yes")
-
-              # recStart has to come from somewhere, and the release's creation
-              # time is the closest honest answer available after the fact: the
-              # record step opens the release immediately before ffmpeg starts.
-              # Guessing start * 3600 instead would assert the tape covers its
-              # nominal block, which for a trigger that landed hours late is
-              # simply false — and recStart is the field the player trusts.
-              created = info.get("createdAt", "")
-              try:
-                  dt = datetime.strptime(created, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
-                  rec_start = int((dt - timedelta(hours=7)).timestamp()) % 86400
-              except ValueError:
-                  rec_start = start_h * 3600
-                  print(f"[salvage] {tag}: no usable createdAt, filing recStart as {rec_start}")
-
-              complete = "true" if actual >= FULL_BLOCK * 90 // 100 else "false"
-              url = f"https://github.com/{REPO}/releases/download/{tag}/{name}.mp3"
-              with open(out_path, "a") as f:
-                  f.write(f"{url}\t{date_str}\t{start_h}\t{rec_start}\t{actual}\t{complete}\t{name}\n")
-              salvaged.append((tag, actual))
-              print(f"::warning::Salvaged {tag} from segments: {actual}s recovered from a killed run.")
-              subprocess.run(["rm", "-rf", work], check=False)
-
-          print(f"[salvage] {len(salvaged)} block(s) recovered"
-                + (": " + ", ".join(f"{t} ({s}s)" for t, s in salvaged) if salvaged else ""))
-          PYEOF
-
-      - name: Index the salvaged tapes
-        if: always() && steps.salvage.outputs.list != ''
-        run: |
-          LIST="${{ steps.salvage.outputs.list }}"
-          [ -s "$LIST" ] || { echo "[salvage] nothing to index"; exit 0; }
-
-          git config user.name "mmr-tape-bot"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
-          # Stashed outside the work tree for the same reason as in the manifest
-          # step below: the checkout -f in the retry loop would delete it.
-          UPSERT="${RUNNER_TEMP:-/tmp}/manifest-upsert-salvage-$$.py"
-          cp ops/tape/manifest-upsert.py "$UPSERT"
-
-          # No credential-helper dance here. This step runs at the start of a
-          # healthy run, so the credentials actions/checkout stored are alive;
-          # the manifest step needs the PAT only because it may be running after
-          # a cancellation has killed GITHUB_TOKEN.
-          while IFS=$'\t' read -r URL DATE_STR START_H REC_START ACTUAL COMPLETE NAME; do
-            [ -n "$URL" ] || continue
-            for attempt in 1 2 3 4 5; do
-              git fetch origin main
-              git checkout -f origin/main
-              python3 "$UPSERT" "$URL" "$DATE_STR" "$START_H" "$REC_START" "$ACTUAL" "$COMPLETE"
-              git add rewind-manifest.json
-              if git diff --staged --quiet; then
-                echo "[salvage] $NAME already indexed"
-                break
-              fi
-              git commit -m "KAZM tape: $NAME recovered from segments [skip ci]"
-              if git push origin HEAD:main; then
-                echo "[salvage] indexed $NAME"
-                break
-              fi
-              echo "[salvage] push failed (attempt $attempt/5), retrying in $((attempt * 5))s..."
-              sleep $((attempt * 5))
-            done
-          done < "$LIST"
-
       - name: Record stream
         id: recording
         # Alive for the whole recording, so GITHUB_TOKEN is enough for the
@@ -356,11 +188,7 @@ jobs:
         run: |
           FILENAME="${{ steps.block.outputs.filename }}"
           FULL_BLOCK=19800
-
-          # 15 minutes. The ceiling on what a sudden kill can cost, traded
-          # against 22 uploads per block: short enough that a lost segment is a
-          # footnote, long enough that the loop is not hammering the API.
-          SEG_SECONDS=900
+          # SEG_SECONDS comes from the job env.
 
           WANTED="${{ github.event.inputs.duration }}"
           if [ -z "$WANTED" ]; then WANTED=$FULL_BLOCK; fi
@@ -410,6 +238,36 @@ jobs:
           #
           # A kill now costs the segment in flight, at most 15 minutes, instead
           # of the whole block.
+          #
+          # What it does NOT do is reassemble them. Segments left behind by a
+          # killed run sit in the block's release as .mp3part assets until the
+          # release is pruned at 14 days, and turning them back into a playable,
+          # indexed tape is a manual job:
+          #
+          #   gh release download tape-kazm-YYYY-MM-DD-HH00 --pattern '*.mp3part'
+          #   for f in seg-*.mp3part; do echo "file '$PWD/$f'"; done > concat.txt
+          #   ffmpeg -f concat -safe 0 -i concat.txt -c copy kazm-YYYY-MM-DD-HH00.mp3
+          #   gh release upload tape-kazm-YYYY-MM-DD-HH00 kazm-*.mp3 --clobber
+          #   # then add the block to rewind-manifest.json via
+          #   # ops/tape/manifest-upsert.py URL DATE START RECSTART DURATION false
+          #
+          # Concatenate only a CONTIGUOUS run from the lowest segment present.
+          # If one failed to upload, splicing across the hole puts everything
+          # after it earlier than it aired, under an index entry claiming one
+          # continuous timeline — the same error the truncated flag exists to
+          # prevent. recStart is where the audio begins, which is the release's
+          # creation time plus SEG_SECONDS for every segment missing from the
+          # front, and it does not wrap at midnight: the offset is measured from
+          # the block date's own midnight, so a start after 00:00 belongs past
+          # 86400.
+          #
+          # This was automated once and the automation was removed. Eight real
+          # defects came out of four review rounds on it, two of which could
+          # have destroyed a finished recording, against zero in the segmenting
+          # below. The recovery is rare, the audio keeps for a fortnight, and
+          # the scheduled watch reports a killed run within hours — so a person
+          # deciding, with the specifics in front of them, beats unattended code
+          # doing it on every recording forever.
           SEGDIR="${RUNNER_TEMP:-/tmp}/segs-${FILENAME}"
           rm -rf "$SEGDIR"; mkdir -p "$SEGDIR"
           echo "segdir=$SEGDIR" >> "$GITHUB_OUTPUT"
@@ -662,10 +520,9 @@ jobs:
           # segments have somewhere to go — so this is create-if-absent followed
           # by a clobbering upload of the canonical asset, where it used to be
           # delete-and-recreate. Replacing one asset in place keeps the segments
-          # that are sitting in the same release: if this upload fails, the step
-          # fails with the segments still up there, and the salvage at the top of
-          # the next run turns them into the tape. Deleting the release first
-          # would have taken the fallback down with it.
+          # sitting in the same release: if this upload fails, the step fails
+          # with that audio still up there to be recovered by hand. Deleting the
+          # release first would have taken the fallback down with it.
           gh release view "$TAG" --repo chelstein/mellowmountainradio >/dev/null 2>&1 || \
             gh release create "$TAG" \
               --repo chelstein/mellowmountainradio \
@@ -673,9 +530,8 @@ jobs:
               --notes "Automated broadcast recording. Auto-deleted after 14 days." \
               --prerelease
 
-          # No `|| true`: a failure here must fail the step. The segments are the
-          # backstop and they are only any use while this is still unfinished
-          # business.
+          # No `|| true`: a failure here must fail the step, loudly, while the
+          # segments are still in the release to fall back on.
           gh release upload "$TAG" "/tmp/${FILENAME}.mp3" \
             --repo chelstein/mellowmountainradio --clobber
 
@@ -684,12 +540,12 @@ jobs:
           echo "[tape] uploaded: $DOWNLOAD_URL"
           rm -f "/tmp/${FILENAME}.mp3"
 
-          # The tape is up, so the segments have done their job. Clearing them
-          # keeps the release holding exactly what it held before this change —
-          # one asset — and stops the salvage step treating a finished block as
-          # wreckage to stitch. Best-effort: a segment left behind costs some
-          # storage for 14 days and is skipped by the salvage step anyway,
-          # because the canonical tape it looks for is now present.
+          # The tape is up, so the segments have done their job: the canonical
+          # asset holds everything they do and more. Clearing them leaves the
+          # release holding exactly what it held before segmenting — one asset.
+          # Best-effort; a segment left behind costs a little storage until the
+          # release is pruned at 14 days, and confuses nothing, because a
+          # .mp3part beside a finished tape is simply redundant.
           for asset in $(gh release view "$TAG" --repo chelstein/mellowmountainradio \
                            --json assets --jq '.assets[].name' 2>/dev/null \
                          | grep '\.mp3part$' || true); do
