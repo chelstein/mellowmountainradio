@@ -1627,9 +1627,12 @@
   function getAlerts() {
     if (_alertsPromise) return _alertsPromise;
     _alertsPromise = fetch(NWS_ALERTS, { cache: "no-store", headers: { "Accept": "application/geo+json" } })
-      .then(function (r) { return r.ok ? r.json() : null; })
-      .then(function (j) { return (j && j.features) ? j.features.map(function (f) { return f.properties; }) : []; })
-      .catch(function () { return []; });
+      // null means WE COULD NOT READ THE FEED. [] means NWS answered and there
+      // are genuinely no active alerts. Never collapse these two: an outage
+      // during a flash flood would otherwise render as an all-clear.
+      .then(function (r) { if (!r.ok) throw new Error("nws " + r.status); return r.json(); })
+      .then(function (j) { return (j && j.features) ? j.features.map(function (f) { return f.properties; }) : null; })
+      .catch(function () { return null; });
     return _alertsPromise;
   }
   var ALERT_RANK = { Extreme: 4, Severe: 3, Moderate: 2, Minor: 1, Unknown: 0 };
@@ -1637,7 +1640,18 @@
     var el = doc.querySelector("[data-alerts]");
     if (!el) return;
     getAlerts().then(function (alerts) {
-      if (!el.isConnected || !alerts || !alerts.length) { el.innerHTML = ""; return; }
+      if (!el.isConnected) return;
+      if (alerts === null) {
+        // Feed unreachable. Say so quietly rather than render a clean page,
+        // which a reader would take as "no warnings in effect".
+        el.innerHTML =
+          '<a class="wx-alert-chip wx-alert-chip--off" href="https://www.weather.gov/fgz/" target="_blank" rel="noopener"' +
+            ' title="The National Weather Service alert feed is not answering. This is not an all-clear.">' +
+            '<span class="wx-alert-chip-ic" aria-hidden="true">&#9888;</span>Alert feed unavailable &mdash; check NWS Flagstaff' +
+          '</a>';
+        return;
+      }
+      if (!alerts.length) { el.innerHTML = ""; return; }
       alerts = alerts.slice().sort(function (a, b) { return (ALERT_RANK[b.severity] || 0) - (ALERT_RANK[a.severity] || 0); });
       var top = alerts[0], rank = ALERT_RANK[top.severity] || 0;
       var more = alerts.length > 1 ? (alerts.length - 1) : 0;
@@ -1705,10 +1719,18 @@
   }
   function creekKids(cfs, flood) {
     if (flood.k === "extreme" || flood.k === "high" || (cfs != null && cfs >= 150)) return { label: "Not right now", cls: "warn" };
+    if (flood.k === "unknown") return { label: "Check NWS alerts first", cls: "ok" };
     if (cfs != null && cfs >= 60) return { label: "Older kids, close watch", cls: "ok" };
     return { label: "Good with supervision", cls: "good" };
   }
   function creekFlood(alerts, fcst, prob, recentUp, cfs) {
+    // alerts == null -> the NWS feed could not be read. We do not know whether a
+    // watch or warning is out, so we must not fall through to the rain-forecast
+    // reasoning below and report "Low" off data we never received.
+    if (alerts == null) return {
+      k: "unknown", label: "Can't be checked",
+      note: "The National Weather Service alert feed isn't answering, so we can't tell whether a flood watch or warning is in effect. <b>This is not an all-clear.</b> Check weather.gov/fgz before going near the water."
+    };
     var warn = alerts.some(function (a) { return /flash flood warning|flood warning/i.test(a.event); });
     var watch = alerts.some(function (a) { return /flash flood watch|flood watch|flood advisory/i.test(a.event); });
     var monsoon = (function () { var m = new Date().getMonth(); return m >= 6 && m <= 8; })();
@@ -1738,12 +1760,21 @@
 
   // parse USGS + Open-Meteo + NWS into one normalized snapshot (shared by
   // the Oak Creek panel and the Slide Rock attraction)
+  // USGS keeps replaying the last reading an offline sensor ever sent, with its
+  // original timestamp. Oak Creek's water-temp and turbidity probes go down for
+  // months at a time, so without this the card reports a two-month-old water
+  // temperature as today's. The gauge reports every 15 min; anything older than
+  // this is a dead sensor, not a slow one, and gets dropped rather than shown.
+  var CREEK_MAX_AGE_MS = 6 * 3600 * 1000;
   function parseCreek(data, wx, alerts) {
-    var vals = {};
+    var vals = {}, now = Date.now();
     (data && data.value && data.value.timeSeries || []).forEach(function (t) {
       var code = t.variable.variableCode[0].value;
       var v = t.values[0] && t.values[0].value[0];
-      if (v && v.value !== "" && v.value != null && parseFloat(v.value) > -999998) vals[code] = { v: parseFloat(v.value), dt: v.dateTime };
+      if (!v || v.value === "" || v.value == null || !(parseFloat(v.value) > -999998)) return;
+      var age = now - new Date(v.dateTime).getTime();
+      if (!isFinite(age) || age > CREEK_MAX_AGE_MS) return; // stale sensor — treat as no reading
+      vals[code] = { v: parseFloat(v.value), dt: v.dateTime };
     });
     var cfs = vals["00060"] ? vals["00060"].v : null;
     var ft = vals["00065"] ? vals["00065"].v : null;
@@ -1760,8 +1791,9 @@
       var pp = wx.daily.precipitation_probability_max || [];
       prob = pp[n - 1] != null ? pp[n - 1] : null;
     }
-    alerts = alerts || [];
-    var flood = creekFlood(alerts, fcst, prob, recentUp, cfs);
+    // Deliberately NOT `alerts || []` — null must survive to creekFlood so it
+    // can report "unknown" instead of inferring an all-clear.
+    var flood = creekFlood(alerts === undefined ? null : alerts, fcst, prob, recentUp, cfs);
     return {
       cfs: cfs, ft: ft, tc: tc, ntu: ntu, tf: tf, recentUp: recentUp, fcst: fcst, prob: prob,
       fl: creekFlow(cfs), mm: creekMM(cfs), flood: flood,
@@ -1807,7 +1839,7 @@
           '</div>' +
         '</div>' +
         '<div class="creek-floodstrip flood-' + flood.k + '">' +
-          '<span class="creek-flood-ic" aria-hidden="true">' + (flood.k === "extreme" || flood.k === "high" ? "&#9888;" : "💧") + '</span>' +
+          '<span class="creek-flood-ic" aria-hidden="true">' + (flood.k === "extreme" || flood.k === "high" || flood.k === "unknown" ? "&#9888;" : "💧") + '</span>' +
           '<div><b>Flash-flood risk: ' + flood.label + '</b><span>' + flood.note + '</span></div>' +
         '</div>' +
         '<div class="creek-stats">' + stats + '</div>' +
@@ -1852,7 +1884,7 @@
             '<div class="creek-badges">' + mmBadge(mm) + (tf != null ? '<span class="creek-tempbadge">' + tf + '&deg;F &middot; ' + creekTemp(tf) + '</span>' : "") + '</div>' +
           '</div>' +
         '</div>' +
-        (flood.k === "extreme" || flood.k === "high" ?
+        (flood.k === "extreme" || flood.k === "high" || flood.k === "unknown" ?
           '<div class="creek-floodstrip flood-' + flood.k + '"><span class="creek-flood-ic" aria-hidden="true">&#9888;</span>' +
             '<div><b>Flash-flood risk: ' + flood.label + '</b><span>' + flood.note + '</span></div></div>' : "") +
         '<div class="creek-stats">' + stats + '</div>' +
