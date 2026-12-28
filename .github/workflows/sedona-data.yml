@@ -12,6 +12,15 @@ on:
     # Minute 23 is clear of :00/:15/:30/:45.
     - cron: "23 */6 * * *"
   workflow_dispatch:
+  # Changes to this workflow run the credential check below before merge. This
+  # job pushes to main on credentials that actions/checkout persists, and
+  # checkout v6 changed where those are persisted ("Persist creds to a separate
+  # file"), so the bump to v7 could not be taken on trust: it had no
+  # pull_request trigger and therefore no way to be validated before it shipped.
+  pull_request:
+    paths:
+      - ".github/workflows/sedona-data.yml"
+      - "scripts/**"
 
 permissions:
   contents: write
@@ -21,11 +30,41 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  # Proves the thing this workflow depends on and nothing else: that the
+  # credential actions/checkout persists still drives fetch and push against
+  # this repository. Runs only on same-repo pull requests — a fork PR gets a
+  # read-only token by design, so the check would fail there for a reason that
+  # has nothing to do with the credential, and fork PRs must not go red for it.
+  credentials:
+    if: >-
+      github.event_name == 'pull_request' &&
+      github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: checkout persisted a usable credential
+        run: |
+          set -euo pipefail
+          # Read path: what the retry loop's `git fetch origin main` relies on.
+          git ls-remote origin HEAD >/dev/null
+          echo "fetch auth OK"
+          # Write path: full authentication and ref negotiation, writes nothing.
+          # This is what `git push origin HEAD:main` relies on.
+          git push --dry-run origin "HEAD:refs/heads/${GITHUB_HEAD_REF}" >/dev/null
+          echo "push auth OK (dry run — no ref was created or moved)"
+
   refresh:
+    if: github.event_name != 'pull_request'
     runs-on: [self-hosted, Linux, X64, mmr-ci]
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      # node20 actions are deprecated. The bump waited for the credential job
+      # above, because this is the only workflow that pushes to main.
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
           node-version: "20"
       - name: Fetch showtimes (Sedona Film Festival)
