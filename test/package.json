@@ -1,0 +1,5 @@
+{
+  "type": "module",
+  "private": true,
+  "description": "Scopes ESM to test/ only. A package.json at the repository root would make DigitalOcean's buildpack detect a Node app instead of a static site."
+}
