@@ -49,13 +49,24 @@ jobs:
       - name: checkout persisted a usable credential
         run: |
           set -euo pipefail
+
           # Read path: what the retry loop's `git fetch origin main` relies on.
           git ls-remote origin HEAD >/dev/null
           echo "fetch auth OK"
-          # Write path: full authentication and ref negotiation, writes nothing.
-          # This is what `git push origin HEAD:main` relies on.
-          git push --dry-run origin "HEAD:refs/heads/${GITHUB_HEAD_REF}" >/dev/null
-          echo "push auth OK (dry run — no ref was created or moved)"
+
+          # Write path, against the branch the real job actually pushes to.
+          #
+          # Pushing main's current tip back to main is a no-op the server
+          # always accepts, so this can never be rejected for a reason that
+          # isn't authentication, and --dry-run means no ref is created or
+          # moved either way. Do NOT push HEAD here: on a pull_request event
+          # checkout resolves HEAD to the merge commit, which is not a
+          # descendant of any branch, so the push is refused as a
+          # non-fast-forward and the check fails for the wrong reason.
+          MAIN_SHA="$(git ls-remote origin refs/heads/main | cut -f1)"
+          test -n "$MAIN_SHA"
+          git push --dry-run origin "${MAIN_SHA}:refs/heads/main"
+          echo "push auth OK against main (dry run — nothing was written)"
 
   refresh:
     if: github.event_name != 'pull_request'
