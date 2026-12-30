@@ -678,7 +678,7 @@
    "line": 567,
    "text": "An Implementation **MUST NOT** hardcode a single service area. Any station",
    "norm": "an implementation must not hardcode a single service area. any station",
-   "verify": "attest",
+   "verify": "wire",
    "status": "active"
   },
   {
@@ -688,7 +688,7 @@
    "line": 570,
    "text": "Alert-returning tools **MUST** accept at least one of: state (postal code or FIPS),",
    "norm": "alert-returning tools must accept at least one of: state (postal code or fips),",
-   "verify": "attest",
+   "verify": "wire",
    "status": "active"
   },
   {
@@ -698,7 +698,7 @@
    "line": 572,
    "text": "Implementation **MUST** report which scope was applied, so a caller can never",
    "norm": "implementation must report which scope was applied, so a caller can never",
-   "verify": "attest",
+   "verify": "wire",
    "status": "active"
   },
   {
@@ -1178,7 +1178,7 @@
    "line": 977,
    "text": "`universal_id` field (§4.1) is reserved for it and **MUST** be `null` until adopted.",
    "norm": "universal_id field (§4.1) is reserved for it and must be null until adopted.",
-   "verify": "attest",
+   "verify": "wire",
    "status": "active"
   },
   {

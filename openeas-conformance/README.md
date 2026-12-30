@@ -43,12 +43,20 @@ implementers toward writing stubs.
 
 ## What it cannot tell you
 
-Twenty of the specification's 140 requirements are checkable over the wire. One
-is checkable by reading a distribution. **The other 119 are attestation** — the
-implementer states them and is accountable for them.
+Twenty-four of the specification's 140 requirements are checkable over the wire.
+One is checkable by reading a distribution. **The other 115 are attestation** —
+the implementer states them and is accountable for them.
 
-So a clean run here means twenty specific things are true. It does not mean the
-implementation conforms. In particular this checker cannot see:
+That ratio is the honest measure of this suite, so it is stated here rather than
+buried: roughly one requirement in six. It moves only when a requirement is
+shown to be observable from outside and a test is written that fails when the
+requirement is violated — never by reclassifying a requirement to improve the
+number. The four most recent additions (§5.0 national scope, §9.2 universal
+identifier) were each checked against a deliberately non-conforming server
+before being counted.
+
+So a clean run here means twenty-four specific things are true. It does not mean
+the implementation conforms. In particular this checker cannot see:
 
 - whether the repository contains EAS audio (§2.3) — that is a fact about a
   distribution, not about a response;
