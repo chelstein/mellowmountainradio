@@ -37,18 +37,26 @@ const FEEDS = {
   // it — an actual Sedona publication, current, and it answers the agent above
   // without any need to pose as a browser.
   "news-local":      "https://sedona.biz/feed/",
-  // Arizona Daily Sun rate-limits us: every path returns 429, rested and with
-  // a browser agent alike, so this is not the Forest Service problem again.
-  // The Verde Independent was checked as a closer regional fit and is also
-  // 429 — both are Lee Enterprises properties. Signals AZ answers and covers
-  // Yavapai County, though it is statewide rather than Verde Valley.
-  // The www host, not the apex. The apex 301s to it, curl -L follows that
-  // silently and this fetch did not: the first run on the box returned
-  // "fetch failed" (a network-level error, not an HTTP status) while the same
-  // URL answered fine from elsewhere. sedona.biz above serves its feed with no
-  // redirect and worked on the same run, which is the evidence for the
-  // redirect being what differed. Canonical host, no hop, nothing to follow.
-  "news-regional":   "https://www.signalsaz.com/feed/",
+  // Regional comes through Google rather than from the publishers directly,
+  // because this runner cannot reach any of the three.
+  //
+  //   Arizona Daily Sun   429 on every path, rested and with a browser agent
+  //   Verde Independent   429 likewise — both are Lee Enterprises
+  //   Signals AZ          "fetch failed" from the box, twice
+  //
+  // That last one is not a code fault and not TLS. Its chain verifies (three
+  // certs, return code 0), Node's own fetch gets 200 from elsewhere, and the
+  // same run pulled seven other feeds including sedona.biz above. #218 tried
+  // the canonical www host on the theory that the apex 301 was the problem;
+  // it was not, and that is recorded here so nobody retries it. Something
+  // about the box's egress to that host is the remaining explanation, and the
+  // box is not this script's to fix.
+  //
+  // news.google.com IS reachable — sports-az, sports-national and
+  // native-nations all fetch from it on every run — so querying it for those
+  // same three publishers routes around both the rate limits and the egress
+  // problem at once, and pulls all three instead of one.
+  "news-regional":   "https://news.google.com/rss/search?q=%28site%3Asignalsaz.com%20OR%20site%3Averdenews.com%20OR%20site%3Aazdailysun.com%29%20when%3A14d&hl=en-US&gl=US&ceid=US:en",
   "news-national":   "https://feeds.npr.org/1001/rss.xml",
   "news-world":      "https://feeds.bbci.co.uk/news/world/rss.xml",
   "sports-az":       "https://news.google.com/rss/search?q=%28Arizona%20Diamondbacks%29%20OR%20%28Arizona%20Cardinals%29%20OR%20%28Phoenix%20Suns%29%20OR%20%28Arizona%20Wildcats%29%20OR%20%28Arizona%20State%20Sun%20Devils%29%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
