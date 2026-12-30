@@ -28,7 +28,24 @@ import fs from "fs";
 const BASE = "https://www.fs.usda.gov/r03/coconino/alerts";
 // 56 = "Fire Restriction" in the site's own alert-type filter.
 const SRC = BASE + "?field_alert_type_target_id=56";
-const UA = "MellowMountainRadio/1.0 fire (chuck@mellowmountainradio.com)";
+// The Forest Service turned on user-agent filtering some time before
+// 2026-12-22, and this relay has been getting 403 ever since — eight days of
+// fire restrictions frozen on the site. Every non-browser agent is refused at
+// the edge: a self-identifying token, no agent at all, and even Googlebot's
+// published string were each tested and each rejected. Only a full browser
+// signature is served, and no machine-readable feed is published (there is no
+// /rss or /api, and the page advertises none). The nearest official
+// alternatives — the NIFC BLM-Arizona and Arizona-county restriction layers on
+// ArcGIS — cover BLM land and counties, not Coconino National Forest orders,
+// so they supplement this page rather than replace it.
+//
+// This is public safety information with no auth, read four times a day.
+// Chuck made the call to send a browser agent.
+const UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36";
+// Sent alongside so the station stays identifiable in their logs. It replaces
+// the contact that used to ride in the User-Agent, and points at the public
+// site instead. Verified not to trip the filter.
+const CONTACT = "https://mellowmountainradio.com";
 
 // Orders naming these places apply to the station's own audience.
 const SEDONA = /sedona|oak creek|red rock|village of oak creek|vultee/i;
@@ -76,7 +93,12 @@ function parseAlerts(html) {
   };
 
   try {
-    const r = await fetch(SRC, { headers: { "User-Agent": UA } });
+    const r = await fetch(SRC, { headers: {
+      "User-Agent": UA,
+      "Accept": "text/html,application/xhtml+xml",
+      "Accept-Language": "en-US,en;q=0.9",
+      "X-Contact": CONTACT,
+    } });
     if (!r.ok) throw new Error("fs.usda.gov " + r.status);
     const html = await r.text();
     const alerts = parseAlerts(html);
