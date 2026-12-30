@@ -18,6 +18,29 @@ try {
     if (m && !process.env[m[1]]) process.env[m[1]] = m[2].trim().replace(/^["']|["']$/g, "");
   }
 } catch { /* no .env file is fine */ }
+// The Forest Service turned on user-agent filtering some time before
+// 2026-12-22. Every non-browser agent is refused with 403 at the edge — a
+// self-identifying token, no agent at all, and even Googlebot's published
+// string were all tested and all rejected; only a full browser signature is
+// served. The Coconino fire-restriction page is public safety information
+// with no auth and no feed, this reads it a handful of times a day, and the
+// alternative is that fire restrictions silently stop updating. Chuck made
+// the call to send a browser agent.
+//
+// X-Contact is kept so the station is still identifiable to anyone reading
+// their logs, and it points at the public site rather than a personal
+// address. Verified to pass the filter.
+//
+// SCOPED TO fs.usda.gov DELIBERATELY. Do not reach for these headers
+// elsewhere: weather.gov asks automated clients to identify themselves and
+// KAZM-MCP/1.0 is the correct agent for it.
+const FS_HEADERS = {
+  "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+  "Accept": "text/html,application/xhtml+xml",
+  "Accept-Language": "en-US,en;q=0.9",
+  "X-Contact": "https://mellowmountainradio.com",
+};
+
 const SUBS_FILE = join(__dirname, "push-subs.json");
 const VAPID_PUBLIC  = "BH1bX1nN1mAHuXoKxJXiwCq3cCGAxAvzha3gUHeT7gk2leZkb4dnHErh07Jmz8IeiAsO4CKcYOAe6wYw8WVqDLE";
 const VAPID_PRIVATE = process.env.VAPID_PRIVATE_KEY || "";
@@ -273,7 +296,7 @@ function buildServer() {
     async () => {
       try {
         const res = await fetch("https://www.fs.usda.gov/r03/coconino/alerts", {
-          headers: { "User-Agent": "KAZM-MCP/1.0 (mellowmountainradio.com)" },
+          headers: FS_HEADERS,
           signal: AbortSignal.timeout(8000),
         });
         if (!res.ok) throw new Error(`FS ${res.status}`);
@@ -362,7 +385,7 @@ function buildServer() {
       // Coconino NF alerts — free, no key, covers Sedona-area forest roads and trails
       try {
         const res = await fetch("https://www.fs.usda.gov/r03/coconino/alerts", {
-          headers: { "User-Agent": "KAZM-MCP/1.0 (mellowmountainradio.com)" },
+          headers: FS_HEADERS,
           signal: AbortSignal.timeout(8000),
         });
         if (res.ok) {
@@ -4052,6 +4075,7 @@ function miFromSedona(lat, lon) {
 //
 // WZDx is WORK ZONES. It does not carry crashes, rockfall or weather closures,
 // so it narrows what a dead Road511 key costs rather than replacing it.
+
 const WZDX_URL = "https://wzdxapi.aztech.org/construction";
 const wzdxCache = { at: 0, events: null };
 
@@ -4123,7 +4147,7 @@ async function workZoneEvents() {
 // the highway incidents, not the forest closures as well.
 async function forestClosureEvents() {
   const r = await fetch("https://www.fs.usda.gov/r03/coconino/alerts", {
-    headers: { "User-Agent": "KAZM-MCP/1.0 (mellowmountainradio.com)" },
+    headers: FS_HEADERS,
     signal: AbortSignal.timeout(8000),
   });
   if (!r.ok) throw new Error(`fs.usda.gov ${r.status}`);
