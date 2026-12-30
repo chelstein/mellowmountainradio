@@ -1113,6 +1113,15 @@ body.is-playing .nowcard-art { animation: now-pulse 3.2s ease-in-out infinite; }
 .fire-body { display: flex; flex-direction: column; flex: 1; min-width: 0; }
 .fire-level { font-family: var(--font-display); font-size: 1.3rem; line-height: 1.1; }
 .fire-sub { font-size: 13px; margin-top: 3px; opacity: .9; }
+/* Stale-data caveat on the fire card. Deliberately legible rather than
+   decorative: it is the difference between "these are the orders" and "these
+   were the orders eight days ago". */
+.fire-stale { display: block; margin-top: 4px; font-size: 11.5px; font-weight: 700; line-height: 1.35;
+  color: #c9742e; }
+.fire-chip--stale { border-style: dashed; }
+.fire-chip-stale { margin-left: 5px; font-size: 10px; opacity: .85; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .fire-stale { color: #f0b267; } }
+:root[data-theme="dark"] .fire-stale { color: #f0b267; }
 .fire-cta { font-weight: 800; font-size: 13px; white-space: nowrap; flex: none; }
 .fire-card--s0 { background: color-mix(in srgb, #2e7d32 12%, var(--surface)); border-color: color-mix(in srgb, #2e7d32 42%, var(--line)); color: #1b5e20; }
 .fire-card--s1 { background: color-mix(in srgb, #e8870c 14%, var(--surface)); border-color: color-mix(in srgb, #e8870c 48%, var(--line)); color: #8a4600; }
