@@ -771,9 +771,21 @@
       var feed = doc && doc.feeds && doc.feeds[key];
       // An entry with no stories is a miss, so the remaining legs still run.
       if (!feed || !feed.items || !feed.items.length) throw new Error("no stories in news.json");
-      return feed.items.map(function (it) {
+      var out = feed.items.map(function (it) {
         return { title: it.title, link: it.link, date: it.date, summary: it.summary };
       });
+      // fetch-news.mjs already marks a feed `stale` and records why when the
+      // publisher stops answering, and it keeps the last good stories so the
+      // page is not left blank. That is the right call — but until now the
+      // mapping above dropped both fields, so month-old headlines rendered as
+      // today's news with nothing to say otherwise. On 2026-12-30 news-local
+      // (Red Rock News) had been HTTP 404 for a month and news-regional
+      // (Verde News) HTTP 429, and both were still on the page undated.
+      //
+      // Carried on the array itself so the leg order in fetchFeed is
+      // untouched: the other legs return plain arrays and simply have no flag.
+      if (feed.stale) out.staleFeed = { error: feed.last_fetch_error || null, since: feed.fetched_at || null };
+      return out;
     });
   }
 
@@ -1217,9 +1229,22 @@
     }
     return attempt();
   }
+  // Days since a feed last fetched successfully, or null if that is unknown.
+  function feedStaleDays(meta) {
+    if (!meta || !meta.since) return null;
+    var ms = Date.now() - new Date(meta.since).getTime();
+    return isFinite(ms) && ms > 0 ? Math.floor(ms / 86400000) : null;
+  }
   function renderFeed(el, items, limit) {
     if (!items || !items.length) { el.innerHTML = '<p class="embed-note">No stories posted yet.</p>'; return; }
     var html = "";
+    if (items.staleFeed) {
+      var days = feedStaleDays(items.staleFeed);
+      var why = items.staleFeed.error ? " (" + esc(String(items.staleFeed.error)) + ")" : "";
+      html += '<p class="rss-stale">\u26a0 This publisher stopped answering' +
+              (days != null ? " " + days + " day" + (days === 1 ? "" : "s") + " ago" : "") + why +
+              ' \u2014 the stories below are the last we received, not today\u2019s.</p>';
+    }
     items.slice(0, limit).forEach(function (it) {
       var t = it.title || "Untitled";
       var open = it.link ? '<a href="' + it.link + '" target="_blank" rel="noopener">' : "<span>";
