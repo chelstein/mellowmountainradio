@@ -294,7 +294,38 @@ function suiteFire() {
   eq("an unparseable timestamp yields no false age", () => staleDays({ updated: "not-a-date" }), null);
 }
 
-// ── F. The safety copy itself ─────────────────────────────────────────────
+// ── F. Stale news feeds ───────────────────────────────────────────────────
+
+function suiteNews() {
+  console.log("\n\x1b[1mstale news feeds\x1b[0m");
+  let ctx;
+  try { ctx = sandbox(["feedStaleDays", "newsFromJson"], [], { esc: x => String(x), fetch: async () => { throw new Error("no network in tests"); } }); }
+  catch (e) { ok("main.js can tell a stale feed from a current one", false, e.message); return; }
+
+  const daysAgo = (n) => new Date(Date.now() - n * 86400000).toISOString();
+  const sd = (m) => call(ctx, `feedStaleDays(${JSON.stringify(m)})`);
+
+  eq("a feed that last succeeded 31 days ago reports 31", () => sd({ since: daysAgo(31) }), 31);
+  eq("no `since` yields no invented age", () => sd({ error: "HTTP 404" }), null);
+  eq("an unparseable `since` yields no invented age", () => sd({ since: "not-a-date" }), null);
+  eq("null metadata is handled", () => sd(null), null);
+
+  // renderFeed is the thing that must actually say so. It touches the DOM, so
+  // assert on the markup it builds rather than on a rendered page.
+  const src = SRC;
+  ok("renderFeed emits a caveat when the feed is flagged stale",
+     /items\.staleFeed/.test(src) && /rss-stale/.test(src));
+  ok("...naming how long the publisher has been silent",
+     /stopped answering/.test(src));
+  ok("...and saying plainly these are not today's stories",
+     /not today\\u2019s|not today\u2019s/.test(src));
+  ok("newsFromJson carries the flag off news.json rather than dropping it",
+     /feed\.stale/.test(src) && /staleFeed/.test(src));
+  ok("...including the publisher's error",
+     /last_fetch_error/.test(src));
+}
+
+// ── G. The safety copy itself ─────────────────────────────────────────────
 
 function suiteCopy() {
   console.log("\n\x1b[1msafety wording\x1b[0m");
@@ -310,7 +341,7 @@ function suiteCopy() {
 // ── run ───────────────────────────────────────────────────────────────────
 
 const only = process.argv[2];
-const suites = { alerts: suiteAlerts, flood: suiteFlood, kids: suiteKids, stale: suiteStale, fire: suiteFire, copy: suiteCopy };
+const suites = { alerts: suiteAlerts, flood: suiteFlood, kids: suiteKids, stale: suiteStale, fire: suiteFire, news: suiteNews, copy: suiteCopy };
 
 for (const [name, fn] of Object.entries(suites)) {
   if (only && only !== name) continue;

@@ -3139,6 +3139,14 @@ body.podplaying .player.show { transform: translateY(180%); }
 .rss-cols { grid-template-columns: repeat(2, 1fr); }
 @media (max-width: 760px) { .rss-cols { grid-template-columns: 1fr; } }
 .rss-item { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-sm); padding: 15px 18px; transition: border-color .2s ease, transform .15s ease; }
+/* A feed whose publisher has stopped answering. Stated above the stories
+   rather than beside them, because it applies to all of them. */
+.rss-stale { margin: 0 0 10px; padding: 7px 10px; border-radius: 8px; font-size: 12.5px; font-weight: 650;
+  line-height: 1.4; color: #c9742e;
+  background: color-mix(in srgb, #c9742e 10%, var(--surface));
+  border: 1px dashed color-mix(in srgb, #c9742e 42%, var(--line)); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .rss-stale { color: #f0b267; } }
+:root[data-theme="dark"] .rss-stale { color: #f0b267; }
 .rss-item:hover { border-color: var(--accent); transform: translateY(-2px); }
 .rss-date { display: block; color: var(--accent-strong); font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; margin-bottom: 5px; }
 .rss-item h3 { font-size: 1.02rem; line-height: 1.3; }
