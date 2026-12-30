@@ -42,7 +42,13 @@ const FEEDS = {
   // The Verde Independent was checked as a closer regional fit and is also
   // 429 — both are Lee Enterprises properties. Signals AZ answers and covers
   // Yavapai County, though it is statewide rather than Verde Valley.
-  "news-regional":   "https://signalsaz.com/feed/",
+  // The www host, not the apex. The apex 301s to it, curl -L follows that
+  // silently and this fetch did not: the first run on the box returned
+  // "fetch failed" (a network-level error, not an HTTP status) while the same
+  // URL answered fine from elsewhere. sedona.biz above serves its feed with no
+  // redirect and worked on the same run, which is the evidence for the
+  // redirect being what differed. Canonical host, no hop, nothing to follow.
+  "news-regional":   "https://www.signalsaz.com/feed/",
   "news-national":   "https://feeds.npr.org/1001/rss.xml",
   "news-world":      "https://feeds.bbci.co.uk/news/world/rss.xml",
   "sports-az":       "https://news.google.com/rss/search?q=%28Arizona%20Diamondbacks%29%20OR%20%28Arizona%20Cardinals%29%20OR%20%28Phoenix%20Suns%29%20OR%20%28Arizona%20Wildcats%29%20OR%20%28Arizona%20State%20Sun%20Devils%29%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
