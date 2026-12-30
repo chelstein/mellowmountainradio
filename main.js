@@ -780,7 +780,7 @@
       // mapping above dropped both fields, so month-old headlines rendered as
       // today's news with nothing to say otherwise. On 2026-12-30 news-local
       // (Red Rock News) had been HTTP 404 for a month and news-regional
-      // (Verde News) HTTP 429, and both were still on the page undated.
+      // (Arizona Daily Sun) HTTP 429, and both were still on the page undated.
       //
       // Carried on the array itself so the leg order in fetchFeed is
       // untouched: the other legs return plain arrays and simply have no flag.
@@ -801,8 +801,11 @@
     // subscription lapsed — all three answered "402 Subscription inactive",
     // and because every fallback leg proxies the same dead origin, the whole
     // chain failed and the news pages rendered empty.
-    "news-local":      "https://www.redrocknews.com/feed/",
-    "news-regional":   "https://azdailysun.com/search/?f=rss&t=article&c=news&l=25",
+    // Red Rock News removed its feed (404 for a month) and Arizona Daily Sun
+    // rate-limits us (429 on every path). See scripts/fetch-news.mjs, which
+    // must stay in step with this map.
+    "news-local":      "https://sedona.biz/feed/",
+    "news-regional":   "https://signalsaz.com/feed/",
     "news-national":   "https://feeds.npr.org/1001/rss.xml",
     "news-world":      "https://feeds.bbci.co.uk/news/world/rss.xml",
     "sports-az":       "https://news.google.com/rss/search?q=%28Arizona%20Diamondbacks%29%20OR%20%28Arizona%20Cardinals%29%20OR%20%28Phoenix%20Suns%29%20OR%20%28Arizona%20Wildcats%29%20OR%20%28Arizona%20State%20Sun%20Devils%29%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
