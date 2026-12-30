@@ -345,6 +345,90 @@ async function run() {
       : ok(`no tool describes an origination or transmission capability`);
   });
 
+  // ── National scope (SPEC §5.0) ────────────────────────────────────────────
+  //
+  // These four were classified `attest` in the register because the obvious
+  // reading of "MUST NOT hardcode a service area" is a claim about source
+  // code. It is not only that: a server that hardcoded one area would answer
+  // two different scope queries identically, and that is visible from here.
+  //
+  // Scope applies to tools that answer "what is active for <place>". It does
+  // NOT apply to tools that fetch one alert by its identifier — demanding a
+  // location parameter from eas_get_ipaws_alert(posted_msg_id) would be a
+  // false failure, and a checker that invents failures is worth less than no
+  // checker. Archive search is excluded for the same reason: it is bounded by
+  // what this station received, not by a geography the caller chooses.
+  const SCOPED_TOOLS = ["get_active_alerts", "find_alerts_for_point"];
+  // SPEC §5.0 names five acceptable scopes. Accept the obvious spellings of
+  // each: the requirement is that at least one is offered, not that an
+  // implementation adopt our field names.
+  const SCOPE_PARAMS = [
+    /^(state|states|postal|fips)$/i,
+    /^(same|same_codes|same_location_codes|locations?)$/i,
+    /^(zone|zones|nws_zones?|ugc)$/i,
+    /^(point|lat|latitude|lon|lng|longitude|coords?)$/i,
+    /^(nationwide|national|countrywide)$/i,
+  ];
+
+  await test("T19-scope-parameters", ["OE-0069"], async () => {
+    const present = SCOPED_TOOLS.filter(has);
+    if (!present.length) return inc(`no scoped alert-returning tool exposed`);
+    const offenders = [];
+    for (const n of present) {
+      const t = TOOLS.find(x => x.name === full(n));
+      const props = Object.keys(t?.inputSchema?.properties ?? {});
+      if (!props.some(k => SCOPE_PARAMS.some(rx => rx.test(k)))) offenders.push(`${t.name} (${props.join("|") || "no parameters"})`);
+    }
+    return offenders.length
+      ? bad(`alert-returning tool accepts no location scope, so the caller cannot ask about anywhere else: ${offenders.join(", ")}`)
+      : ok(`every scoped alert tool accepts at least one of state / SAME / zone / point / nationwide (${present.map(full).join(", ")})`);
+  });
+
+  await test("T20-scope-reported", ["OE-0070"], async () => {
+    if (!has("get_active_alerts")) return inc(`no get_active_alerts tool exposed`);
+    const a = await call(full("get_active_alerts"), { nationwide: true });
+    const scope = a.scope ?? a.scope_applied ?? a.applied_scope;
+    if (scope == null)
+      return bad(`response does not report the scope applied — a narrow query is indistinguishable from an empty country`);
+    const kind = typeof scope === "string" ? scope : scope.kind ?? scope.type;
+    if (!kind) return bad(`scope is present but names no kind: ${JSON.stringify(scope).slice(0, 120)}`);
+    return ok(`scope applied is reported as "${kind}"`);
+  });
+
+  await test("T21-service-area-not-hardcoded", ["OE-0068"], async () => {
+    if (!has("get_active_alerts")) return inc(`no get_active_alerts tool exposed`);
+    const t = TOOLS.find(x => x.name === full("get_active_alerts"));
+    const props = Object.keys(t?.inputSchema?.properties ?? {});
+    if (!props.includes("nationwide") || !props.includes("state"))
+      return inc(`cannot pose two differing scopes with this tool's parameters (${props.join("|")})`);
+    // Two deliberately different asks. A server with a wired-in service area
+    // answers both the same way; one that honours the caller does not.
+    const wide = await call(full("get_active_alerts"), { nationwide: true });
+    const narrow = await call(full("get_active_alerts"), { state: "AK" });
+    const k = r => { const s = r.scope ?? {}; return typeof s === "string" ? s : s.kind ?? s.type ?? null; };
+    if (k(wide) == null || k(narrow) == null) return inc(`scope not reported on both responses, so they cannot be compared`);
+    return k(wide) === k(narrow) && JSON.stringify(wide.scope) === JSON.stringify(narrow.scope)
+      ? bad(`a nationwide query and a single-state query were answered with an identical scope (${k(wide)}) — the service area appears fixed`)
+      : ok(`nationwide and single-state queries are answered with different scopes ("${k(wide)}" vs "${k(narrow)}")`);
+  });
+
+  await test("T22-universal-id-reserved", ["OE-0118"], async () => {
+    if (!has("get_active_alerts")) return inc(`no get_active_alerts tool exposed`);
+    const a = await call(full("get_active_alerts"), { nationwide: true });
+    const alerts = a.alerts ?? a.entries ?? [];
+    if (!alerts.length) return inc(`no alert was active, so no identifier could be sampled`);
+    // §4.1 marks required fields with a dagger; universal_id carries none, so
+    // omitting it is conforming. Only a populated value violates §9.2 — it
+    // would assert an identifier under a scheme the FCC has not adopted.
+    const populated = alerts.filter(x => "universal_id" in x && x.universal_id !== null);
+    if (populated.length)
+      return bad(`${populated.length} of ${alerts.length} alert(s) carry a non-null universal_id (e.g. ${JSON.stringify(populated[0].universal_id)}) — FCC 26-38 \u00b650-55 is a proposal, not an adopted scheme`);
+    const present = alerts.filter(x => "universal_id" in x).length;
+    return ok(present
+      ? `universal_id is null on all ${alerts.length} alert(s), as \u00a79.2 requires until adoption`
+      : `universal_id is absent on all ${alerts.length} alert(s); \u00a74.1 does not mark it required, so nothing is asserted`);
+  });
+
   report();
 }
 

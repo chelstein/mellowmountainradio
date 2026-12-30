@@ -188,9 +188,9 @@ requirements keep their number and it is never reused.
 
 | ID | Level | Verify | Requirement |
 |---|---|---|---|
-| `OE-0068` | MUST NOT | `attest` | An Implementation **MUST NOT** hardcode a single service area. Any station |
-| `OE-0069` | MUST | `attest` | Alert-returning tools **MUST** accept at least one of: state (postal code or FIPS), |
-| `OE-0070` | MUST | `attest` | Implementation **MUST** report which scope was applied, so a caller can never |
+| `OE-0068` | MUST NOT | `wire` | An Implementation **MUST NOT** hardcode a single service area. Any station |
+| `OE-0069` | MUST | `wire` | Alert-returning tools **MUST** accept at least one of: state (postal code or FIPS), |
+| `OE-0070` | MUST | `wire` | Implementation **MUST** report which scope was applied, so a caller can never |
 | `OE-0071` | SHOULD | `attest` | Location resolution **SHOULD** use the National Weather Service SAME table |
 
 ## 5.3 Validation mode
@@ -348,7 +348,7 @@ requirements keep their number and it is never reused.
 
 | ID | Level | Verify | Requirement |
 |---|---|---|---|
-| `OE-0118` | MUST | `attest` | `universal_id` field (§4.1) is reserved for it and **MUST** be `null` until adopted. |
+| `OE-0118` | MUST | `wire` | `universal_id` field (§4.1) is reserved for it and **MUST** be `null` until adopted. |
 
 ## 9.3 Geometry
 
