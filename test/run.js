@@ -258,7 +258,43 @@ function suiteStale() {
      () => parse([series("00060", 52.0, "not-a-date"), series("00065", 1.96, FRESH)]).cfs, null);
 }
 
-// ── E. The safety copy itself ─────────────────────────────────────────────
+// ── E. Stale fire restrictions ────────────────────────────────────────────
+
+function suiteFire() {
+  console.log("\n\x1b[1mstale fire restrictions\x1b[0m");
+  let ctx;
+  try { ctx = sandbox(["fireStaleDays", "fireStaleNote"], ["FIRE_STALE_MS"], { esc: x => String(x) }); }
+  catch (e) { ok("main.js discloses the age of fire.json", false, e.message); return; }
+
+  const daysAgo = (n) => new Date(Date.now() - n * 86400000).toISOString();
+  const D = (o) => JSON.stringify(o);
+  const staleDays = (o) => call(ctx, `fireStaleDays(${D(o)})`);
+  const note = (o) => call(ctx, `fireStaleNote(${D(o)})`);
+
+  // The live situation on 2026-12-30: eight days old behind a standing 403.
+  const real = { updated: daysAgo(8), last_fetch_error: "fs.usda.gov 403", stage: 0 };
+  eq("an eight-day-old file is reported as eight days stale", () => staleDays(real), 8);
+  ok("...and the caveat says so in the card", () => /8 days ago/.test(note(real)));
+  ok("...and names why the source went quiet", () => /fs\.usda\.gov 403/.test(note(real)));
+  ok("...and warns it may be out of date", () => /out of date/i.test(note(real)));
+
+  // Fresh data must stay silent — a caveat on every card teaches people to
+  // ignore it, which is the failure mode this is meant to avoid.
+  eq("a file refreshed an hour ago is not stale", () => staleDays({ updated: daysAgo(1 / 24) }), null);
+  eq("...and gets no caveat", () => note({ updated: daysAgo(1 / 24) }), "");
+  eq("a file one day old is still within tolerance", () => staleDays({ updated: daysAgo(1) }), null);
+  eq("three days old is stale", () => staleDays({ updated: daysAgo(3) }), 3);
+
+  // A transient error on otherwise-current data is not a staleness problem.
+  eq("a recent fetch error with fresh data raises no caveat",
+     () => note({ updated: daysAgo(0.1), last_fetch_error: "timeout" }), "");
+
+  // Missing or unparseable timestamps cannot be aged, so nothing is claimed.
+  eq("a file with no updated field yields no false age", () => staleDays({ stage: 0 }), null);
+  eq("an unparseable timestamp yields no false age", () => staleDays({ updated: "not-a-date" }), null);
+}
+
+// ── F. The safety copy itself ─────────────────────────────────────────────
 
 function suiteCopy() {
   console.log("\n\x1b[1msafety wording\x1b[0m");
@@ -274,7 +310,7 @@ function suiteCopy() {
 // ── run ───────────────────────────────────────────────────────────────────
 
 const only = process.argv[2];
-const suites = { alerts: suiteAlerts, flood: suiteFlood, kids: suiteKids, stale: suiteStale, copy: suiteCopy };
+const suites = { alerts: suiteAlerts, flood: suiteFlood, kids: suiteKids, stale: suiteStale, fire: suiteFire, copy: suiteCopy };
 
 for (const [name, fn] of Object.entries(suites)) {
   if (only && only !== name) continue;

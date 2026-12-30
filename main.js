@@ -1469,6 +1469,32 @@
      FIRE RESTRICTIONS — current Coconino NF stage (CI relay -> fire.json)
      ========================================================= */
   function fireClass(stage) { return stage === 0 ? "s0" : stage === 1 ? "s1" : stage === 2 ? "s2" : stage >= 3 ? "s3" : "unk"; }
+  // fire.json is written by the sedona-data relay, not fetched live. When the
+  // Forest Service refuses the request the relay keeps the last good copy and
+  // records the failure in last_fetch_error, so the file can be days old while
+  // still looking authoritative. On 2026-12-30 it was eight days old behind a
+  // standing `fs.usda.gov 403` and the card said nothing about it.
+  //
+  // A stale Stage shown as current is wrong in the direction that starts
+  // fires — fireLabel() will happily say "No fire restrictions" for a stage 0
+  // that was true last week. So the age is surfaced rather than hidden, and
+  // the orders stay on screen, because they are real and most likely still in
+  // force; it is their currency that is in doubt, not their existence.
+  var FIRE_STALE_MS = 48 * 3600 * 1000;
+  function fireStaleDays(d) {
+    if (!d || !d.updated) return null;
+    var ms = Date.now() - new Date(d.updated).getTime();
+    if (!isFinite(ms) || ms <= FIRE_STALE_MS) return null;
+    return Math.floor(ms / 86400000);
+  }
+  function fireStaleNote(d) {
+    var days = fireStaleDays(d);
+    if (days == null) return "";
+    var why = d.last_fetch_error ? " (" + esc(String(d.last_fetch_error)) + ")" : "";
+    return '<span class="fire-stale">\u26a0 Last confirmed ' + days + ' day' + (days === 1 ? "" : "s") +
+           ' ago' + why + ' \u2014 may be out of date. Check the official order.</span>';
+  }
+
   function fireLabel(d) {
     if (d.stage === 0) return "No fire restrictions";
     if (d.stage != null) return "Stage " + d.stage + " fire restrictions";
@@ -1502,12 +1528,15 @@
         card.innerHTML = '<a class="fire-card fire-card--' + cls + '" href="' + esc(d.source || "#") + '" target="_blank" rel="noopener">' +
           '<span class="fire-ic" aria-hidden="true">' + emoji + '</span>' +
           '<span class="fire-body"><span class="fire-level">' + esc(label) + '</span>' +
-          '<span class="fire-sub">' + esc(sub) + '</span></span>' +
+          '<span class="fire-sub">' + esc(sub) + '</span>' + fireStaleNote(d) + '</span>' +
           '<span class="fire-cta">Official details &rarr;</span></a>';
       }
       if (mini && mini.isConnected) {
-        mini.className = "fire-chip fire-chip--" + cls + " is-ready";
-        mini.innerHTML = '<span class="fire-chip-ic" aria-hidden="true">' + emoji + '</span><span>' + esc(label) + '</span>';
+        var chipStale = fireStaleDays(d);
+        mini.className = "fire-chip fire-chip--" + cls + " is-ready" + (chipStale != null ? " fire-chip--stale" : "");
+        if (chipStale != null) mini.title = "Last confirmed " + chipStale + " day(s) ago" + (d.last_fetch_error ? " — " + d.last_fetch_error : "");
+        mini.innerHTML = '<span class="fire-chip-ic" aria-hidden="true">' + emoji + '</span><span>' + esc(label) +
+                         (chipStale != null ? '<span class="fire-chip-stale" aria-hidden="true">\u26a0</span>' : '') + '</span>';
       }
     }).catch(function () { if (card) card.style.display = "none"; if (mini) mini.style.display = "none"; });
   }
