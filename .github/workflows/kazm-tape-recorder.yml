@@ -14,6 +14,27 @@ on:
     # later to dodge scheduler congestion: minute 23 was tried on sedona-data
     # for exactly that reason and changed nothing.
     - cron: "1 1,7,13,19 * * *"
+
+    # Catch-up. GitHub delivers these four late by up to 4h09m (measured) or
+    # not at all, and a slot that never arrives is a block that was never
+    # recorded. Through late December that cost one to two of four blocks
+    # every day — roughly 40% of the broadcast day, permanently.
+    #
+    # Moving the primaries does not help, so add attempts instead: one an
+    # hour, every hour. The first fire to find the current block unrecorded
+    # and no run in flight starts it; every other fire in that block stands
+    # down in a few seconds at the guard below.
+    #
+    # This is only safe because that guard now asks two independent sources
+    # (the manifest on main AND the block's release) whether the block is
+    # already on tape. With a single fire per block a guard that failed open
+    # could only cost a duplicate; at one an hour it could replace a good tape
+    # with a re-recording of different airtime. Do not raise the rate again
+    # without checking that the guard is still double-sourced.
+    #
+    # The concurrency group below keeps these serial, so an extra fire can
+    # never start a second recorder beside one already running.
+    - cron: "23 * * * *"
   workflow_dispatch:
     inputs:
       duration:
@@ -98,6 +119,9 @@ jobs:
         # failing to make one is a certain loss. Run 490 proved the point by
         # dying here and taking a whole block with it.
         continue-on-error: true
+        # Needed for the release half of the check below. Read-only use.
+        env:
+          GH_TOKEN: ${{ secrets.TAPE_UPLOAD_TOKEN || secrets.GITHUB_TOKEN }}
         run: |
           # The upload step deletes the release for this block's tag before
           # recreating it, and the manifest replaces the entry for
@@ -136,8 +160,37 @@ jobs:
           PYEOF
           ) || SECS=0
           case "$SECS" in ''|*[!0-9]*) SECS=0 ;; esac
+
+          # Second, independent read: the release itself.
+          #
+          # The manifest check above answers "is this block recorded?" from one
+          # source, and every one of its failure paths answers 0, meaning
+          # "record". That was the right trade while the schedule fired exactly
+          # once per block — a guard that fails open can only cost a duplicate,
+          # and run 490 showed a guard that fails closed costs a whole block.
+          #
+          # It stops being the right trade the moment a block can be fired at
+          # more than once, because then a single bad manifest read replaces a
+          # good tape with a re-recording of different airtime. The release is
+          # written by a different step, lives somewhere else, and fails
+          # differently, so asking both turns one fragile answer into two.
+          #
+          # Still fails open when BOTH are unreadable: a certain loss is worse
+          # than a possible duplicate, which is the original rule unchanged.
+          REL_SECS=0
+          # gh api (REST), not `gh release view`: the porcelain goes through
+          # GraphQL, which is not reachable everywhere this has to be checked,
+          # and a guard nobody can test is not a guard.
+          REL_BYTES=$(gh api "repos/${GITHUB_REPOSITORY}/releases/tags/tape-${{ steps.block.outputs.filename }}" \
+            --jq '[.assets[] | select(.name | endswith(".mp3")) | .size] | max // 0' 2>/dev/null) || REL_BYTES=""
+          case "$REL_BYTES" in ''|*[!0-9]*) REL_BYTES=0 ;; esac
+          # 128 kbps CBR = 16000 bytes a second. Only the canonical .mp3 counts;
+          # seg-*.mp3part are a recording in flight, not a finished tape.
+          if [ "$REL_BYTES" -gt 0 ]; then REL_SECS=$(( REL_BYTES / 16000 )); fi
+
+          if [ "$REL_SECS" -gt "$SECS" ]; then SECS="$REL_SECS"; fi
           echo "secs=$SECS" >> "$GITHUB_OUTPUT"
-          echo "[tape] block already on tape: ${SECS}s"
+          echo "[tape] block already on tape: ${SECS}s (manifest and release agreed on the larger)"
 
       - name: Ensure ffmpeg
         # The runner image ships ffmpeg. Installing it unconditionally added a
