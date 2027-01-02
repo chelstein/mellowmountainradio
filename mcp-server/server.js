@@ -2,7 +2,8 @@ import express from "express";
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { StreamableHTTPServerTransport } from "@modelcontextprotocol/sdk/server/streamableHttp.js";
 import { z } from "zod";
-import { readFileSync, writeFileSync } from "fs";
+import { readFileSync, writeFileSync, statSync } from "fs";
+import { execFileSync } from "child_process";
 import { fileURLToPath } from "url";
 import { dirname, join } from "path";
 import webpush from "web-push";
@@ -3443,6 +3444,43 @@ app.use((req, res, next) => {
 // requests_unidentifiable climbs, trust proxy is misconfigured and nothing is
 // being limited — a failure that would otherwise be completely silent.
 app.get("/ratelimit-status", (_req, res) => { setCors(res); res.json(ratelimit.status()); });
+
+// Which build is actually running.
+//
+// There was no way to ask this box what code it was serving. Through late
+// December it ran two merges behind main — the roads fix from #206/#207 and
+// the fire fix from #215 were both merged, deployed nowhere, and nothing said
+// so. /roads kept answering with the old Road511 403 while main had the fix,
+// and the only way anyone found out was by reading the response and noticing
+// it was wrong. Deploys here are manual, so drift is normal; drift that cannot
+// be seen is not.
+//
+// Read once at startup rather than per request: this must never become a way
+// to make the box run git, and a build cannot change under a running process.
+const BUILD = (() => {
+  const out = { commit: null, committed_at: null, source_mtime: null, started_at: new Date().toISOString() };
+  try {
+    // execFileSync, imported at the top: this file is ESM, so a require() here
+    // would throw straight into the catch below and report commit: null
+    // forever — a drift detector that silently never detects anything.
+    const opts = { cwd: __dirname, encoding: "utf8", timeout: 2000, stdio: ["ignore", "pipe", "ignore"] };
+    out.commit = execFileSync("git", ["rev-parse", "HEAD"], opts).trim() || null;
+    out.committed_at = execFileSync("git", ["log", "-1", "--format=%cI"], opts).trim() || null;
+  } catch { /* not a git checkout, or no git: mtime still tells you something */ }
+  try { out.source_mtime = statSync(join(__dirname, "server.js")).mtime.toISOString(); } catch { /* ignore */ }
+  return out;
+})();
+
+app.get("/health", (_req, res) => {
+  setCors(res);
+  res.json({
+    ok: true,
+    build: BUILD,
+    uptime_s: Math.round(process.uptime()),
+    node: process.version,
+    now: new Date().toISOString(),
+  });
+});
 
 // ── Push notification hub ─────────────────────────────────────────────────────
 
